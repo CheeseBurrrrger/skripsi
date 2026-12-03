@@ -1,0 +1,133 @@
+\newpage
+\chapter{PEMBAHASAN}
+
+Bab ini menafsirkan hasil pada Bab 4 sebagai jawaban atas kedua rumusan masalah, menjelaskan penyebab hasil tersebut berdasarkan keluaran simulasi dan keterangan pemilik dan mekanik, membahas keputusan peneliti selama pelaksanaan, mengaitkan hasil dengan teori dan penelitian terdahulu, lalu menyebutkan keterbatasan penelitian. Seluruh parameter masukan model berasal dari estimasi pemilik dan mekanik, sehingga setiap besaran dalam bab ini dibaca sebagai potensi dan bukan sebagai kinerja bengkel yang terukur.
+
+\section{Jawaban Rumusan Masalah Pertama}
+\label{sec:jawaban-rm1}
+
+Rumusan masalah pertama menanyakan besarnya potensi pengurangan \textit{waiting time} dari proses AS-IS menuju proses TO-BE. Jawabannya diambil dari uji H1 pada Subbab \ref{sec:hasil-uji}. Selisih rata-rata $D = Y(\mathrm{S1}) - Y(\mathrm{S4})$ sebesar 15,79 menit pada hari biasa (selang kepercayaan 95\% 15,37 sampai 16,22 menit) dan 18,10 menit pada hari ramai (15,60 sampai 20,59 menit). Batas bawah kedua selang berada di atas nol, sehingga proses TO-BE lebih cepat daripada AS-IS pada kedua kondisi. Terhadap rata-rata Y S1 sebesar 29,42 dan 35,43 menit, pengurangan tersebut setara dengan 53,7\% dan 51,1\%.
+
+Dengan demikian, potensi pengurangan \textit{waiting time} melalui \textit{redesign} proses \textit{inventory management} dari sistem manual menuju sistem terintegrasi ERP berkisar 15,79 sampai 18,10 menit per pesanan, atau sekitar separuh \textit{waiting time} AS-IS. Kata potensi dipakai karena seluruh masukan model berasal dari estimasi pemilik dan mekanik, dan bengkel tidak memiliki catatan yang dapat dipakai untuk membandingkan keluaran model dengan kondisi nyata.
+
+Jawaban ini tidak bergantung pada satu nilai parameter. Pada analisis sensitivitas (Tabel \ref{tab:sensitivitas}), modus waktu pengecekan, waktu menanyakan ke toko langganan, dan waktu pembelian digeser ke batas bawah dan batas atas estimasinya. Pada keenam kondisi, $D$ berada antara 13,97 dan 18,23 menit, dan batas bawah selang kepercayaannya selalu di atas nol. Besarnya pengurangan berubah menurut parameter, tetapi kesimpulan bahwa TO-BE lebih cepat tidak berubah.
+
+\section{Jawaban Rumusan Masalah Kedua}
+\label{sec:jawaban-rm2}
+
+Rumusan masalah kedua menanyakan faktor proses yang paling berkontribusi terhadap pengurangan \textit{waiting time}. Uji H2.1 membandingkan dua kontribusi, yaitu kontribusi desain informasi stok ($C_{\mathrm{info}}$) yang bekerja melalui \textit{stock visibility time} dan kontribusi konfigurasi stok ($C_{\mathrm{stok}}$) yang bekerja melalui \textit{stockout rate}. Pada hari biasa, $C_{\mathrm{info}}$ sebesar 10,46 menit dan $C_{\mathrm{stok}}$ sebesar 5,56 menit, dengan selisih $C_{\mathrm{stok}} - C_{\mathrm{info}}$ sebesar $-4{,}90$ menit (selang kepercayaan 95\% $-5{,}29$ sampai $-4{,}50$). Pada hari ramai, polanya sama, yaitu 11,90 menit melawan 6,00 menit dengan selisih $-5{,}90$ menit ($-8{,}29$ sampai $-3{,}51$). Selang kedua selisih tidak memuat nol, sehingga \textit{stock visibility time} menyumbang lebih besar daripada \textit{stockout rate}, dengan perbedaan sekitar 4,90 menit pada hari biasa dan 5,90 menit pada hari ramai.
+
+Pemisahan pengurangan total menjadi dua kontribusi tersebut sah apabila keduanya tidak saling memengaruhi. Hal yang diperiksa adalah interaksi antara perbaikan desain informasi dan perbaikan konfigurasi stok, yaitu $I = C_{\mathrm{info}} + C_{\mathrm{stok}} - D$, selisih antara jumlah pengurangan dari masing-masing perbaikan saja dan pengurangan ketika keduanya dijalankan bersamaan pada S4. Pada hari biasa, jumlah kedua kontribusi sebesar 16,02 menit dan $D$ sebesar 15,79 menit, sehingga $I$ sebesar 0,22 menit (selang kepercayaan $-0{,}12$ sampai 0,56). Pada hari ramai, jumlahnya 17,90 menit dan $D$ sebesar 18,10 menit, sehingga $I$ sebesar $-0{,}20$ menit ($-2{,}10$ sampai 1,70). Kedua selang memuat nol. Kedua perbaikan tidak saling menguatkan maupun saling mengurangi, sehingga pengurangan pada rumusan masalah pertama dapat dibagi menjadi bagian informasi dan bagian stok, dan kontribusi masing-masing tetap berlaku ketika keduanya diterapkan bersamaan.
+
+\textit{Procurement lead time} (P2) bernilai sama pada AS-IS dan TO-BE, yaitu sekitar 40 menit, sehingga faktor ini tidak mengurangi \textit{waiting time} secara langsung. Perannya terlihat pada uji H2.2 (Tabel \ref{tab:uji-h22}). Ketika P2 ditetapkan 20, 40, dan 60 menit, pengurangan $R$ naik dari 13,46 menjadi 15,49 lalu 17,58 menit, dan selisih $R(60) - R(20)$ sebesar 4,12 menit (selang kepercayaan 97,5\% 3,85 sampai 4,40). Urutan faktor untuk rumusan masalah kedua karenanya adalah \textit{stock visibility time} sebagai penyumbang terbesar, diikuti \textit{stockout rate}, sedangkan \textit{procurement lead time} tidak menyumbang secara langsung tetapi memperbesar pengurangan yang dihasilkan kedua faktor lain. Urutan ini juga bertahan pada keenam kondisi analisis sensitivitas, karena bagian informasi selalu lebih besar daripada bagian stok (Tabel \ref{tab:sensitivitas}).
+
+\section{Penjelasan Hasil Berdasarkan Keluaran Simulasi}
+\label{sec:penjelasan}
+
+Penjelasan pada subbab ini memakai identitas $Y = \mathrm{P3} + W_C + \mathrm{P1} \times (T_L + \mathrm{P2} + W_B)$, yang berlaku tepat pada setiap replikasi (Subbab \ref{sec:hasil-deskriptif}). Identitas ini memperlihatkan komponen mana yang berubah dari satu skenario ke skenario lain, sehingga penyebab setiap selisih dapat ditelusuri ke keluaran model dan ke estimasi pemilik dan mekanik yang menjadi masukannya. Angka pada subbab ini berasal dari hari biasa kecuali disebutkan lain.
+
+\subsection{Sumber Pengurangan \textit{Waiting Time}}
+
+Pengurangan dari 29,42 menit pada S1 menjadi 13,63 menit pada S4 sebagian besar berasal dari P3. Waktu pengecekan bersih turun dari 12,34 menjadi 2,84 menit, atau 9,51 menit per pesanan. Pada AS-IS, pemilik mengecek rak sambil membawa komponen lama, dan menurut estimasi pemilik dan mekanik pengecekan ini memerlukan 5 sampai 20 menit dengan modus 12 menit. Pada TO-BE, pemilik membaca ketersediaan pada layar ERP dalam 0,5 sampai 5 menit dengan modus 3 menit. Sisa pengurangan berasal dari P1 yang turun dari 29,75\% menjadi 18,83\% pada S3 karena konfigurasi stok TO-BE. Setiap pesanan yang tidak lagi perlu membeli menghemat waktu menanyakan dan meminta ($T_L$) sebesar 10,39 menit ditambah waktu pembelian sekitar 40 menit. $W_C$ dan $T_L$ juga sedikit turun karena pemilik lebih cepat bebas setelah pengecekan menjadi singkat.
+
+\subsection{Penyebab Kontribusi Informasi Lebih Besar daripada Kontribusi Stok}
+
+Kedua faktor bekerja pada jumlah pesanan yang berbeda. Desain informasi memengaruhi setiap pesanan, karena setiap pesanan yang disetujui melewati aktivitas pengecekan, dan pada setiap pengecekan itu waktu turun 9,51 menit. Konfigurasi stok hanya memengaruhi pesanan yang semula harus membeli. Penurunan P1 sebesar 0,1092 berarti sekitar 11 dari 100 pesanan tidak lagi perlu membeli. Penghematan per pesanan tersebut besar, yaitu $T_L + \mathrm{P2}$ pada S1 sebesar 50,48 menit, tetapi jumlah pesanannya sedikit. Rata-rata per seluruh pesanan menjadi $0{,}1092 \times 50{,}48 = 5{,}51$ menit, dekat dengan $C_{\mathrm{stok}}$ hasil simulasi sebesar 5,56 menit. Kontribusi informasi lebih besar karena penghematan kecil pada setiap pesanan menghasilkan rata-rata yang lebih besar daripada penghematan besar pada sebagian kecil pesanan.
+
+\subsection{Penyebab Interaksi Kecil}
+
+Kedua perbaikan mengubah bagian identitas Y yang berbeda. Konfigurasi stok mengubah jumlah pesanan yang membeli (P1), sedangkan desain informasi mengubah lamanya langkah sebelum pembelian (P3, $W_C$, dan $T_L$). Bagian yang tumpang tindih hanya $T_L$. Desain informasi memangkas $T_L$ sebesar 2,23 menit, tetapi pesanan yang batal membeli karena konfigurasi stok tidak lagi melewati $T_L$. Penghematan $T_L$ pada pesanan tersebut terhitung dua kali apabila $C_{\mathrm{info}}$ dan $C_{\mathrm{stok}}$ dijumlahkan. Karena $T_L$ hanya berlaku pada sekitar 30\% pesanan dan penurunannya kecil, bagian yang terhitung dua kali juga kecil, dan hal ini sesuai dengan nilai $I$ sebesar 0,22 menit yang selang kepercayaannya memuat nol.
+
+\subsection{Penyebab Pengurangan Lebih Besar pada Hari Ramai}
+
+Pada hari ramai, pemilik jauh lebih sibuk. Utilisasi pemilik pada S1 mencapai 63,20\%, dibandingkan 34,09\% pada hari biasa, sehingga $W_C$ naik menjadi 5,77 menit dan $T_L$ menjadi 16,00 menit (hari biasa 2,06 dan 10,39 menit). Pengecekan melalui ERP yang singkat membebaskan pemilik lebih cepat, dan utilisasinya turun menjadi 60,11\% pada S2. Akibatnya $W_C$ turun 0,73 menit dan $T_L$ turun 3,90 menit dari S1 ke S2, lebih besar daripada penurunan pada hari biasa (0,30 dan 2,23 menit). Tambahan penurunan inilah yang membuat rata-rata $C_{\mathrm{info}}$ dan $D$ pada hari ramai lebih besar daripada hari biasa. Selisih antara kedua kondisi tidak diuji, dan selang kepercayaannya saling beririsan, sehingga perbedaan ini dibaca sebagai arah dan bukan sebagai temuan uji.
+
+Sebaran Y pada hari ramai jauh lebih lebar (Gambar \ref{fig:boxplot-y}) karena setiap replikasi hanya berisi sekitar 10 pengecekan dari 12 kendaraan, bukan sekitar 800 seperti pada hari biasa. Dengan jumlah pesanan sekecil itu, P1 per replikasi sangat bervariasi. Simpangan baku P1 antarreplikasi S1 sebesar 0,163 pada hari ramai dan 0,016 pada hari biasa, dan sebagian replikasi tidak memiliki pembelian sama sekali, yaitu 2 dari 100 replikasi pada S1 dan 18 dari 100 pada S4. Lebarnya sebaran ini merupakan akibat sedikitnya pesanan dalam satu hari, bukan ketidakstabilan model.
+
+\subsection{Penyebab Pengurangan Membesar Seiring \textit{Procurement Lead Time}}
+
+Pada identitas Y, P2 hanya muncul dalam bentuk $\mathrm{P1} \times \mathrm{P2}$. Selisih Y antara S1 dan S4 karenanya bertambah sebesar selisih P1 untuk setiap tambahan satu menit P2. Hasil \textit{what-if} sesuai dengan perkiraan tersebut. Pengurangan naik sekitar 0,103 menit untuk setiap tambahan satu menit P2 ($4{,}12 / 40$), hampir sama dengan selisih P1 antara S1 dan S4 pada ketiga varian, yaitu sekitar 0,105 (29,57\% menjadi 19,03\%). Bagi bengkel, hasil ini berarti manfaat konfigurasi stok TO-BE lebih besar ketika toko pemasok lebih jauh atau antreannya lebih panjang. Persentase pengurangan justru mengecil dari 57,8\% menjadi 50,1\%, karena Y S1 bertambah lebih cepat daripada pengurangannya, sebab S1 memiliki lebih banyak pesanan yang membeli.
+
+\section{Keputusan Peneliti selama Pelaksanaan}
+\label{sec:keputusan}
+
+Empat keputusan diambil peneliti ketika hasil pelaksanaan tidak sesuai dengan rencana pada Bab 3, ditambah satu perubahan model akibat validasi tatap muka. Tabel \ref{tab:keputusan} merangkum kelima keputusan tersebut, dan uraiannya disajikan setelah tabel.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Keputusan peneliti selama pelaksanaan dan akibatnya terhadap hasil}
+  \label{tab:keputusan}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{|p{3.2cm}|p{5.2cm}|p{5.6cm}|}
+    \hline
+    Keputusan & Alasan & Akibat terhadap hasil \\
+    \hline
+    P1 TO-BE ditambatkan pada 30\% dan dibagi menurut 13 kasus & Jawaban tentang $c_j$ menghasilkan P1 minimum 47,7\%, di atas P1 AS-IS 30\% yang tervalidasi & P1 TO-BE tidak dapat lebih rendah dari sekitar 16,2\% \\
+    \hline
+    Tahap replikasi Rinott tidak dijalankan & Dua puluh kandidat terbaik menjadi gateway 19\% yang sama & Konfigurasi dengan P1 terendah pada lembar kerja dipilih langsung \\
+    \hline
+    Pemesanan awal oli mesin dan busi & Rumus stok mengasumsikan stok kembali penuh pada awal siklus & Tanpa pemesanan awal, P1 konfigurasi yang sama menjadi 28,26\% \\
+    \hline
+    Uji berpasangan tetap dipakai walaupun CRN tidak berlaku antardiagram & Seed tidak menyelaraskan bilangan acak antardiagram & Tidak ada penyempitan selang dari pemasangan, tetapi setengah lebar selang tetap di bawah 2,5 menit \\
+    \hline
+    Sumber daya mekanik dilepas dari aktivitas pembelian & Koreksi pemilik dan mekanik pada validasi tatap muka & $W_B$ = 0, dan utilisasi mekanik pada model tidak memuat waktu pembelian \\
+    \hline
+  \end{tabular}}
+\end{table}
+
+\subsection{Penambatan P1 dan Komposisi 13 Kasus}
+
+Rumus P1 pada Bab 3 memerlukan proporsi kebutuhan yang tipenya disimpan ($c_j$). Jawaban pemilik dan mekanik tentang $c_j$ menghasilkan P1 paling rendah 47,7\% walaupun stok tidak terbatas, sedangkan P1 AS-IS sekitar 30\% sudah dibenarkan oleh keduanya pada validasi tatap muka dan muncul pada keluaran S1. Kedua keterangan ini tidak dapat sama-sama benar, dan nilai 30\% dipilih karena sudah diperiksa melalui dua jalan. Pembagian 30\% menurut 13 kasus keterlambatan dipilih karena kasus tersebut merupakan satu-satunya keterangan responden tentang penyebab suku cadang tidak tersedia. Keputusan ini mengandung asumsi bahwa komposisi 13 kasus yang diingat responden mewakili seluruh pesanan yang harus membeli, dan asumsi tersebut tidak dapat diperiksa karena bengkel tidak memiliki catatan.
+
+Akibatnya, konfigurasi stok hanya dapat menurunkan bagian kasus habis. Enam kasus suku cadang yang tidak pernah disimpan dan satu kasus suku cadang yang sulit ditemukan tetap pada nilainya, sehingga P1 TO-BE tidak dapat lebih rendah dari sekitar 16,2\%. Bagian kasus sulit ditemukan juga dibiarkan tetap pada S3 dan S4, walaupun catatan stok pada ERP mungkin menguranginya. Pilihan ini bersifat konservatif, sehingga $C_{\mathrm{stok}}$ yang dilaporkan cenderung tidak melebihi kontribusi konfigurasi stok menurut masukan yang sama.
+
+\subsection{Tahap Replikasi Rinott yang Tidak Dijalankan}
+
+Prosedur Rinott menjamin peluang seleksi yang benar paling sedikit $1 - \alpha$ apabila konfigurasi terbaik lebih baik daripada konfigurasi lain dengan selisih paling sedikit $\delta$ \citep{Rinott1978}. Pada penelitian ini, selisih P1 antara dua puluh kandidat terbaik kurang dari satu poin persen, dan seluruhnya dibulatkan menjadi gateway 19\% karena Bizagi hanya menerima persentase bilangan bulat. Kedua puluh kandidat karenanya menjadi satu sistem yang sama bagi Bizagi, sehingga replikasi tahap kedua tidak dapat membedakan apa pun. Penurunan P1 sekitar 11 poin persen dari S1 ke S3 menghasilkan $C_{\mathrm{stok}}$ 5,56 menit, sehingga selisih kurang dari satu poin persen antarkandidat diperkirakan menghasilkan selisih Y yang jauh lebih kecil daripada $\delta$ sebesar 5 menit.
+
+Keputusan memilih konfigurasi dengan P1 terendah pada lembar kerja tidak mengubah kesimpulan penelitian. Konfigurasi stok tetap berpengaruh, karena konfigurasi itulah yang menurunkan gateway dari 30\% menjadi 19\%. Yang hilang hanya kemampuan memilih di antara kandidat yang hampir sama. Kerangka \textit{ranking and selection} tetap sesuai untuk himpunan kandidat yang dapat disimulasikan seluruhnya \citep{Hong2009}, tetapi pada model ini tahap penyaringan pada lembar kerja sudah cukup untuk menentukan pilihan.
+
+\subsection{Pemesanan Awal Oli Mesin dan Busi}
+
+Rumus pada Bab 3 mengasumsikan stok kembali ke $S_j$ pada awal setiap siklus. Menurut pemilik, asumsi tersebut hanya berlaku untuk filter solar, lampu, dan kampas rem yang dibeli di toko lokal, sedangkan oli mesin dan sebagian busi dibeli dari luar kota dengan waktu 1 sampai 3 hari. Apabila waktu 3 hari tersebut diperhitungkan, konfigurasi TO-BE yang sama menghasilkan P1 28,26\%, hampir kembali ke P1 AS-IS. Konfigurasi terbaik untuk kondisi tersebut pun hanya mencapai 26,12\%. Kondisi ini tidak disimulasikan pada Bizagi, tetapi menurut identitas Y, P1 yang mendekati 30\% berarti sebagian besar $C_{\mathrm{stok}}$ akan hilang.
+
+Karena itu, desain TO-BE menetapkan bahwa pemilik memesan oli mesin dan busi sekitar 3 hari sebelum pengisian ulang mingguan berdasarkan catatan stok ERP. Pemesanan awal ini hanya mungkin dilakukan apabila pemilik mengetahui jumlah stok tanpa memeriksa rak, sehingga keputusan ini bergantung pada desain informasi yang sama dengan pengecekan pada layar ERP. \citet{Barratt2007} menyebut bahwa visibilitas terhadap tingkat persediaan diasumsikan meningkatkan kinerja organisasi. Penelitian ini tidak menguji asumsi tersebut, dan pemilik belum menyatakan bahwa ia akan memesan lebih awal. Pemesanan awal merupakan rancangan peneliti, sehingga $C_{\mathrm{stok}}$ sebesar 5,56 menit hanya berlaku apabila rancangan tersebut dijalankan.
+
+\subsection{Pemasangan Replikasi tanpa Bilangan Acak Bersama}
+
+Rencana pada Bab 3 memasangkan replikasi bernomor sama dengan harapan seed yang sama menghasilkan bilangan acak yang sama pada kedua skenario. Hasil pada Subbab \ref{sec:hasil-uji} menunjukkan bahwa seed 123 menghasilkan keluaran yang dapat diulang, tetapi tidak menyelaraskan bilangan acak antardiagram yang berbeda, sehingga korelasi Y antara S1 dan S2 mendekati nol. Uji berpasangan tetap dipakai karena selang kepercayaannya dihitung dari selisih $Z_j = X_{1j} - X_{2j}$ per replikasi \citep{Law2023}. Akibat yang terlihat adalah pemasangan tidak mempersempit selang kepercayaan. Ketelitian hasil tetap memadai karena setengah lebar selang untuk $D$ sebesar 0,43 menit pada hari biasa dan 2,49 menit pada hari ramai, keduanya di bawah batas 2,5 menit. Pada skenario \textit{what-if} P2 yang berada dalam satu berkas model, bilangan acak untuk elemen yang tidak diubah tetap sama antarvarian, dan hal ini terlihat dari selang kepercayaan pada Tabel \ref{tab:uji-h22} yang sempit.
+
+\subsection{Pembelian tanpa Sumber Daya Mekanik}
+
+Validasi tatap muka mengubah cara model menggambarkan pembelian. Sebelum koreksi, antrean menurut urutan kedatangan pada Bizagi membuat pesanan menunggu mekanik sebelum membeli, dengan $W_B$ 20,70 menit pada hari biasa dan 102,77 menit pada hari ramai. Menurut pemilik dan mekanik, waktu menunggu tersebut tidak terjadi karena mekanik mana pun yang luang langsung berangkat, dan apabila keduanya sibuk, mekanik dengan pekerjaan paling ringan menghentikan pekerjaannya. Pelepasan sumber daya dari aktivitas pembelian membuat model sesuai dengan keterangan tersebut, sehingga $W_B$ bernilai 0 pada seluruh skenario.
+
+Perubahan ini memiliki akibat pada utilisasi. Pada kenyataannya, mekanik yang berangkat membeli meninggalkan kendaraan yang sedang dikerjakannya, sedangkan pada model waktu pembelian tidak tercatat sebagai waktu sibuk mekanik. Utilisasi mekanik S1 pada model sebesar 46,97\% pada hari biasa dan 85,45\% pada hari ramai, sedangkan apabila waktu pembelian dimasukkan utilisasinya menjadi sekitar 50,6\% dan 92,3\%. Penundaan kendaraan yang ditinggalkan mekanik berada di luar Y karena Y berakhir ketika suku cadang tersedia di bengkel, tetapi penundaan tersebut menambah waktu penyelesaian kendaraan secara keseluruhan. Karena P1 TO-BE lebih rendah, pembelian pada TO-BE lebih jarang, sehingga penundaan semacam ini diperkirakan juga berkurang. Pernyataan terakhir merupakan hipotesis peneliti karena tidak diukur dalam penelitian ini.
+
+\section{Kaitan dengan Teori dan Penelitian Terdahulu}
+\label{sec:kaitan-teori}
+
+\citet{Reijers2005} menghimpun heuristik \textit{redesign} proses dan menilai dampaknya pada dimensi waktu, biaya, kualitas, dan fleksibilitas. Perubahan pada TO-BE sesuai dengan tiga heuristik tersebut. Pengecekan pada layar ERP yang menggantikan pengecekan fisik sesuai dengan heuristik \textit{integral technology}, yaitu penerapan teknologi baru untuk mengatasi kendala fisik, yang menurut \citet{Reijers2005} mengurangi waktu logistik tetapi memerlukan biaya pembelian, penerapan, dan pelatihan. Hasil penelitian ini sejalan dengan dimensi waktu, karena P3 turun dari 12,34 menjadi 2,84 menit dan menjadi sumber terbesar pengurangan Y. Dimensi biaya tidak dihitung dalam penelitian ini.
+
+Penempatan kedua aktivitas pencatatan setelah suku cadang diserahkan kepada mekanik, sejajar dengan perbaikan, sesuai dengan heuristik \textit{resequencing} dan \textit{parallelism} \citep{Reijers2005}. Penempatan ini membuat pencatatan tidak menambah Y. Pencatatan tetap menambah waktu sibuk pemilik, dan \citet{Reijers2005} menyebut \textit{parallelism} menambah kerumitan proses. Hasil simulasi menunjukkan bahwa tambahan waktu sibuk tersebut lebih kecil daripada waktu pengecekan yang dihemat, karena utilisasi pemilik pada S4 (32,28\%) lebih rendah daripada S1 (34,09\%). Penambahan aktivitas pencatatan sendiri tidak memiliki padanan heuristik pada \citet{Reijers2005}. Aktivitas tersebut ditambahkan karena pengecekan pada layar ERP memerlukan catatan keluar-masuk suku cadang sebagai sumber datanya. \citet{Reijers2005} juga tidak membahas persediaan, sehingga konfigurasi stok TO-BE disusun dengan dasar yang berbeda, yaitu rumus proporsi permintaan tidak terpenuhi dari \citet{Guijarro2012} dan seleksi dari \citet{Rinott1978}.
+
+Hasil TO-BE yang lebih cepat tidak berlaku umum pada setiap \textit{redesign} berbasis sistem. Pada \citet{Izzaty2024}, waktu proses TO-BE justru bertambah dari 600 menjadi 628 menit karena \textit{redesign} menambahkan aktivitas penyortiran ikan, penjualan daring, dan pembukuan. [Cek isi \citet{Bashir2024} sebelum dipakai: pada catatan proyek, \textit{redesign} berbasis ERP pada penelitian tersebut menghasilkan pengurangan yang lebih kecil daripada penghapusan aktivitas yang tidak bernilai tambah. Hapus kalimat ini apabila tidak sesuai dengan naskah aslinya.] Pada penelitian ini, aktivitas tambahan juga muncul pada TO-BE, tetapi letaknya di luar jalur yang diukur oleh Y. Perbandingan ini menunjukkan bahwa letak aktivitas tambahan ikut menentukan apakah TO-BE menjadi lebih cepat, dan ukuran waktu yang dipakai perlu disebut dengan jelas ketika hasil antarpenelitian dibandingkan.
+
+Pemakaian Bizagi untuk membandingkan proses AS-IS dan TO-BE pada pengadaan dan persediaan juga dilakukan oleh \citet{Firnanda2026}. Penelitian ini memakai pendekatan yang sama, lalu menambahkan pemilihan konfigurasi stok di luar Bizagi dan pemisahan pengurangan Y menurut faktor melalui empat skenario. Penambahan tersebut diperlukan untuk menjawab rumusan masalah kedua, karena perbandingan AS-IS dan TO-BE saja hanya menghasilkan pengurangan total.
+
+\citet{Holm2011} menyebut bahwa distribusi segitiga yang disusun dari estimasi pakar cenderung menaksir terlalu tinggi ekor dan rata-rata distribusi. Seluruh waktu aktivitas pada model ini memakai distribusi segitiga dari estimasi pemilik dan mekanik, sehingga nilai Y dalam menit mungkin lebih tinggi daripada kondisi nyata. Rentang estimasi pengecekan AS-IS (5 sampai 20 menit) lebih lebar daripada rentang pengecekan TO-BE (0,5 sampai 5 menit), sehingga taksiran berlebih pada AS-IS diperkirakan lebih besar dan $D$ dapat ikut terlalu tinggi. Pernyataan ini merupakan hipotesis peneliti. Analisis sensitivitas memberi batasnya: ketika modus waktu pengecekan digeser ke batas bawah, $D$ turun menjadi 13,97 menit, tetapi H1 tetap ditolak dan urutan faktor tidak berubah.
+
+\section{Keterbatasan Penelitian}
+\label{sec:keterbatasan}
+
+Hasil penelitian ini perlu dibaca dengan keterbatasan berikut.
+\begin{enumerate}
+  \item Seluruh parameter waktu, peluang, dan jumlah merupakan estimasi pemilik dan mekanik dengan periode acuan November 2025 sampai Januari 2026. Bengkel tidak memiliki catatan stok, catatan keluar-masuk, maupun catatan waktu per tahap, sehingga keluaran model hanya dapat diperiksa melalui validasi tatap muka dan tidak dapat dibandingkan dengan data kinerja nyata.
+  \item P1 TO-BE ditambatkan pada nilai 30\% dan dibagi menurut komposisi 13 kasus yang diingat responden. Permintaan setiap suku cadang diasumsikan berdistribusi Poisson dan saling bebas antarsuku cadang, dan kebutuhan kampas rem diasumsikan 1 set per pesanan.
+  \item $C_{\mathrm{stok}}$ bergantung pada pemesanan awal oli mesin dan busi. Tanpa pemesanan awal, P1 konfigurasi TO-BE menjadi 28,26\%, dan kondisi tersebut tidak disimulasikan pada Bizagi. Perhitungan untuk waktu pengisian 3 hari juga memakai pendekatan peneliti yang konservatif, bukan metode baku.
+  \item Antrean sumber daya pada Bizagi mengikuti urutan kedatangan tanpa prioritas aktivitas. Pada kenyataannya pemilik dapat mendahulukan pengecekan suku cadang daripada pembayaran, sehingga $W_C$ pada model dapat berbeda dari kondisi nyata.
+  \item Aktivitas pembelian tidak memakai sumber daya, sehingga utilisasi mekanik pada model tidak memuat waktu pembelian dan penundaan kendaraan yang ditinggalkan mekanik tidak terukur.
+  \item Token pada Bizagi tidak membawa data \citep{Bizagi_Help}, sehingga jenis pekerjaan pada gateway kedua diundi ulang dan tidak dipasangkan dengan gateway pertama. Hal ini memengaruhi waktu perbaikan lanjutan, tetapi tidak masuk ke Y secara langsung.
+  \item Model dimulai dalam keadaan kosong tanpa periode \textit{warm-up}, karena Bizagi tidak menyediakan pengaturan tersebut. \citet{Law2023} menyebut ketiadaan periode \textit{warm-up} sebagai salah satu kesalahan pada analisis keadaan tunak. Pada hari biasa, pengaruh awal ini diperkecil oleh 1000 kedatangan per replikasi.
+  \item Distribusi segitiga dari estimasi pakar cenderung menaksir terlalu tinggi rata-rata \citep{Holm2011}, sehingga nilai Y dalam menit lebih tepat dibaca sebagai perkiraan atas daripada nilai pasti.
+  \item Pekerjaan berat, pembelian dari luar kota pada saat pesanan menunggu, konfirmasi ulang harga, waktu pemasangan, dan antrean kendaraan berada di luar batasan penelitian, sehingga Y tidak mencakup seluruh waktu tunggu pelanggan.
+\end{enumerate}

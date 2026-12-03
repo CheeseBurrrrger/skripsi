@@ -1,0 +1,200 @@
+\newpage
+\chapter*{\LARGE Lampiran}
+\addcontentsline{toc}{section}{Lampiran}
+
+% Penanda isian: teks merah [ISI] hilang setelah diganti jawaban asli.
+\providecommand{\isi}[1][ISI]{\textcolor{red}{[#1]}}
+
+% ===== LAMPIRAN A (belum dibuat) =====
+\myappendix{Protokol Penelusuran Pustaka}
+\label{lamp:pustaka}
+\isi[Lampiran A otwwwwww]
+
+% ===== LAMPIRAN B =====
+\myappendix{Pedoman Wawancara Terstruktur dan Rekap Jawaban}
+\label{lamp:wawancara}
+
+Lampiran ini memuat daftar pertanyaan wawancara terstruktur, jawaban setiap responden, dan nilai yang dipakai sebagai parameter model. Lampiran ini juga memuat jejak jawaban tentang alur proses kerja ke model AS-IS dan TO-BE, serta rekap wawancara lanjutan yang melengkapi parameter lembar kerja konfigurasi stok.
+
+\subappendix{Pelaksanaan Wawancara}
+\label{lamp:wawancara-pelaksanaan}
+
+Wawancara terstruktur dilaksanakan dengan pemilik dan mekanik secara terpisah dan tatap muka pada 24 Oktober 2026 di kediaman masing-masing. Bagian P menanyakan alur proses kerja beserta pelaksana setiap langkah. Bagian A sampai D disusun dari aktivitas dan \textit{gateway} pada model AS-IS sehingga setiap pertanyaan berhubungan dengan satu parameter model. Pertanyaan tentang waktu dan jumlah meminta tiga nilai, yaitu nilai minimum, nilai paling sering, dan nilai maksimum, dengan acuan kondisi November 2025 sampai Januari 2026. Pertanyaan tentang proporsi diajukan dalam bentuk jumlah kejadian dari setiap 10 kendaraan atau 10 pesanan. Jawaban kedua responden yang sama atau berselisih kecil digabung menjadi satu nilai.
+
+\subappendix{Daftar Pertanyaan}
+\label{lamp:wawancara-pertanyaan}
+
+Tabel \ref{tab:lampB-pertanyaan} memuat daftar pertanyaan beserta elemen model dan parameter yang diisi oleh setiap pertanyaan. Nomor pertanyaan pada tabel ini dipakai kembali pada rekap jawaban. Jawaban Bagian P berupa uraian sehingga direkap pada Tabel \ref{tab:lampB-jejak}.
+
+\begin{small}
+\begin{longtable}{|p{0.05\linewidth}|p{0.43\linewidth}|p{0.22\linewidth}|p{0.18\linewidth}|}
+  \caption{Daftar pertanyaan wawancara terstruktur}
+  \label{tab:lampB-pertanyaan} \\
+  \hline
+  No & Pertanyaan & Elemen model & Parameter \\
+  \hline
+  \endfirsthead
+  \caption[]{Daftar pertanyaan wawancara terstruktur (lanjutan)} \\
+  \hline
+  No & Pertanyaan & Elemen model & Parameter \\
+  \hline
+  \endhead
+  \hline
+  \endfoot
+  \multicolumn{4}{|l|}{\textit{Bagian P. Alur proses kerja}} \\
+  \hline
+  P1 & Bagaimana alur sebuah kendaraan sejak datang sampai selesai dibayar? & Seluruh diagram & Urutan aktivitas dan \textit{gateway} \\
+  P2 & Siapa yang mengerjakan setiap langkah, dan apakah ada yang merangkap beberapa peran? & \textit{Lane} dan sumber daya & Pelaksana \\
+  P3 & Kapan kebutuhan suku cadang diketahui, dan bagaimana cara mengetahui suku cadang tersebut tersedia di bengkel? & Pengecekan ketersediaan & Cara pengecekan \\
+  P4 & Apa yang dilakukan apabila suku cadang tidak tersedia, siapa yang membeli, dan ke mana? & Jalur pembelian & Urutan aktivitas pembelian \\
+  P5 & Bagaimana jumlah stok ditentukan dan diisi ulang, dan apakah ada catatan keluar-masuk suku cadang? & \textit{Gateway} ketersediaan & Kondisi pengelolaan stok \\
+  \hline
+  \multicolumn{4}{|l|}{\textit{Bagian A. Kedatangan dan pekerjaan}} \\
+  \hline
+  A1 & Berapa kendaraan yang datang untuk service ringan dan/atau sedang dalam satu hari kerja biasa? & Kejadian awal & Waktu antarkedatangan \\
+  A2 & Berapa kendaraan yang datang untuk service ringan dan/atau sedang pada hari paling ramai? & Kejadian awal (hari ramai) & Jumlah kendaraan hari ramai \\
+  A3 & Dari 10 kendaraan yang datang untuk service, berapa yang pekerjaannya ringan, sedang, serta ringan dan sedang? & \textit{Gateway} jenis pekerjaan & Proporsi kelas pekerjaan \\
+  A4 & Berapa waktu standar pengerjaan setiap kelas pekerjaan? & Pembongkaran dan perbaikan lanjutan & Waktu per kelas \\
+  A5 & Dari 10 pelanggan yang menerima estimasi biaya, berapa yang setuju? & \textit{Gateway} persetujuan pelanggan & Proporsi setuju \\
+  \hline
+  \multicolumn{4}{|l|}{\textit{Bagian B. Aktivitas pemilik}} \\
+  \hline
+  B1 & Berapa menit diagnosis kerusakan satu kendaraan? & Diagnosis kerusakan & Waktu aktivitas \\
+  B2 & Berapa menit menyusun dan menyampaikan estimasi biaya? & Estimasi biaya & Waktu aktivitas \\
+  B3 & Berapa menit mengecek ketersediaan suku cadang di bengkel? & Pengecekan ketersediaan & Waktu aktivitas (P3) \\
+  B4 & Berapa menit pemeriksaan akhir (QC) satu kendaraan? & QC & Waktu aktivitas \\
+  B5 & Berapa menit proses pembayaran satu kendaraan? & Pembayaran & Waktu aktivitas \\
+  \hline
+  \multicolumn{4}{|l|}{\textit{Bagian C. Ketersediaan dan pembelian suku cadang}} \\
+  \hline
+  C1 & Dari 10 pesanan, berapa yang suku cadangnya tidak tersedia di bengkel sehingga harus membeli? & \textit{Gateway} ketersediaan & Proporsi tidak tersedia (P1) \\
+  C2 & Berapa menit menanyakan ketersediaan suku cadang ke toko langganan? & Menanyakan ke toko langganan & Waktu aktivitas \\
+  C3 & Dari 10 kali bertanya, berapa kali toko langganan memiliki suku cadang tersebut? & \textit{Gateway} ketersediaan di toko langganan & Proporsi tersedia \\
+  C4 & Berapa menit pembelian suku cadang ke toko lokal, termasuk perjalanan pulang-pergi dan antrean? & Pembelian di toko langganan atau toko lain & Waktu aktivitas (P2) \\
+  C5 & Siapa yang berangkat membeli suku cadang? & Pembelian & Pelaksana \\
+  C6 & Suku cadang apa yang paling sering habis atau tidak tersedia? & Lembar kerja stok & Suku cadang kandidat \\
+  \hline
+  \multicolumn{4}{|l|}{\textit{Bagian D. Ekspektasi aktivitas TO-BE}} \\
+  \hline
+  D1 & Apabila ketersediaan suku cadang dapat dilihat pada layar, berapa menit pengecekannya? & Pengecekan ketersediaan (TO-BE) & Waktu aktivitas (P3) \\
+  D2 & Berapa menit mencatat satu pengambilan atau satu penerimaan suku cadang? & Pencatatan pengambilan dan penerimaan & Waktu aktivitas \\
+\end{longtable}
+\end{small}
+
+\subappendix{Rekap Jawaban}
+\label{lamp:wawancara-rekap}
+
+Jawaban pemilik dan mekanik untuk setiap pertanyaan hanya berselisih kecil, sehingga keduanya digabung menjadi satu nilai pada Tabel \ref{tab:lampB-rekap}. Kolom responden menunjukkan pihak yang memberikan jawaban. Pertanyaan tentang proporsi, pelaksana, dan jenis suku cadang dijawab dalam satu nilai. Aktivitas permintaan kepada mekanik tidak ditanyakan dan diisi waktu tetap 1 menit sebagai asumsi.
+
+\begin{small}
+\begin{longtable}{|p{0.05\linewidth}|p{0.09\linewidth}|p{0.11\linewidth}|p{0.11\linewidth}|p{0.14\linewidth}|p{0.36\linewidth}|}
+  \caption{Rekap jawaban wawancara terstruktur}
+  \label{tab:lampB-rekap} \\
+  \hline
+  No & Minimum & Paling sering & Maksimum & Responden & Nilai pada model \\
+  \hline
+  \endfirsthead
+  \caption[]{Rekap jawaban wawancara terstruktur (lanjutan)} \\
+  \hline
+  No & Minimum & Paling sering & Maksimum & Responden & Nilai pada model \\
+  \hline
+  \endhead
+  \hline
+  \endfoot
+  A1 & 3 & \isi & 5 & Pemilik dan mekanik & Rata-rata 3,2 kendaraan per hari, dimasukkan sebagai Eksponensial negatif dengan rata-rata 131 menit \\
+  A2 & \multicolumn{3}{p{0.37\linewidth}|}{Sekitar 15 kendaraan yang datang untuk service ringan dan/atau sedang} & Pemilik dan mekanik & Skenario hari ramai memakai 12 kendaraan \\
+  A3 & \multicolumn{3}{p{0.37\linewidth}|}{Ringan 13\%, sedang 13\%, ringan dan sedang 74\%} & Pemilik dan mekanik & Proporsi pada \textit{gateway} jenis pekerjaan \\
+  A4 & \multicolumn{3}{p{0.37\linewidth}|}{\isi} & Pemilik & Setengah waktu standar per tahap. Ringan Segitiga (min 20, modus 30, maks 45), sedang Segitiga (min 35, modus 45, maks 90), ringan dan sedang Segitiga (min 55, modus 75, maks 135) \\
+  A5 & \multicolumn{3}{p{0.37\linewidth}|}{8 dari 10 pelanggan} & Pemilik dan mekanik & 80\% \\
+  B1 & 5 & 7 & 12 & Pemilik dan mekanik & Segitiga (min 5, modus 7, maks 12) \\
+  B2 & 5 & - & 10 & Pemilik dan mekanik & Seragam (5, 10) \\
+  B3 & 5 & 12 & 20 & Pemilik dan mekanik & Segitiga (min 5, modus 12, maks 20) \\
+  B4 & 5 & 12 & 20 & Pemilik dan mekanik & Segitiga (min 5, modus 12, maks 20) \\
+  B5 & 5 & 10 & 15 & Pemilik dan mekanik & Segitiga (min 5, modus 10, maks 15) \\
+  C1 & \multicolumn{3}{p{0.37\linewidth}|}{Sekitar 3 dari 10 pesanan} & Pemilik dan mekanik & 30\% \\
+  C2 & 3 & 5 & 8 & Pemilik & Segitiga (min 3, modus 5, maks 8) \\
+  C3 & \multicolumn{3}{p{0.37\linewidth}|}{Sekitar 6 dari 10 pertanyaan} & Pemilik & 60\% \\
+  C4 & 20 & 40 & 60 & Pemilik dan mekanik & Segitiga (min 20, modus 40, maks 60) \\
+  C5 & \multicolumn{3}{p{0.37\linewidth}|}{Mekanik} & Pemilik dan mekanik & Pembelian dilakukan mekanik \\
+  C6 & \multicolumn{3}{p{0.37\linewidth}|}{Busi, oli mesin, filter solar, lampu kota, lampu rem, dan kampas rem} & Pemilik dan mekanik & Suku cadang kandidat pada lembar kerja stok \\
+  D1 & 0,5 & 3 & 5 & Pemilik & Segitiga (min 0,5, modus 3, maks 5) \\
+  D2 & 5 & - & 10 & Pemilik & Seragam (5, 10) per aktivitas \\
+\end{longtable}
+\end{small}
+
+\subappendix{Jejak Jawaban Alur Proses ke Model}
+\label{lamp:wawancara-jejak}
+
+Tabel \ref{tab:lampB-jejak} merangkum jawaban Bagian P dan menunjukkan jejaknya ke elemen diagram AS-IS, perubahan pada diagram TO-BE, dan skenario yang memuat perubahan tersebut. Jawaban yang berkaitan dengan akar masalah pada Bab 1, yaitu tidak adanya catatan keluar-masuk suku cadang, menghasilkan perubahan pada cara memperoleh informasi stok. Jawaban bahwa stok ditetapkan dari penilaian pemilik menghasilkan perubahan pada konfigurasi stok. Jawaban lain tidak berkaitan dengan akar masalah sehingga elemennya sama pada AS-IS dan TO-BE.
+
+\begin{small}
+\begin{longtable}{|p{0.05\linewidth}|p{0.25\linewidth}|p{0.20\linewidth}|p{0.24\linewidth}|p{0.12\linewidth}|}
+  \caption{Jejak jawaban alur proses ke model AS-IS, model TO-BE, dan skenario}
+  \label{tab:lampB-jejak} \\
+  \hline
+  No & Jawaban & Elemen AS-IS & Perubahan TO-BE & Skenario \\
+  \hline
+  \endfirsthead
+  \caption[]{Jejak jawaban alur proses (lanjutan)} \\
+  \hline
+  No & Jawaban & Elemen AS-IS & Perubahan TO-BE & Skenario \\
+  \hline
+  \endhead
+  \hline
+  \endfoot
+  J1 & Kendaraan melewati diagnosis, estimasi biaya, persetujuan pelanggan, pembongkaran, perbaikan lanjutan, QC, dan pembayaran & Alur utama dan \textit{gateway} jenis pekerjaan & Tidak berubah & S1 sampai S4 \\
+  J2 & Pemilik merangkap \textit{service advisor}, \textit{partman}, dan kasir, sedangkan pekerjaan servis dilakukan dua mekanik & \textit{Lane} pemilik dan mekanik, sumber daya pemilik 1 orang dan mekanik 2 orang & Pencatatan stok menjadi tugas tambahan pemilik & S1 sampai S4 \\
+  J3 & Ketersediaan suku cadang diketahui dari ingatan atau dengan mencari di rak sambil membawa komponen lama & Pengecekan ketersediaan secara fisik & Pengecekan dari catatan stok pada ERP & S2 dan S4 \\
+  J4 & Bengkel tidak memiliki catatan keluar-masuk suku cadang (akar masalah pada Bab 1) & Tidak ada aktivitas pencatatan & Pencatatan pengambilan dan penerimaan suku cadang setelah suku cadang diserahkan kepada mekanik & S2 dan S4 \\
+  J5 & Jumlah stok ditetapkan dari penilaian pemilik tanpa catatan pemakaian & \textit{Gateway} ketersediaan 30\% & Konfigurasi stok dari lembar kerja dengan \textit{gateway} ketersediaan 19\% & S3 dan S4 \\
+  J6 & Apabila suku cadang tidak tersedia, pemilik menanyakan ke toko langganan, lalu mekanik membeli ke toko langganan atau mencari ke toko lain & Aktivitas menanyakan ke toko langganan, \textit{gateway} 60\%, dan dua aktivitas pembelian & Tidak berubah & S1 sampai S4 \\
+\end{longtable}
+\end{small}
+
+Perubahan J3 dan J4 membentuk faktor desain informasi stok, sedangkan perubahan J5 membentuk faktor konfigurasi stok. Skenario S2 hanya menerapkan perubahan desain informasi stok, skenario S3 hanya menerapkan perubahan konfigurasi stok, dan skenario S4 menerapkan keduanya. Pemisahan ini memungkinkan kontribusi setiap faktor terhadap pengurangan \textit{waiting time} diukur secara terpisah.
+
+\subappendix{Wawancara Lanjutan}
+\label{lamp:wawancara-lanjutan}
+
+Wawancara lanjutan dilakukan untuk melengkapi parameter yang belum tercakup pada wawancara pertama, terutama parameter lembar kerja konfigurasi stok. Validasi tatap muka pada 4 November 2026 juga menghasilkan keterangan baru tentang proses. Tabel \ref{tab:lampB-lanjutan} merangkum jawaban tersebut beserta pemakaiannya. Nilai bertanda * merupakan asumsi dengan alasan yang dijelaskan pada catatan Tabel \ref{tab:kebutuhan-stok}.
+
+\begin{small}
+\begin{longtable}{|p{0.13\linewidth}|p{0.17\linewidth}|p{0.38\linewidth}|p{0.22\linewidth}|}
+  \caption{Rekap wawancara lanjutan}
+  \label{tab:lampB-lanjutan} \\
+  \hline
+  Tanggal & Topik & Jawaban & Pemakaian \\
+  \hline
+  \endfirsthead
+  \caption[]{Rekap wawancara lanjutan (lanjutan)} \\
+  \hline
+  Tanggal & Topik & Jawaban & Pemakaian \\
+  \hline
+  \endhead
+  \hline
+  \endfoot
+  1--2 Nov 2026 & Busi & 7 dari 10 pesanan memerlukan busi. Stok busi sekitar 60 buah untuk setiap tipe & $\pi$ busi 0,7 dan stok AS-IS 60 buah* \\
+  4 Nov 2026 & Kebutuhan suku cadang & Setiap pesanan yang disetujui memerlukan suku cadang, dan sekitar 30\% di antaranya harus membeli ke luar bengkel & Konfirmasi \textit{gateway} ketersediaan 30\% \\
+  4 Nov 2026 & Pelaksana pembelian & Mekanik mana pun yang luang berangkat membeli. Apabila kedua mekanik sibuk, mekanik dengan pekerjaan paling ringan menghentikan pekerjaannya lalu berangkat & Aktivitas pembelian tanpa sumber daya pada model \\
+  4 Nov 2026 & Pengisian ulang stok & Oli mesin dan sebagian busi diisi ulang dari luar kota dalam 1 sampai 3 hari. Filter solar, lampu kota, lampu rem, dan kampas rem diisi ulang dari toko lokal & Asumsi pengisian ulang pada lembar kerja stok \\
+  4 Nov 2026 & Hari ramai & Kendaraan yang belum selesai dalam jam kerja menginap dan dilanjutkan pada hari berikutnya & Waktu model dalam menit kerja \\
+  4 Nov 2026 & Waktu pembelian & Rentang 20 sampai 60 menit dengan nilai paling sering 40 menit dibenarkan kembali. Satu kali pembelian ke satu toko biasanya 40 sampai 60 menit & Segitiga (min 20, modus 40, maks 60) tetap dipakai \\
+  5 Nov 2026 & Proporsi pesanan per suku cadang & Oli mesin 8 dari 10, filter solar 3 sampai 6 dari 10, kampas rem 2 sampai 3 dari 10, lampu sekitar 2 dari 10 & $\pi$ = 0,8, 0,45, 0,25, dan 0,2 \\
+  5, 9, dan 10 Nov 2026 & Unit per pesanan & Busi 3 sampai 4 buah. Oli 3,5 sampai 5 liter untuk mesin bensin dan 6 sampai 8 liter untuk mesin diesel. Filter solar 1 buah. Lampu tidak tentu & 3,5 buah, 5,5 liter*, 1 buah, dan 1,5 buah* \\
+  9 Nov 2026 & Stok AS-IS & Oli 84 sampai 96 liter, filter solar 3 sampai 5 buah, lampu 2 sampai 3 pak isi 20 & 90 liter, 4 buah, dan 50 buah \\
+  9 Nov 2026 & Stok kampas rem & 2 sampai 4 set & 3 set \\
+  9 Nov 2026 & Suku cadang di luar kandidat & Sekitar 4 dari 10 pesanan memerlukan suku cadang di luar kandidat & Tidak dipakai karena P1 AS-IS ditetapkan 30\% \\
+  10 Nov 2026 & Kampas rem & Jumlah 3 set yang disebut sebelumnya adalah jumlah per pengisian ulang & 1 set per pesanan* \\
+  10 Nov 2026 & Batas modal stok & Rp20.000.000, menggantikan Rp15.000.000 pada wawancara pertama & Batas modal pada lembar kerja stok \\
+\end{longtable}
+\end{small}
+
+% ===== LAMPIRAN C (belum dibuat) =====
+\myappendix{Dokumentasi Model Simulasi}
+\label{lamp:model}
+\isi[Lampiran C menyusul]
+
+% ===== LAMPIRAN D (belum dibuat) =====
+\myappendix{Lembar Kerja Konfigurasi Stok}
+\label{lamp:stok}
+\isi[Lampiran D menyusul]

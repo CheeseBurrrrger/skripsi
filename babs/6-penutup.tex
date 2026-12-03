@@ -1,0 +1,40 @@
+\newpage
+\chapter{PENUTUP}
+
+Bab ini memuat kesimpulan penelitian sebagai jawaban atas kedua rumusan masalah dan saran yang dapat dipakai sebagai dasar keputusan oleh pemilik bengkel maupun sebagai arah penelitian selanjutnya.
+
+\section{Kesimpulan}
+\label{sec:kesimpulan}
+
+Berdasarkan hasil pada Bab 4 dan pembahasan pada Bab 5, kesimpulan penelitian ini adalah sebagai berikut.
+\begin{enumerate}
+  \item Potensi pengurangan \textit{waiting time} melalui \textit{redesign} proses \textit{inventory management} dari sistem manual (AS-IS) menuju sistem terintegrasi ERP (TO-BE) pada bengkel ED Motor berkisar 15,79 sampai 18,10 menit per pesanan. Pada hari biasa, rata-rata \textit{waiting time} turun dari 29,42 menit menjadi 13,63 menit, atau berkurang 53,7\%. Pada hari ramai, \textit{waiting time} turun dari 35,43 menit menjadi 17,33 menit, atau berkurang 51,1\%. Batas bawah selang kepercayaan pengurangan pada kedua kondisi berada di atas nol, dan hasil bahwa TO-BE lebih cepat tetap berlaku pada keenam kondisi analisis sensitivitas dengan pengurangan antara 13,97 dan 18,23 menit. Besaran tersebut merupakan potensi, karena seluruh masukan model berasal dari estimasi pemilik dan mekanik dan tidak dapat dibandingkan dengan catatan kinerja bengkel.
+
+  \item Faktor proses yang paling berkontribusi terhadap pengurangan \textit{waiting time} adalah \textit{stock visibility time}, diikuti \textit{stockout rate}. Desain informasi stok menurunkan \textit{stock visibility time} dari 12,34 menjadi 2,84 menit dan menyumbang pengurangan 10,46 menit pada hari biasa serta 11,90 menit pada hari ramai. Konfigurasi stok menurunkan \textit{stockout rate} dari 29,75\% menjadi 18,83\% dan menyumbang 5,56 menit pada hari biasa serta 6,00 menit pada hari ramai. Kontribusi \textit{stock visibility time} lebih besar karena penurunan waktu pengecekan berlaku pada setiap pesanan, sedangkan penurunan \textit{stockout rate} hanya berlaku pada pesanan yang semula harus membeli. Interaksi antara perbaikan desain informasi dan perbaikan konfigurasi stok, yaitu selisih antara jumlah kedua kontribusi dan pengurangan ketika keduanya diterapkan bersamaan, tidak berbeda dari nol, sehingga kontribusi masing-masing tetap berlaku pada TO-BE yang memuat kedua perbaikan. \textit{Procurement lead time} tidak menyumbang secara langsung karena nilainya sama pada AS-IS dan TO-BE, tetapi memperbesar pengurangan. Pada \textit{procurement lead time} 20, 40, dan 60 menit, pengurangan berturut-turut sebesar 13,46, 15,49, dan 17,58 menit. Urutan faktor tersebut tidak berubah pada keenam kondisi analisis sensitivitas.
+
+  \item Kontribusi konfigurasi stok pada kesimpulan kedua berlaku dengan syarat oli mesin dan busi dipesan sekitar 3 hari sebelum pengisian ulang mingguan berdasarkan catatan stok ERP. Tanpa pemesanan awal tersebut, \textit{stockout rate} konfigurasi TO-BE menjadi 28,26\%, hampir sama dengan AS-IS, sehingga sebagian besar kontribusi konfigurasi stok hilang.
+\end{enumerate}
+
+\section{Saran}
+\label{sec:saran}
+
+Saran disusun dalam dua kelompok, yaitu saran bagi pemilik bengkel sebagai dasar keputusan perubahan proses persediaan dan saran bagi penelitian selanjutnya.
+
+\subsection{Saran bagi Pemilik Bengkel}
+
+\begin{enumerate}
+  \item Apabila perubahan dilakukan secara bertahap, hasil penelitian ini dapat menjadi dasar untuk mendahulukan pencatatan keluar-masuk suku cadang dan pengecekan ketersediaan melalui catatan stok ERP. Desain informasi stok memberikan kontribusi terbesar terhadap pengurangan \textit{waiting time}, dan catatan stok yang sama juga diperlukan untuk memesan oli mesin dan busi lebih awal.
+  \item Perubahan konfigurasi stok dapat dilakukan tanpa menambah modal di atas Rp20.000.000, yaitu dengan memindahkan sebagian modal dari oli mesin ke filter solar dan kampas rem yang stok AS-IS-nya lebih kecil daripada permintaan satu siklus. Perubahan ini perlu dijalankan bersama pemesanan awal oli mesin dan busi, karena tanpa pemesanan awal sebagian besar kontribusinya hilang.
+  \item Penelitian ini hanya menilai dimensi waktu. Sebelum memutuskan investasi sistem ERP, pemilik perlu memperhitungkan biaya pembelian, penerapan, dan pelatihan sistem serta tambahan waktu yang diperlukan untuk aktivitas pencatatan.
+  \item Bengkel umum skala kecil lain dengan pola pengelolaan suku cadang serupa dapat memakai urutan faktor pada penelitian ini sebagai dasar awal. Besarnya pengurangan perlu diperkirakan ulang dengan waktu bengkel masing-masing, terutama waktu pengecekan ketersediaan, karena pengurangan \textit{waiting time} paling peka terhadap parameter tersebut.
+\end{enumerate}
+
+\subsection{Saran bagi Penelitian Selanjutnya}
+
+\begin{enumerate}
+  \item Setelah pencatatan keluar-masuk suku cadang berjalan, penelitian selanjutnya dapat mengumpulkan catatan pemakaian suku cadang dan waktu per tahap pekerjaan, lalu memakainya untuk memperbarui parameter model dan membandingkan keluaran model dengan kondisi nyata. Catatan tersebut juga dapat menggantikan komposisi 13 kasus dan asumsi distribusi permintaan dalam menentukan \textit{stockout rate}.
+  \item Kondisi pengisian ulang oli mesin dan busi dengan waktu 1 sampai 3 hari perlu dihitung dengan metode \textit{periodic review} yang memperhitungkan waktu pengisian lebih dari nol, lalu disimulasikan sebagai skenario tersendiri agar besarnya kontribusi konfigurasi stok tanpa pemesanan awal dapat diukur.
+  \item Penelitian selanjutnya dapat memakai perangkat simulasi yang mendukung prioritas aktivitas, periode \textit{warm-up}, dan bilangan acak bersama antarskenario. Dengan pengaturan tersebut, pemilik dapat mendahulukan pengecekan suku cadang, mekanik yang membeli suku cadang dapat dimodelkan meninggalkan kendaraannya, dan penundaan kendaraan akibat pembelian dapat diukur.
+  \item Batasan penelitian dapat diperluas dengan memasukkan pekerjaan berat, pembelian dari luar kota pada saat pesanan menunggu, konfirmasi ulang harga, waktu pemasangan, dan antrean kendaraan, sehingga waktu yang diukur mendekati seluruh waktu tunggu pelanggan.
+  \item Dampak \textit{redesign} perlu dinilai juga pada dimensi biaya, kualitas, dan fleksibilitas \citep{Reijers2005}, terutama biaya sistem ERP dan beban tambahan pemilik dari aktivitas pencatatan, agar kelayakan investasi tidak hanya dinilai dari pengurangan waktu.
+\end{enumerate}

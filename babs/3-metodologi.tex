@@ -1,0 +1,228 @@
+\chapter{METODOLOGI PENELITIAN}
+\setlength{\parindent}{15pt}
+
+% Sumber: M01--M05 pada RDMC versi 2 Nov 2026.
+% Sitasi: natbib. \citep = (Penulis, Tahun); \citet = Penulis (Tahun).
+
+\section{Variabel Penelitian}
+\label{sec:variabel}
+
+Variabel penelitian diturunkan dari masalah penelitian pada Subbab 1.1, yaitu tingginya waktu tunggu pekerjaan servis akibat ketidaktersediaan suku cadang saat dibutuhkan, dan dari variabel pada rumusan masalah (Subbab 1.2). Penelitian ini memiliki satu variabel independen, satu variabel dependen, dan tiga faktor proses yang dianalisis pada rumusan masalah kedua.
+
+Variabel independen (X) adalah desain sistem \emph{inventory management} yang dimanipulasi pada dua level. Level AS-IS adalah pengelolaan stok tanpa catatan, pemilik mengetahui ketersediaan suku cadang dari ingatan atau pengecekan fisik dengan membawa komponen lama dan jumlah stok ditetapkan berdasarkan penilaian pribadi. Level TO-BE adalah proses yang terintegrasi ERP, yaitu pemilik membaca ketersediaan suku cadang dari catatan stok, mencatat setiap pengambilan dan penerimaan suku cadang, dan menyimpan jumlah stok sesuai konfigurasi hasil DOvS. Perbedaan kedua level dipisahkan menjadi dua faktor desain, yaitu desain informasi stok (cara memperoleh informasi ketersediaan beserta aktivitas pencatatan) dan konfigurasi stok (jenis dan jumlah unit suku cadang kandidat yang disimpan).
+
+Variabel dependen (Y) adalah \emph{waiting time}, yaitu waktu sejak suku cadang yang dibutuhkan diketahui setelah diagnosis dan pembongkaran sampai suku cadang tersebut berada di bengkel dan siap dipasang, diukur dalam satuan menit. Y terdiri atas waktu menunggu pemilik yang sedang mengerjakan pekerjaan lain, waktu pengecekan ketersediaan, dan apabila suku cadang tidak tersedia maka waktu yang dibutuhkan saat menanyakan ke toko langganan, waktu menunggu mekanik, serta waktu pembelian ke toko. Waktu diagnosis, waktu menunggu persetujuan atau konfirmasi ulang harga dari pelanggan, waktu pemasangan, dan antrean kendaraan sebelum dikerjakan tidak termasuk dalam Y. Nilai Y pada setiap replikasi simulasi adalah rata-rata atas seluruh pesanan yang dikerjakan.
+
+Faktor proses pada rumusan masalah kedua terdiri atas tiga variabel. \emph{Stockout rate} ($P_1$) adalah proporsi pesanan dengan sedikitnya satu suku cadang tidak tersedia di bengkel sehingga mekanik harus membelinya. \emph{Procurement lead time} ($P_2$) adalah waktu sejak mekanik berangkat membeli sampai kembali ke bengkel membawa suku cadang, termasuk antrean di toko, dalam satuan menit. \emph{Stock visibility time} ($P_3$) adalah durasi pengecekan untuk mengetahui apakah suku cadang yang dibutuhkan tersedia di bengkel, dalam satuan menit. $P_2$ bernilai sama pada AS-IS dan TO-BE karena perjalanan ke toko tidak berubah, sehingga pengaruhnya dianalisis melalui skenario \emph{what-if}.
+
+X tidak diberi skor karena nilainya ditetapkan peneliti sebagai dua level kategori, yaitu AS-IS dan TO-BE, sedangkan kategori skor berlaku pada variabel yang diukur. Y, $P_2$, dan $P_3$ merupakan \emph{net/difference score} karena setiap nilainya adalah durasi, yaitu selisih antara waktu selesai dan waktu mulai aktivitas yang dicatat simulasi untuk setiap pesanan, kemudian direratakan per replikasi. $P_1$ merupakan \emph{single-item score} karena diperoleh langsung dari hitungan, yaitu jumlah \emph{instance} aktivitas pembelian dibagi jumlah \emph{instance} aktivitas pengecekan. Pengurangan \emph{waiting time} dan kontribusi setiap faktor juga merupakan \emph{net/difference score} karena diperoleh dari selisih Y antar skenario.
+
+\section{Model Hipotesis Penelitian}
+\label{sec:model-hipotesis}
+
+Model hipotesis penelitian menghubungkan desain sistem \emph{inventory management} (X) dengan \emph{waiting time} (Y) melalui tiga faktor proses (Gambar~\ref{fig:model-hipotesis}). Hubungan X terhadap Y diuji pada rumusan masalah pertama. Pada rumusan masalah kedua, desain informasi stok memengaruhi Y melalui \emph{stock visibility time} ($P_3$), sedangkan konfigurasi stok memengaruhi Y melalui \emph{stockout rate} ($P_1$). \emph{Procurement lead time} ($P_2$) tidak berubah dari AS-IS ke TO-BE, tetapi menentukan tambahan waktu pada setiap pesanan yang mengalami \emph{stockout}, sehingga $P_2$ digambarkan memengaruhi hubungan $P_1$ terhadap Y.
+
+\begin{figure}[htbp]
+  \centering
+  % Ganti nama berkas sesuai gambar model hipotesis di folder proyek
+  \includegraphics[width=\textwidth]{babs/images/Model hipotesis penelitian.png}
+  \caption{Model Hipotesis Penelitian}
+  \label{fig:model-hipotesis}
+\end{figure}
+
+Hubungan tersebut mengikuti definisi operasional
+\begin{equation}
+  Y = P_3 + W_C + P_1 \times (T_L + P_2 + W_B),
+  \label{eq:y}
+\end{equation}
+dengan $W_C$ adalah rata-rata waktu menunggu pemilik sebelum pengecekan, $T_L$ adalah rata-rata waktu menanyakan ke toko langganan dan meminta mekanik mencari ke toko lain, dan $W_B$ adalah rata-rata waktu menunggu mekanik sebelum pembelian. Persamaan ini bukan model regresi. Persamaan ini menunjukkan bahwa penurunan $P_1$ mengurangi Y lebih besar ketika $P_2$ lebih panjang.
+
+Kedua hipotesis diuji pada desain faktorial $2 \times 2$ dengan $P_2$ tetap. Skenario S1 memakai desain informasi AS-IS dan konfigurasi stok AS-IS, S2 memakai desain informasi TO-BE dan konfigurasi stok AS-IS, S3 memakai desain informasi AS-IS dan konfigurasi stok TO-BE, dan S4 memakai desain informasi TO-BE dan konfigurasi stok TO-BE. S1 mewakili AS-IS dan S4 mewakili TO-BE. Kontribusi desain informasi stok didefinisikan sebagai $C_{\text{info}} = Y(S1) - Y(S2)$, sedangkan kontribusi konfigurasi stok didefinisikan sebagai $C_{\text{stok}} = Y(S1) - Y(S3)$.
+
+\begin{itemize}
+  \item $H1_0$: Rata-rata \emph{waiting time} pada TO-BE sama dengan atau lebih tinggi daripada rata-rata \emph{waiting time} pada AS-IS ($\mu_{S4} \geq \mu_{S1}$).
+  \item $H1_a$: Rata-rata \emph{waiting time} pada TO-BE lebih rendah daripada rata-rata \emph{waiting time} pada AS-IS ($\mu_{S4} < \mu_{S1}$).
+  \item $H2.1_0$: Kontribusi perubahan \emph{stockout rate} sama dengan kontribusi perubahan \emph{stock visibility time} terhadap pengurangan \emph{waiting time} ($\mu_{C_{\text{stok}}} = \mu_{C_{\text{info}}}$).
+  \item $H2.1_a$: Kontribusi perubahan \emph{stockout rate} berbeda dengan kontribusi perubahan \emph{stock visibility time} terhadap pengurangan \emph{waiting time} ($\mu_{C_{\text{stok}}} \neq \mu_{C_{\text{info}}}$).
+  \item $H2.2_0$: Pengurangan waiting time dari AS-IS ke TO-BE tidak berubah pada \emph{procurement lead time} 20, 40, dan 60 menit.
+  \item $H2.2_a$: Pengurangan \emph{waiting time} dari AS-IS ke TO-BE berubah pada \emph{procurement lead time} 20, 40, dan 60 menit.
+\end{itemize}
+
+Seluruh hipotesis merupakan hipotesis beda, yaitu H1 membandingkan rata-rata Y antara AS-IS dan TO-BE, H2.1 membandingkan besar kontribusi dua faktor, dan H2.2 membandingkan pengurangan Y antar level \emph{procurement lead time}.
+
+\section{Instrumen Penelitian}
+\label{sec:instrumen}
+
+Penelitian ini memakai tiga instrumen. Model proses bisnis dan simulasi pada Bizagi Modeler 4.0.0.112 menjadi tempat X dimanipulasi dan tempat Y, $P_1$, $P_2$, serta $P_3$ diukur. Pedoman wawancara terstruktur dipakai untuk memperoleh parameter model dari pemilik dan mekanik. Lembar kerja \emph{spreadsheet} dipakai untuk menghitung peluang \emph{stockout} setiap konfigurasi stok, menyeleksi konfigurasi, dan mengolah keluaran simulasi.
+
+Model AS-IS digambarkan dalam notasi BPMN dengan \emph{lane service advisor}, \emph{partman}, dan kasir yang seluruhnya dijalankan oleh pemilik, serta \emph{lane} mekanik. Alurnya dimulai dari kendaraan datang, diagnosis kerusakan, pemberian estimasi biaya, dan persetujuan pelanggan. Kendaraan yang disetujui melewati \emph{gateway} jenis pekerjaan (ringan, sedang, atau ringan dan sedang), lalu dibongkar oleh mekanik. Pemilik kemudian mengecek ketersediaan suku cadang dengan membawa komponen lama. Apabila suku cadang tidak tersedia, pemilik menanyakan ke toko langganan dan mekanik membeli ke toko langganan apabila barangnya tersedia, apabila tidak tersedia maka mekanik mencari ke toko suku cadang lain. Setelah suku cadang siap, kendaraan melewati \emph{gateway} jenis pekerjaan kedua untuk perbaikan lanjutan, kemudian QC dan pembayaran oleh pemilik. Karena token pada simulasi Bizagi tidak membawa data \citep{Bizagi_Help}, kelas pekerjaan pada \emph{gateway} kedua diundi kembali dengan proporsi yang sama dan tidak dipasangkan dengan kelas pada pembongkaran. Penyederhanaan ini tidak mengubah komponen Y secara langsung karena waktu pembongkaran dan perbaikan lanjutan berada di luar Y dan keduanya hanya menentukan beban mekanik.
+
+Model TO-BE disusun sebagai diagram terpisah dari salinan model AS-IS dengan tiga perubahan, pertama pemilik membaca ketersediaan suku cadang dari catatan ERP, mencatat setiap pengambilan suku cadang dari rak, dan mencatat suku cadang hasil pembelian sebagai penerimaan barang. Kedua aktivitas pencatatan diletakkan setelah suku cadang diserahkan kepada mekanik sehingga berada di luar Y, tetapi tetap menambah waktu sibuk pemilik. Aktivitas yang sama pada kedua diagram diberi nama yang sama agar keluaran keduanya diolah dengan cara yang sama.
+
+Model dijalankan pada dua tingkat simulasi Bizagi. Tingkat validasi memastikan alur AS-IS dan TO-BE berjalan sampai akhir proses. Tingkat analisis sumber daya dipakai untuk pengukuran, dengan pemilik (satu orang) dan mekanik (dua orang) sebagai sumber daya, dan setiap aktivitas memakai satu orang dari satu jenis sumber daya. Pada tingkat ini, waktu aktivitas diisi dengan waktu kerja aktual, keterlambatan akibat sumber daya yang tidak tersedia ditampilkan, dan keluaran per sumber daya memuat utilisasi \citep{Bizagi_Help}. Bizagi melayani antrean sumber daya menurut urutan kedatangan karena prioritas aktivitas tidak dapat diatur, sehingga waktu menunggu mekanik sebelum pembelian dapat lebih panjang daripada kondisi nyata, ketika mekanik pemegang kendaraan langsung berangkat. Tingkat analisis kalender tidak dipakai, sehingga waktu pada model dihitung sebagai menit kerja tanpa jam tutup.
+
+Token yang tidak membawa data \citep{Bizagi_Help} juga membuat jumlah stok tidak dapat dimodelkan di dalam Bizagi. Peluang \emph{stockout} setiap konfigurasi stok dihitung pada lembar kerja, lalu dimasukkan sebagai persentase pada \emph{gateway} ketersediaan suku cadang. Bizagi menerima persentase \emph{gateway} dalam bilangan bulat, sehingga peluang tersebut dibulatkan ke persen terdekat. Dengan demikian, Bizagi berperan sebagai pengevaluasi setiap konfigurasi stok, sedangkan penyusunan dan seleksi konfigurasi dilakukan pada lembar kerja.
+
+Kebijakan pengisian ulang stok pada TO-BE adalah \emph{periodic review order-up-to}, yaitu setiap $R = 7$ hari pemilik mengisi ulang suku cadang $j$ sampai $S_j$ unit. Permintaan suku cadang $j$ dalam satu siklus diasumsikan berdistribusi Poisson,
+\begin{equation}
+  D_j \sim \text{Poisson}(\lambda_j R).
+\end{equation}
+Proporsi permintaan suku cadang $j$ yang tidak terpenuhi dari stok adalah $E[(D_j - S_j)^+] / E[D_j]$, yaitu komplemen dari \emph{fill rate} tradisional pada kebijakan \emph{periodic review} \citep{Guijarro2012}, dengan
+\begin{equation}
+  E[(D_j - S_j)^+] = \sum_{d > S_j} (d - S_j)\, P(D_j = d).
+\end{equation}
+Rumus ini mengasumsikan stok kembali ke $S_j$ pada awal setiap siklus karena pengisian ulang dilakukan di toko langganan pada hari yang sama. Rumus tradisional ini cenderung menaksir \emph{fill rate} terlalu rendah \citep{Guijarro2012}, sehingga peluang \emph{stockout} pada TO-BE tidak ditaksir terlalu optimistis. Peluang suatu pesanan harus membeli suku cadang $j$ adalah
+\begin{equation}
+  q_j = \pi_j \left[ (1 - c_j) + c_j \frac{E[(D_j - S_j)^+]}{E[D_j]} \right],
+\end{equation}
+dengan $\pi_j$ adalah proporsi pesanan yang memerlukan suku cadang $j$ dan $c_j$ adalah proporsi kebutuhan suku cadang $j$ yang tipenya disimpan. Peluang \emph{stockout} per pesanan adalah
+\begin{equation}
+  P_1 = 1 - (1 - p_0) \prod_j (1 - q_j),
+\end{equation}
+dengan $p_0$ adalah peluang pesanan memerlukan suku cadang di luar kandidat. Kebutuhan antarsuku cadang diasumsikan saling bebas.
+
+Reliabilitas instrumen simulasi dijaga dengan \emph{seed} yang tetap. Pengujian awal menunjukkan bahwa skenario dengan \emph{seed} dan masukan yang sama menghasilkan keluaran yang identik, sehingga hasil dapat diulang, sedangkan variasi acak antarreplikasi dilaporkan melalui selang kepercayaan. Pedoman wawancara disusun dari aktivitas dan \emph{gateway} pada model AS-IS sehingga setiap pertanyaan berhubungan dengan satu parameter model.
+
+Validitas instrumen model diperiksa melalui langkah berikut.
+\begin{enumerate}
+  \item Pada tingkat validasi, seluruh token harus mencapai akhir proses dan jumlah token pada setiap jalur \emph{gateway} harus sesuai dengan persentase yang dimasukkan.
+  \item Sebuah \emph{run} uji pada tingkat analisis sumber daya memastikan bahwa rata-rata dan total waktu aktivitas pada keluaran Bizagi sudah memuat waktu menunggu sumber daya, sehingga komponen Y tidak dijumlahkan dua kali.
+  \item Utilisasi mekanik dan jumlah kendaraan yang selesai diperiksa untuk memastikan model tidak menumpuk antrean tanpa batas.
+  \item Proporsi pesanan yang memerlukan pembelian pada model AS-IS harus sesuai dengan estimasi pemilik dan mekanik, yaitu sekitar 30\%.
+  \item Pemilik dan mekanik memeriksa diagram AS-IS, pelaksana setiap aktivitas, dan hasil simulasi AS-IS (validasi tatap muka).
+\end{enumerate}
+
+\begin{table}[htbp]
+  \centering
+  \caption{Instrumen dan Cara Pengukuran Variabel}
+  \label{tab:instrumen}
+  {\small
+  \begin{tabularx}{\textwidth}{|p{0.22\textwidth}|p{0.28\textwidth}|X|}
+    \hline
+    \textbf{Variabel} & \textbf{Instrumen} & \textbf{Cara Pengukuran} \\
+    \hline
+    X: desain sistem \emph{inventory management} & Model BPMN AS-IS dan TO-BE pada Bizagi Modeler, lembar kerja konfigurasi stok & Dimanipulasi melalui diagram (desain informasi stok) dan persentase \emph{gateway} ketersediaan (konfigurasi stok) \\
+    \hline
+    Y: \emph{waiting time} & Hasil \emph{What-if analysis} tingkat analisis sumber daya & Jumlah total waktu aktivitas pengecekan, menanyakan ke toko langganan, permintaan kepada mekanik, pembelian di toko langganan, dan pencarian di toko lain, dibagi jumlah \emph{instance} pengecekan \\
+    \hline
+    $P_1$: \emph{stockout rate} & Hasil \emph{What-if analysis} & Jumlah \emph{instance} kedua aktivitas pembelian dibagi jumlah \emph{instance} pengecekan \\
+    \hline
+    $P_2$: \emph{procurement lead time} & Hasil \emph{What-if analysis} & Total waktu kedua aktivitas pembelian dikurangi total waktu menunggu sumber daya, dibagi jumlah \emph{instance} pembelian \\
+    \hline
+    $P_3$: \emph{stock visibility time} & Hasil \emph{What-if analysis} & Total waktu aktivitas pengecekan dikurangi total waktu menunggu sumber daya, dibagi jumlah \emph{instance} pengecekan \\
+    \hline
+    Parameter masukan & Pedoman wawancara terstruktur & Nilai minimum, paling sering, dan maksimum dari pemilik dan mekanik \\
+    \hline
+  \end{tabularx}
+  }
+\end{table}
+
+\section{Pengumpulan Data}
+\label{sec:pengumpulan-data}
+
+Data penelitian terdiri atas dua jenis. Data pertama adalah parameter masukan model yang bersumber dari estimasi pemilik dan mekanik ED Motor, yaitu orang yang menjalankan proses dalam ruang lingkup. Data kedua adalah keluaran simulasi dari model Bizagi Modeler yang disusun dengan parameter tersebut. ED Motor tidak memiliki catatan stok maupun catatan waktu, sehingga seluruh parameter waktu, proporsi, dan pemakaian suku cadang berasal dari estimasi pemilik dan mekanik.
+
+Parameter masukan dikumpulkan melalui wawancara terstruktur dengan pemilik dan mekanik secara terpisah pada 24 Oktober 2026 dikediaman masing masing secara tatap muka. Setiap pertanyaan tentang waktu dan jumlah meminta nilai minimum, nilai yang paling sering, dan nilai maksimum, dengan acuan kondisi November 2025 sampai Januari 2026, yaitu periode yang sama dengan 13 kasus keterlambatan pada Bab 1. Jawaban yang sama dari kedua responden digabung menjadi satu nilai. Harga suku cadang tidak diberikan oleh pemilik, sehingga harga acuan diambil peneliti dari \emph{e-commerce} pada 25 Oktober 2026 dan dipakai hanya untuk batas modal stok. Parameter yang dipakai pada model AS-IS tercantum pada Tabel~\ref{tab:parameter}. Estimasi tiga nilai dimasukkan sebagai distribusi segitiga, padahal distribusi segitiga yang disusun dari estimasi cenderung menaksir terlalu tinggi ekor dan rata-ratanya \citep{Holm2011}, sehingga pengaruh parameter estimasi diperiksa melalui analisis sensitivitas.
+
+{\small
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{|p{0.25\textwidth}|p{0.11\textwidth}|p{0.30\textwidth}|p{0.24\textwidth}|}
+\caption{Parameter Model AS-IS}
+\label{tab:parameter}\\
+\hline
+\textbf{Elemen} & \textbf{Pelaksana} & \textbf{Nilai (menit atau proporsi)} & \textbf{Sumber} \\
+\hline
+\endfirsthead
+\multicolumn{4}{l}{\emph{Tabel~\ref{tab:parameter} (lanjutan)}}\\
+\hline
+\textbf{Elemen} & \textbf{Pelaksana} & \textbf{Nilai (menit atau proporsi)} & \textbf{Sumber} \\
+\hline
+\endhead
+Waktu antarkedatangan, hari biasa & - & Eksponensial negatif, rata-rata 131 & 420 menit kerja per hari dibagi 3,2 kendaraan non-berat (estimasi 3 sampai 5 kendaraan per hari) \\
+\hline
+Diagnosis kerusakan & Pemilik & Distribusi Segitiga (min 5, modus 7, maks 12) & Estimasi pemilik dan mekanik \\
+\hline
+Estimasi biaya & Pemilik & Distribusi Seragam (5, 10) & Estimasi pemilik dan mekanik \\
+\hline
+Pelanggan setuju & - & 80\% & Estimasi pemilik dan mekanik \\
+\hline
+Jenis pekerjaan: ringan, sedang, ringan dan sedang & - & 13\%, 13\%, 74\% & Estimasi pemilik dan mekanik (7 dan 7 dari 10 kendaraan) \\
+\hline
+Pembongkaran dan perbaikan lanjutan per kelas & Mekanik & Ringan Distribusi Segitiga (min 20, modus 30, maks 45); sedang Distribusi Segitiga (min 35, modus 45, maks 90); ringan dan sedang Distribusi Segitiga (min 55, modus 75, maks 135) & Setengah dari waktu standar per kelas menurut pemilik \\
+\hline
+Pengecekan ketersediaan & Pemilik & Distribusi Segitiga (min 5, modus 12, maks 20) & Estimasi pemilik dan mekanik \\
+\hline
+Suku cadang tidak tersedia & - & 30\% & Estimasi pemilik dan mekanik \\
+\hline
+Menanyakan ke toko langganan & Pemilik & Distribusi Segitiga (min 3, modus 5, maks 8) & Estimasi pemilik (``sekitar 5 menit'') \\
+\hline
+Tersedia di toko langganan & - & 60\% & Estimasi pemilik \\
+\hline
+Permintaan kepada mekanik & Pemilik & Tetap 1 & Asumsi peneliti \\
+\hline
+Pembelian di toko langganan atau toko lain & Mekanik & Distribusi Segitiga (min 20, modus 40, maks 60) & Estimasi pemilik dan mekanik (pulang-pergi dan antrean) \\
+\hline
+QC & Pemilik & Distribusi Segitiga (min 5, modus 12, maks 20) & Estimasi pemilik dan mekanik \\
+\hline
+Pembayaran & Pemilik & Distribusi Segitiga (min 5, modus 10, maks 15) & Estimasi pemilik dan mekanik (``sekitar 10 menit'') \\
+\hline
+Pengecekan pada layar ERP (TO-BE) & Pemilik & Distribusi Segitiga (min 0,5, modus 3, maks 5) & Ekspektasi pemilik \\
+\hline
+Pencatatan pengambilan dan penerimaan (TO-BE) & Pemilik & Distribusi Seragam (5, 10) per aktivitas & Ekspektasi pemilik \\
+\hline
+\end{longtable}
+}
+
+Data keluaran simulasi dikumpulkan dengan prosedur berikut.
+\begin{enumerate}
+  \item Model AS-IS dijalankan pada tingkat validasi, kemudian pada tingkat analisis sumber daya. Hasilnya diperiksa sesuai langkah pemeriksaan instrumen pada Subbab 3.3, lalu diperiksa oleh pemilik dan mekanik.
+  \item Model TO-BE disusun dan dijalankan pada tingkat validasi.
+  \item Konfigurasi stok disusun dari kombinasi jumlah tipe dan jumlah unit suku cadang kandidat yang nilai stoknya tidak melebihi batas modal Rp15.000.000 menurut estimasi pemilik. Suku cadang kandidat adalah suku cadang yang paling sering habis menurut pemilik, yaitu busi, oli mesin, filter solar, lampu kota, dan lampu rem, ditambah kampas rem karena tipe yang disimpan hanya memenuhi 3 sampai 4 dari 10 kebutuhan menurut estimasi pemilik. $P_1$ setiap konfigurasi dihitung pada lembar kerja, dan paling banyak 20 konfigurasi dengan $P_1$ terendah yang memenuhi batas modal dipilih sebagai kandidat. Setiap kandidat disimulasikan pada model TO-BE sebanyak $n_0 = 20$ replikasi pada tahap pertama dengan \emph{seed} yang berbeda untuk setiap konfigurasi, lalu ditambah replikasi pada tahap kedua dengan \emph{seed} yang berbeda dari tahap pertama sesuai prosedur Rinott \citep{Rinott1978}. Konfigurasi terpilih menjadi konfigurasi stok TO-BE.
+  \item Skenario S1 sampai S4 pada hari biasa dijalankan masing-masing sebanyak 30 replikasi melalui \emph{What-if analysis} \citep{Bizagi_Help} dengan \emph{seed} 123 yang ditetapkan sebelum hasil dilihat. Setiap replikasi berisi 1000 kedatangan kendaraan dengan durasi skenario 120 hari, sehingga seluruh kedatangan selesai diproses. Kecukupan 30 replikasi diperiksa dari lebar selang kepercayaan selisih rata-rata \citep{Law2023}.
+  \item Skenario hari ramai menjalankan S1 sampai S4 sebagai simulasi satu hari kerja yang berakhir ketika seluruh kendaraan hari itu selesai \citep{Law2023}: 12 kendaraan non-berat (estimasi paling ramai 15 kendaraan), waktu antarkedatangan rata-rata 35 menit, durasi 3 hari, dan 100 replikasi.
+  \item Skenario \emph{what-if procurement lead time} menjalankan S1 dan S4 pada hari biasa dengan waktu pembelian tetap 20, 40, dan 60 menit.
+  \item Skenario sensitivitas menjalankan S1 dan S4 pada hari biasa dengan nilai paling sering setiap parameter waktu dalam Y digeser ke batas bawah dan ke batas atas estimasinya.
+  \item Hasil \emph{What-if analysis} diekspor ke \emph{spreadsheet}, kemudian Y, $P_1$, $P_2$, dan $P_3$ dihitung untuk setiap replikasi sesuai Tabel~\ref{tab:instrumen}.
+\end{enumerate}
+
+Simulasi dijalankan pada Oktober sampai November 2026 dengan Bizagi Modeler versi 4.0.0.112 pada perangkat peneliti. Beberapa variabel lain dapat memengaruhi Y dan dikendalikan sebagai berikut. Kedatangan kendaraan, jenis pekerjaan, dan kebutuhan pembelian bersifat acak, sehingga distribusi dan \emph{seed} yang sama dipakai pada skenario yang dibandingkan. Kesibukan pemilik sebagai \emph{service advisor}, \emph{partman}, dan kasir dimodelkan sebagai aktivitas yang memakai sumber daya pemilik, sedangkan kesibukan mekanik dimodelkan melalui waktu pekerjaan per kelas. Pekerjaan berat yang menginap beberapa hari, pembelian ke luar kota, pembelian untuk mengisi ulang stok tanpa pesanan yang menunggu, dan konfirmasi ulang harga kepada pelanggan berada di luar batasan penelitian. Model hari biasa dimulai dalam keadaan kosong karena Bizagi tidak menyediakan pengaturan periode pemanasan, dan pengaruh keadaan awal tersebut diperkecil dengan 1000 kedatangan per replikasi. Bias estimasi pemilik dan mekanik ditangani melalui analisis sensitivitas.
+
+\section{Analisis Data}
+\label{sec:analisis-data}
+
+Analisis data dilakukan dalam lima tahap. Seluruh perhitungan memakai nilai per replikasi dari keluaran simulasi.
+
+\textbf{Tahap 1: seleksi konfigurasi stok.} Prosedur \citet{Rinott1978} dipakai untuk memilih konfigurasi stok dengan rata-rata Y terendah. Setiap konfigurasi $i$ dijalankan sebanyak $n_0 = 20$ replikasi pada tahap pertama, dan simpangan bakunya $S_i$ dihitung. Jumlah replikasi total setiap konfigurasi adalah
+\begin{equation}
+  N_i = \max\left\{ n_0, \left\lceil \left( \frac{h S_i}{\delta} \right)^2 \right\rceil \right\}.
+\end{equation}
+Prosedur \citet{Rinott1978} dirumuskan untuk memilih rata-rata terbesar sehingga diterapkan pada $-Y$. Konstanta $h$ dihitung secara numerik dari persamaan integral pada \citet{Rinott1978} untuk $k$ konfigurasi, $n_0 = 20$, dan $1 - \alpha = 0{,}95$. Konfigurasi dengan rata-rata Y terendah dari $N_i$ replikasi dipilih. Prosedur ini menjamin peluang memilih konfigurasi terbaik sekurang-kurangnya $1 - \alpha$ apabila konfigurasi terbaik lebih rendah sekurang-kurangnya $\delta$ daripada konfigurasi lain \citep{Rinott1978}. Nilai $\delta$ ditetapkan peneliti sebesar 5 menit, yaitu selisih \emph{waiting time} terkecil yang dianggap berarti dalam pemilihan konfigurasi stok. Karena konfigurasi stok hanya masuk ke model melalui persentase \emph{gateway} ketersediaan, urutan Y antarkonfigurasi diperkirakan mengikuti urutan $P_1$, dan prosedur ini memastikan bahwa pilihan tersebut tetap berlaku ketika waktu menunggu sumber daya ikut diperhitungkan.
+
+\textbf{Tahap 2: analisis deskriptif.} Rata-rata, simpangan baku, dan selang kepercayaan 95\% dihitung untuk Y, $P_1$, $P_2$, $P_3$, $W_C$, $W_B$, serta utilisasi pemilik dan mekanik pada setiap skenario.
+
+\textbf{Tahap 3: pengujian H1 untuk rumusan masalah pertama.} Untuk setiap replikasi $j$ dihitung selisih $D_j = Y_j(S1) - Y_j(S4)$. Rata-rata D dan selang kepercayaannya dihitung dengan uji t berpasangan satu arah pada $\alpha = 0{,}05$ \citep{Law2023}. $H1_0$ ditolak apabila batas bawah selang kepercayaan satu arah 95\% untuk D lebih besar dari nol. Besarnya pengurangan dinyatakan dalam menit (rata-rata D) dan dalam persen (rata-rata D dibagi rata-rata Y pada S1). Kenormalan D diperiksa dengan uji Shapiro-Wilk, dan uji peringkat bertanda Wilcoxon dipakai apabila kenormalan tidak terpenuhi. Apabila setengah lebar selang kepercayaan 95\% untuk D melebihi 2,5 menit, yaitu setengah dari $\delta$, jumlah replikasi ditambah menjadi $n \times (\text{setengah lebar teramati} / 2{,}5)^2$ dengan pembulatan ke atas \citep{Law2023}.
+
+\textbf{Tahap 4: pengujian H2 untuk rumusan masalah kedua.} Untuk setiap replikasi dihitung $C_{\text{info}} = Y(S1) - Y(S2)$, $C_{\text{stok}} = Y(S1) - Y(S3)$, dan interaksi $I = Y(S1) - Y(S2) - Y(S3) + Y(S4)$, sehingga pengurangan total $Y(S1) - Y(S4)$ sama dengan $C_{\text{info}} + C_{\text{stok}} - I$. Rata-rata dan selang kepercayaan 95\% dihitung untuk ketiganya, bersama perubahan $P_1$ dan $P_3$ pada skenario yang sama. H2.1 diuji dengan uji t berpasangan dua arah pada selisih $C_{\text{stok}} - C_{\text{info}}$. Interaksi dianggap tidak berarti apabila selang kepercayaan I memuat nol. H2.2 diuji dengan uji t berpasangan pada selisih pengurangan $Y(S1) - Y(S4)$ antara \emph{procurement lead time} 60 dan 20 menit serta antara 40 dan 20 menit, dengan $\alpha = 0{,}025$ untuk setiap perbandingan (koreksi Bonferroni). $P_2$ bernilai sama pada AS-IS dan TO-BE, sehingga kontribusi langsungnya terhadap pengurangan \emph{waiting time} bernilai nol dan peran $P_2$ dinyatakan sebagai perubahan pengurangan waiting time per perubahan \emph{procurement lead time}. Rumusan masalah kedua dijawab oleh faktor dengan kontribusi terbesar di antara \emph{stockout rate} dan \emph{stock visibility time}, disertai besarnya peran \emph{procurement lead time} terhadap pengurangan tersebut.
+
+\textbf{Tahap 5: analisis sensitivitas.} Tahap 3 dan Tahap 4 diulang pada skenario hari ramai dan pada skenario sensitivitas parameter. Hasil dinyatakan tetap apabila keputusan H1 dan urutan kontribusi faktor tidak berubah.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Pemetaan Rumusan Masalah, Hipotesis, Metode Analisis, dan Keluaran}
+  \label{tab:pemetaan}
+  {\small
+  \begin{tabularx}{\textwidth}{|p{0.14\textwidth}|p{0.09\textwidth}|X|p{0.28\textwidth}|}
+    \hline
+    \textbf{Rumusan masalah} & \textbf{Hipotesis} & \textbf{Metode analisis} & \textbf{Keluaran} \\
+    \hline
+    RM1 & H1 & Uji t berpasangan satu arah pada $D = Y(S1) - Y(S4)$ & Pengurangan \emph{waiting time} dalam menit dan persen, selang kepercayaan 95\%, nilai p \\
+    \hline
+    RM2 & H2.1 & Desain faktorial $2 \times 2$, uji t berpasangan pada $C_{\text{stok}} - C_{\text{info}}$, selang kepercayaan interaksi & Kontribusi \emph{stockout rate} dan \emph{stock visibility time} beserta urutannya \\
+    \hline
+    RM2 & H2.2 & Skenario \emph{what-if procurement lead time} 20, 40, dan 60 menit dengan uji t berpasangan pada selisih pengurangan antarlevel & Perubahan pengurangan \emph{waiting time} terhadap \emph{procurement lead time} \\
+    \hline
+    Pendukung RM1 dan RM2 & - & Prosedur Rinott & Konfigurasi stok TO-BE yang dipakai pada S3 dan S4 \\
+    \hline
+  \end{tabularx}
+  }
+\end{table}

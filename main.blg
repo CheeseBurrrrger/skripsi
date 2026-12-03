@@ -1,0 +1,65 @@
+This is BibTeX, Version 0.99e
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: main.aux
+Reallocating 'name_of_file' (item size: 1) to 23 items.
+A level-1 auxiliary file: babs/1-pendahuluan.aux
+Reallocating 'name_of_file' (item size: 1) to 28 items.
+A level-1 auxiliary file: babs/2-landasan-pustaka.aux
+Reallocating 'name_of_file' (item size: 1) to 22 items.
+A level-1 auxiliary file: babs/3-metodologi.aux
+Reallocating 'name_of_file' (item size: 1) to 17 items.
+A level-1 auxiliary file: babs/4-hasil.aux
+Reallocating 'name_of_file' (item size: 1) to 22 items.
+A level-1 auxiliary file: babs/5-pembahasan.aux
+Reallocating 'name_of_file' (item size: 1) to 19 items.
+A level-1 auxiliary file: babs/6-penutup.aux
+Reallocating 'name_of_file' (item size: 1) to 10 items.
+Reallocating 'name_of_file' (item size: 1) to 8 items.
+The style file: apalike.bst
+Reallocating 'name_of_file' (item size: 1) to 13 items.
+A level-1 auxiliary file: lampiran.aux
+Database file #1: referensi.bib
+Warning--there's a number but no volume in HarboeChaman2025
+Warning--there's a number but no volume in Radasanu2016
+You've used 46 entries,
+            1935 wiz_defined-function locations,
+            792 strings with 12978 characters,
+and the built_in function-call counts, 18612 in all, are:
+= -- 1870
+> -- 665
+< -- 40
++ -- 217
+- -- 211
+* -- 1573
+:= -- 3161
+add.period$ -- 142
+call.type$ -- 46
+change.case$ -- 332
+chr.to.int$ -- 46
+cite$ -- 48
+duplicate$ -- 730
+empty$ -- 1364
+format.name$ -- 303
+if$ -- 3698
+int.to.chr$ -- 1
+int.to.str$ -- 0
+missing$ -- 44
+newline$ -- 235
+num.names$ -- 144
+pop$ -- 267
+preamble$ -- 1
+purify$ -- 332
+quote$ -- 0
+skip$ -- 557
+stack$ -- 0
+substring$ -- 1424
+swap$ -- 108
+text.length$ -- 8
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 274
+warning$ -- 2
+while$ -- 168
+width$ -- 0
+write$ -- 601
+(There were 2 warnings)
