@@ -19,47 +19,49 @@ The style file: apalike.bst
 Reallocating 'name_of_file' (item size: 1) to 13 items.
 A level-1 auxiliary file: lampiran.aux
 Database file #1: referensi.bib
+Warning--I didn't find a database entry for "Hayes2022"
+Warning--I didn't find a database entry for "Sekaran2016"
 Warning--there's a number but no volume in HarboeChaman2025
 Warning--there's a number but no volume in Radasanu2016
-You've used 46 entries,
+You've used 47 entries,
             1935 wiz_defined-function locations,
-            792 strings with 12978 characters,
-and the built_in function-call counts, 18612 in all, are:
-= -- 1870
-> -- 665
+            800 strings with 13153 characters,
+and the built_in function-call counts, 18992 in all, are:
+= -- 1904
+> -- 688
 < -- 40
-+ -- 217
-- -- 211
-* -- 1573
-:= -- 3161
-add.period$ -- 142
-call.type$ -- 46
-change.case$ -- 332
-chr.to.int$ -- 46
-cite$ -- 48
-duplicate$ -- 730
-empty$ -- 1364
-format.name$ -- 303
-if$ -- 3698
++ -- 225
+- -- 219
+* -- 1606
+:= -- 3231
+add.period$ -- 145
+call.type$ -- 47
+change.case$ -- 341
+chr.to.int$ -- 47
+cite$ -- 49
+duplicate$ -- 744
+empty$ -- 1387
+format.name$ -- 312
+if$ -- 3770
 int.to.chr$ -- 1
 int.to.str$ -- 0
-missing$ -- 44
-newline$ -- 235
-num.names$ -- 144
-pop$ -- 267
+missing$ -- 46
+newline$ -- 240
+num.names$ -- 147
+pop$ -- 278
 preamble$ -- 1
-purify$ -- 332
+purify$ -- 341
 quote$ -- 0
-skip$ -- 557
+skip$ -- 566
 stack$ -- 0
-substring$ -- 1424
-swap$ -- 108
+substring$ -- 1436
+swap$ -- 109
 text.length$ -- 8
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 274
+type$ -- 278
 warning$ -- 2
-while$ -- 168
+while$ -- 170
 width$ -- 0
-write$ -- 601
-(There were 2 warnings)
+write$ -- 614
+(There were 4 warnings)

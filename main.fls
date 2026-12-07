@@ -230,9 +230,12 @@ OUTPUT babs\3-metodologi.aux
 INPUT .\babs\3-metodologi.tex
 INPUT .\babs\3-metodologi.tex
 INPUT babs\3-metodologi.tex
-INPUT .\babs\images\Model hipotesis penelitian.png
-INPUT .\babs\images\Model hipotesis penelitian.png
-INPUT .\babs\images\Model hipotesis penelitian.png
+INPUT .\babs\images\diagram-alir.png
+INPUT .\babs\images\diagram-alir.png
+INPUT .\babs\images\diagram-alir.png
+INPUT .\babs\images\Model hipotesis penelitian latest.png
+INPUT .\babs\images\Model hipotesis penelitian latest.png
+INPUT .\babs\images\Model hipotesis penelitian latest.png
 INPUT D:\latex\MikTex\fonts\tfm\public\cm\cmmi10.tfm
 INPUT D:\latex\MikTex\fonts\tfm\public\cm\cmsy10.tfm
 INPUT D:\latex\MikTex\fonts\tfm\public\cm\cmex10.tfm

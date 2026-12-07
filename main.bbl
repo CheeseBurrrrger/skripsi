@@ -75,6 +75,11 @@ DeHoratius, N. and Raman, A. (2008).
 \newblock Inventory record inaccuracy: An empirical analysis.
 \newblock {\em Management Science}, 54(4):627--641.
 
+\bibitem[Dumas et~al., 2018]{Dumas2018}
+Dumas, M., La~Rosa, M., Mendling, J., and Reijers, H.~A. (2018).
+\newblock {\em Fundamentals of Business Process Management}.
+\newblock Springer, 2 edition.
+
 \bibitem[{El Kassis} et~al., 2023]{ElKassis2023}
 {El Kassis}, M., Trousset, F., Zacharewicz, G., and Daclin, N. (2023).
 \newblock Incremental transformation of {BPSim}-enriched {BPMN} models into

@@ -12,19 +12,20 @@
 
 % ===== LAMPIRAN B =====
 \myappendix{Pedoman Wawancara Terstruktur dan Rekap Jawaban}
+\setcounter{table}{0}\renewcommand{\thetable}{B.\arabic{table}}
 \label{lamp:wawancara}
 
-Lampiran ini memuat daftar pertanyaan wawancara terstruktur, jawaban setiap responden, dan nilai yang dipakai sebagai parameter model. Lampiran ini juga memuat jejak jawaban tentang alur proses kerja ke model AS-IS dan TO-BE, serta rekap wawancara lanjutan yang melengkapi parameter lembar kerja konfigurasi stok.
+Daftar pertanyaan wawancara terstruktur dan rekap jawabannya disajikan bersama nilai parameter yang masuk ke model. Setelah itu, jawaban tentang alur kerja dihubungkan dengan model AS-IS dan TO-BE, dan bagian terakhir berisi rekap wawancara lanjutan untuk lembar kerja konfigurasi stok.
 
 \subappendix{Pelaksanaan Wawancara}
 \label{lamp:wawancara-pelaksanaan}
 
-Wawancara terstruktur dilaksanakan dengan pemilik dan mekanik secara terpisah dan tatap muka pada 24 Oktober 2026 di kediaman masing-masing. Bagian P menanyakan alur proses kerja beserta pelaksana setiap langkah. Bagian A sampai D disusun dari aktivitas dan \textit{gateway} pada model AS-IS sehingga setiap pertanyaan berhubungan dengan satu parameter model. Pertanyaan tentang waktu dan jumlah meminta tiga nilai, yaitu nilai minimum, nilai paling sering, dan nilai maksimum, dengan acuan kondisi November 2025 sampai Januari 2026. Pertanyaan tentang proporsi diajukan dalam bentuk jumlah kejadian dari setiap 10 kendaraan atau 10 pesanan. Jawaban kedua responden yang sama atau berselisih kecil digabung menjadi satu nilai.
+Pemilik dan mekanik diwawancarai secara terpisah dan tatap muka pada 24 Oktober 2026 di kediaman masing-masing. Bagian P berisi pertanyaan tentang alur kerja dan siapa yang mengerjakan setiap langkah, sedangkan Bagian A sampai D disusun dari aktivitas dan \textit{gateway} model AS-IS agar setiap pertanyaan mengisi satu parameter. Untuk waktu dan jumlah, responden menyebut nilai minimum, nilai yang paling sering, dan nilai maksimum selama November 2025 sampai Januari 2026. Proporsi ditanyakan sebagai jumlah kejadian dari setiap 10 kendaraan atau 10 pesanan. Jawaban kedua responden yang sama atau hanya berselisih kecil dicatat sebagai satu nilai.
 
 \subappendix{Daftar Pertanyaan}
 \label{lamp:wawancara-pertanyaan}
 
-Tabel \ref{tab:lampB-pertanyaan} memuat daftar pertanyaan beserta elemen model dan parameter yang diisi oleh setiap pertanyaan. Nomor pertanyaan pada tabel ini dipakai kembali pada rekap jawaban. Jawaban Bagian P berupa uraian sehingga direkap pada Tabel \ref{tab:lampB-jejak}.
+Setiap pertanyaan pada Tabel \ref{tab:lampB-pertanyaan} dipasangkan dengan elemen model dan parameter yang diisinya, dan nomornya dipakai lagi pada tabel rekap. Jawaban Bagian P berupa uraian, karena itu dirangkum terpisah pada Tabel \ref{tab:lampB-jejak}.
 
 \begin{small}
 \begin{longtable}{|p{0.05\linewidth}|p{0.43\linewidth}|p{0.22\linewidth}|p{0.18\linewidth}|}
@@ -84,7 +85,7 @@ Tabel \ref{tab:lampB-pertanyaan} memuat daftar pertanyaan beserta elemen model d
 \subappendix{Rekap Jawaban}
 \label{lamp:wawancara-rekap}
 
-Jawaban pemilik dan mekanik untuk setiap pertanyaan hanya berselisih kecil, sehingga keduanya digabung menjadi satu nilai pada Tabel \ref{tab:lampB-rekap}. Kolom responden menunjukkan pihak yang memberikan jawaban. Pertanyaan tentang proporsi, pelaksana, dan jenis suku cadang dijawab dalam satu nilai. Aktivitas permintaan kepada mekanik tidak ditanyakan dan diisi waktu tetap 1 menit sebagai asumsi.
+Pada setiap pertanyaan, jawaban pemilik dan mekanik hanya berselisih kecil, maka keduanya dicatat sebagai satu nilai pada Tabel \ref{tab:lampB-rekap}. Kolom responden menyebut siapa yang menjawab. Proporsi, pelaksana, dan jenis suku cadang dijawab dengan satu nilai, bukan tiga. Waktu permintaan kepada mekanik tidak ditanyakan dan diisi 1 menit tetap sebagai asumsi.
 
 \begin{small}
 \begin{longtable}{|p{0.05\linewidth}|p{0.09\linewidth}|p{0.11\linewidth}|p{0.11\linewidth}|p{0.14\linewidth}|p{0.36\linewidth}|}
@@ -101,10 +102,10 @@ Jawaban pemilik dan mekanik untuk setiap pertanyaan hanya berselisih kecil, sehi
   \endhead
   \hline
   \endfoot
-  A1 & 3 & \isi & 5 & Pemilik dan mekanik & Rata-rata 3,2 kendaraan per hari, dimasukkan sebagai Eksponensial negatif dengan rata-rata 131 menit \\
+  A1 & 3 & - & 5 & Pemilik dan mekanik & Rata-rata 3,2 kendaraan per hari, dimasukkan sebagai Eksponensial negatif dengan rata-rata 131 menit \\
   A2 & \multicolumn{3}{p{0.37\linewidth}|}{Sekitar 15 kendaraan yang datang untuk service ringan dan/atau sedang} & Pemilik dan mekanik & Skenario hari ramai memakai 12 kendaraan \\
   A3 & \multicolumn{3}{p{0.37\linewidth}|}{Ringan 13\%, sedang 13\%, ringan dan sedang 74\%} & Pemilik dan mekanik & Proporsi pada \textit{gateway} jenis pekerjaan \\
-  A4 & \multicolumn{3}{p{0.37\linewidth}|}{\isi} & Pemilik & Setengah waktu standar per tahap. Ringan Segitiga (min 20, modus 30, maks 45), sedang Segitiga (min 35, modus 45, maks 90), ringan dan sedang Segitiga (min 55, modus 75, maks 135) \\
+  A4 & \multicolumn{3}{p{0.37\linewidth}|}{Ringan 40, 60, 90. Sedang 70, 90, 180. Ringan dan sedang 110, 150, 270 (minimum, paling sering, maksimum)} & Pemilik & Setengah waktu standar per tahap. Ringan Segitiga (min 20, modus 30, maks 45), sedang Segitiga (min 35, modus 45, maks 90), ringan dan sedang Segitiga (min 55, modus 75, maks 135) \\
   A5 & \multicolumn{3}{p{0.37\linewidth}|}{8 dari 10 pelanggan} & Pemilik dan mekanik & 80\% \\
   B1 & 5 & 7 & 12 & Pemilik dan mekanik & Segitiga (min 5, modus 7, maks 12) \\
   B2 & 5 & - & 10 & Pemilik dan mekanik & Seragam (5, 10) \\
@@ -125,7 +126,7 @@ Jawaban pemilik dan mekanik untuk setiap pertanyaan hanya berselisih kecil, sehi
 \subappendix{Jejak Jawaban Alur Proses ke Model}
 \label{lamp:wawancara-jejak}
 
-Tabel \ref{tab:lampB-jejak} merangkum jawaban Bagian P dan menunjukkan jejaknya ke elemen diagram AS-IS, perubahan pada diagram TO-BE, dan skenario yang memuat perubahan tersebut. Jawaban yang berkaitan dengan akar masalah pada Bab 1, yaitu tidak adanya catatan keluar-masuk suku cadang, menghasilkan perubahan pada cara memperoleh informasi stok. Jawaban bahwa stok ditetapkan dari penilaian pemilik menghasilkan perubahan pada konfigurasi stok. Jawaban lain tidak berkaitan dengan akar masalah sehingga elemennya sama pada AS-IS dan TO-BE.
+Tabel \ref{tab:lampB-jejak} merangkum jawaban Bagian P, elemen AS-IS yang dibentuk dari jawaban itu, perubahannya pada TO-BE, dan skenario tempat perubahan tersebut diuji. Perubahan hanya berasal dari dua hal. Tidak adanya catatan keluar-masuk suku cadang, yang menjadi akar masalah pada Bab 1, mengubah cara pemilik mengetahui ketersediaan stok, dan penetapan stok berdasarkan penilaian pemilik mengubah konfigurasi stok. Jawaban lain tidak berkaitan dengan akar masalah, sehingga elemennya sama pada kedua model.
 
 \begin{small}
 \begin{longtable}{|p{0.05\linewidth}|p{0.25\linewidth}|p{0.20\linewidth}|p{0.24\linewidth}|p{0.12\linewidth}|}
@@ -151,12 +152,12 @@ Tabel \ref{tab:lampB-jejak} merangkum jawaban Bagian P dan menunjukkan jejaknya 
 \end{longtable}
 \end{small}
 
-Perubahan J3 dan J4 membentuk faktor desain informasi stok, sedangkan perubahan J5 membentuk faktor konfigurasi stok. Skenario S2 hanya menerapkan perubahan desain informasi stok, skenario S3 hanya menerapkan perubahan konfigurasi stok, dan skenario S4 menerapkan keduanya. Pemisahan ini memungkinkan kontribusi setiap faktor terhadap pengurangan \textit{waiting time} diukur secara terpisah.
+J3 dan J4 menjadi faktor desain informasi stok, sedangkan J5 menjadi faktor konfigurasi stok. S2 hanya memakai perubahan informasi, S3 hanya memakai perubahan konfigurasi stok, dan S4 memakai keduanya, sehingga sumbangan masing-masing faktor terhadap pengurangan \textit{waiting time} dapat dihitung sendiri-sendiri.
 
 \subappendix{Wawancara Lanjutan}
 \label{lamp:wawancara-lanjutan}
 
-Wawancara lanjutan dilakukan untuk melengkapi parameter yang belum tercakup pada wawancara pertama, terutama parameter lembar kerja konfigurasi stok. Validasi tatap muka pada 4 November 2026 juga menghasilkan keterangan baru tentang proses. Tabel \ref{tab:lampB-lanjutan} merangkum jawaban tersebut beserta pemakaiannya. Nilai bertanda * merupakan asumsi dengan alasan yang dijelaskan pada catatan Tabel \ref{tab:kebutuhan-stok}.
+Wawancara lanjutan melengkapi parameter yang belum ditanyakan pada wawancara pertama, terutama untuk lembar kerja konfigurasi stok. Validasi tatap muka pada 4 November 2026 juga memberi keterangan baru tentang proses. Tabel \ref{tab:lampB-lanjutan} mencatat jawaban tersebut dan tempat setiap jawaban dipakai, sedangkan alasan nilai bertanda * dijelaskan pada catatan Tabel \ref{tab:kebutuhan-stok}.
 
 \begin{small}
 \begin{longtable}{|p{0.13\linewidth}|p{0.17\linewidth}|p{0.38\linewidth}|p{0.22\linewidth}|}
@@ -194,7 +195,51 @@ Wawancara lanjutan dilakukan untuk melengkapi parameter yang belum tercakup pada
 \label{lamp:model}
 \isi[Lampiran C menyusul]
 
-% ===== LAMPIRAN D (belum dibuat) =====
-\myappendix{Lembar Kerja Konfigurasi Stok}
+% Lampiran D: lembar kerja konfigurasi stok.
+% Letakkan setelah \appendix dan setelah Lampiran A sampai C supaya hurufnya D.
+\chapter{LEMBAR KERJA KONFIGURASI STOK}
 \label{lamp:stok}
-\isi[Lampiran D menyusul]
+
+\section{Model Permintaan dan Peluang \emph{Stockout}}
+
+Kebijakan pengisian ulang stok pada TO-BE adalah \emph{periodic review order-up-to}, yaitu setiap $R = 7$ hari pemilik mengisi ulang suku cadang $j$ sampai $S_j$ unit. Permintaan suku cadang $j$ dalam satu siklus diasumsikan berdistribusi Poisson,
+\begin{equation}
+  D_j \sim \text{Poisson}(\lambda_j R),
+  \label{eq:lampd-poisson}
+\end{equation}
+dengan $\lambda_j$ adalah jumlah pesanan per hari dikali proporsi pesanan yang memerlukan suku cadang $j$ ($\pi_j$) dan jumlah unit per pesanan. Proporsi permintaan suku cadang $j$ yang tidak terpenuhi dari stok adalah $E[(D_j - S_j)^+] / E[D_j]$, yaitu komplemen dari \emph{fill rate} tradisional pada kebijakan \emph{periodic review} \citep{Guijarro2012}, dengan
+\begin{equation}
+  E[(D_j - S_j)^+] = \sum_{d > S_j} (d - S_j)\, P(D_j = d).
+  \label{eq:lampd-unmet}
+\end{equation}
+Rumus ini mengasumsikan stok kembali ke $S_j$ pada awal setiap siklus karena pengisian ulang dilakukan di toko langganan pada hari yang sama. Rumus tradisional ini cenderung menaksir \emph{fill rate} terlalu rendah \citep{Guijarro2012}. Peluang suatu pesanan harus membeli suku cadang $j$ adalah
+\begin{equation}
+  q_j = \pi_j \left[ (1 - c_j) + c_j \frac{E[(D_j - S_j)^+]}{E[D_j]} \right],
+  \label{eq:lampd-q}
+\end{equation}
+dengan $c_j$ adalah proporsi kebutuhan suku cadang $j$ yang tipenya disimpan. Peluang \emph{stockout} per pesanan adalah
+\begin{equation}
+  P_1 = 1 - (1 - p_0) \prod_j (1 - q_j),
+  \label{eq:lampd-p1}
+\end{equation}
+dengan $p_0$ adalah peluang pesanan memerlukan suku cadang di luar kandidat. Kebutuhan antarsuku cadang diasumsikan saling bebas. Penerapan rumus ini pada pelaksanaan penelitian, termasuk penambatan $P_1$ pada nilai 30\% dan pembagiannya menurut 13 kasus keterlambatan, dilaporkan pada Subbab~\ref{sec:hasil-stok}.
+
+\section{Jumlah Replikasi pada Prosedur Rinott}
+
+Pada prosedur dua tahap \citet{Rinott1978}, setiap konfigurasi $i$ dijalankan sebanyak $n_0$ replikasi pada tahap pertama, lalu simpangan bakunya $S_i$ dihitung. Jumlah replikasi total setiap konfigurasi adalah
+\begin{equation}
+  N_i = \max\left\{ n_0, \left\lceil \left( \frac{h S_i}{\delta} \right)^2 \right\rceil \right\}.
+  \label{eq:lampd-rinott}
+\end{equation}
+Prosedur \citet{Rinott1978} dirumuskan untuk memilih rata-rata terbesar, sehingga diterapkan pada $-Y$. Konstanta $h$ dihitung secara numerik dari persamaan integral pada \citet{Rinott1978} untuk $k$ konfigurasi, $n_0 = 20$, dan $1 - \alpha = 0{,}95$.
+
+% TODO Lampiran D.3: tabel tautan produk dan tanggal akses setiap harga acuan (dirujuk Subbab 4.1.3).
+% Aktifkan setelah tautan diisi; jangan dicetak dalam keadaan kosong.
+% \section{Tautan Harga Acuan}
+% \begin{tabular}{|l|l|l|}
+% \hline
+% Suku cadang & Tautan produk & Tanggal akses \\
+% \hline
+% Busi DCPR & ... & ... \\
+% \hline
+% \end{tabular}
