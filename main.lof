@@ -2,8 +2,3 @@
 \contentsline {figure}{\numberline {1.1}{\ignorespaces Diagram \emph {Fishbone} Keterlambatan Pekerjaan Servis}}{2}{}%
 \contentsline {figure}{\numberline {3.1}{\ignorespaces Diagram Alir Penelitian}}{20}{}%
 \contentsline {figure}{\numberline {3.2}{\ignorespaces Model Hipotesis Penelitian}}{22}{}%
-\contentsline {figure}{\numberline {4.1}{\ignorespaces Model BPMN AS-IS}}{37}{}%
-\contentsline {figure}{\numberline {4.2}{\ignorespaces Model BPMN TO-BE}}{39}{}%
-\contentsline {figure}{\numberline {4.3}{\ignorespaces \textit {Boxplot waiting time} S1 (AS-IS) dan S4 (TO-BE) pada hari biasa dan hari ramai}}{45}{}%
-\contentsline {figure}{\numberline {4.4}{\ignorespaces \textit {Boxplot} kontribusi pengurangan Y, $C_{\mathrm {info}}$ (S1 $-$ S2) dan $C_{\mathrm {stok}}$ (S1 $-$ S3), pada hari biasa dan hari ramai}}{46}{}%
-\contentsline {figure}{\numberline {4.5}{\ignorespaces \textit {Boxplot} pengurangan $R = Y(\mathrm {S1}) - Y(\mathrm {S4})$ pada \textit {procurement lead time} 20, 40, dan 60 menit, hari biasa}}{47}{}%

@@ -1,7 +1,7 @@
 \newpage
 \chapter{PEMBAHASAN}
 
-Bab ini menafsirkan hasil pada Bab 4 sebagai jawaban atas kedua rumusan masalah, menjelaskan penyebab hasil tersebut berdasarkan keluaran simulasi dan keterangan pemilik dan mekanik, membahas keputusan peneliti selama pelaksanaan, mengaitkan hasil dengan teori dan penelitian terdahulu, lalu menyebutkan keterbatasan penelitian. Seluruh parameter masukan model berasal dari estimasi pemilik dan mekanik, sehingga setiap besaran dalam bab ini dibaca sebagai potensi dan bukan sebagai kinerja bengkel yang terukur.
+Bab ini menafsirkan hasil pada Bab 4 sebagai jawaban atas kedua rumusan masalah, menjelaskan penyebab hasil tersebut berdasarkan keluaran simulasi dan keterangan pemilik dan mekanik, membahas keputusan penulis selama pelaksanaan, mengaitkan hasil dengan teori dan penelitian terdahulu, lalu menyebutkan keterbatasan penelitian. Seluruh parameter masukan model berasal dari estimasi pemilik dan mekanik, sehingga setiap besaran dalam bab ini dibaca sebagai potensi dan bukan sebagai kinerja bengkel yang terukur.
 
 \section{Jawaban Rumusan Masalah Pertama}
 \label{sec:jawaban-rm1}
@@ -48,14 +48,14 @@ Sebaran Y pada hari ramai jauh lebih lebar (Gambar \ref{fig:boxplot-y}) karena s
 
 Pada identitas Y, P2 hanya muncul dalam bentuk $\mathrm{P1} \times \mathrm{P2}$. Selisih Y antara S1 dan S4 karenanya bertambah sebesar selisih P1 untuk setiap tambahan satu menit P2. Hasil \textit{what-if} sesuai dengan perkiraan tersebut. Pengurangan naik sekitar 0,103 menit untuk setiap tambahan satu menit P2 ($4{,}12 / 40$), hampir sama dengan selisih P1 antara S1 dan S4 pada ketiga varian, yaitu sekitar 0,105 (29,57\% menjadi 19,03\%). Bagi bengkel, hasil ini berarti manfaat konfigurasi stok TO-BE lebih besar ketika toko pemasok lebih jauh atau antreannya lebih panjang. Persentase pengurangan justru mengecil dari 57,8\% menjadi 50,1\%, karena Y S1 bertambah lebih cepat daripada pengurangannya, sebab S1 memiliki lebih banyak pesanan yang membeli.
 
-\section{Keputusan Peneliti selama Pelaksanaan}
+\section{Keputusan Penulis selama Pelaksanaan}
 \label{sec:keputusan}
 
-Empat keputusan diambil peneliti ketika hasil pelaksanaan tidak sesuai dengan rencana pada Bab 3, ditambah satu perubahan model akibat validasi tatap muka. Tabel \ref{tab:keputusan} merangkum kelima keputusan tersebut, dan uraiannya disajikan setelah tabel.
+Empat keputusan diambil penulis ketika hasil pelaksanaan tidak sesuai dengan rencana pada Bab 3, ditambah satu perubahan model akibat validasi tatap muka. Tabel \ref{tab:keputusan} merangkum kelima keputusan tersebut, dan uraiannya disajikan setelah tabel.
 
 \begin{table}[htbp]
   \centering
-  \caption{Keputusan peneliti selama pelaksanaan dan akibatnya terhadap hasil}
+  \caption{Keputusan penulis selama pelaksanaan dan akibatnya terhadap hasil}
   \label{tab:keputusan}
   \resizebox{\textwidth}{!}{%
   \begin{tabular}{|p{3.2cm}|p{5.2cm}|p{5.6cm}|}
@@ -123,7 +123,7 @@ Hasil penelitian ini perlu dibaca dengan keterbatasan berikut.
 \begin{enumerate}
   \item Seluruh parameter waktu, peluang, dan jumlah merupakan estimasi pemilik dan mekanik dengan periode acuan November 2025 sampai Januari 2026. Bengkel tidak memiliki catatan stok, catatan keluar-masuk, maupun catatan waktu per tahap, sehingga keluaran model hanya dapat diperiksa melalui validasi tatap muka dan tidak dapat dibandingkan dengan data kinerja nyata.
   \item P1 TO-BE ditambatkan pada nilai 30\% dan dibagi menurut komposisi 13 kasus yang diingat responden. Permintaan setiap suku cadang diasumsikan berdistribusi Poisson dan saling bebas antarsuku cadang, dan kebutuhan kampas rem diasumsikan 1 set per pesanan.
-  \item $C_{\mathrm{stok}}$ bergantung pada pemesanan awal oli mesin dan busi. Tanpa pemesanan awal, P1 konfigurasi TO-BE menjadi 28,26\%, dan kondisi tersebut tidak disimulasikan pada Bizagi. Perhitungan untuk waktu pengisian 3 hari juga memakai pendekatan peneliti yang konservatif, bukan metode baku.
+  \item $C_{\mathrm{stok}}$ bergantung pada pemesanan awal oli mesin dan busi. Tanpa pemesanan awal, P1 konfigurasi TO-BE menjadi 28,26\%, dan kondisi tersebut tidak disimulasikan pada Bizagi. Perhitungan untuk waktu pengisian 3 hari juga memakai pendekatan penulis yang konservatif, bukan metode baku.
   \item Antrean sumber daya pada Bizagi mengikuti urutan kedatangan tanpa prioritas aktivitas. Pada kenyataannya pemilik dapat mendahulukan pengecekan suku cadang daripada pembayaran, sehingga $W_C$ pada model dapat berbeda dari kondisi nyata.
   \item Aktivitas pembelian tidak memakai sumber daya, sehingga utilisasi mekanik pada model tidak memuat waktu pembelian dan penundaan kendaraan yang ditinggalkan mekanik tidak terukur.
   \item Token pada Bizagi tidak membawa data \citep{Bizagi_Help}, sehingga jenis pekerjaan pada gateway kedua diundi ulang dan tidak dipasangkan dengan gateway pertama. Hal ini memengaruhi waktu perbaikan lanjutan, tetapi tidak masuk ke Y secara langsung.

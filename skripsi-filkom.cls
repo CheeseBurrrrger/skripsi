@@ -524,7 +524,7 @@
 \renewcommand{\chapter}{\clearpage\oldchapter}
 % Daftar Referensi sebagai judul setingkat bab (bawaan natbib memakai \section*,
 % yang di kelas ini sudah menjadi subbab level 2)
-\renewcommand{\bibsection}{\chapter*{Daftar Referensi}\addcontentsline{toc}{section}{Daftar Pustaka}}
+\renewcommand{\bibsection}{\chapter*{Daftar Referensi}\addcontentsline{toc}{section}{Daftar Referensi}}
 
 
 \def\empty{}
