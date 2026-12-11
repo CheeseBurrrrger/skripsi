@@ -1,7 +1,18 @@
 \babel@toc {indonesian}{}\relax 
-\contentsline {table}{\numberline {1.1}{\ignorespaces \emph {5 Whys} Suku Cadang Tidak Pernah Distok}}{2}{}%
-\contentsline {table}{\numberline {1.2}{\ignorespaces \emph {5 Whys} \emph {Stockout} Suku Cadang}}{3}{}%
-\contentsline {table}{\numberline {2.1}{\ignorespaces \emph {Research Gap} Penelitian Terdahulu}}{15}{}%
-\contentsline {table}{\numberline {3.1}{\ignorespaces Instrumen dan Cara Pengukuran Variabel}}{25}{}%
-\contentsline {table}{\numberline {3.2}{\ignorespaces Parameter Model AS-IS}}{26}{}%
-\contentsline {table}{\numberline {3.3}{\ignorespaces Pemetaan Rumusan Masalah, Hipotesis, Metode Analisis, dan Keluaran}}{32}{}%
+\contentsline {table}{\numberline {1.1}{\ignorespaces \emph {5 Whys} suku cadang tidak pernah distok}}{2}{}%
+\contentsline {table}{\numberline {1.2}{\ignorespaces \emph {5 Whys} \emph {stockout} suku cadang}}{3}{}%
+\contentsline {table}{\numberline {2.1}{\ignorespaces \emph {Research gap} penelitian terdahulu}}{15}{}%
+\contentsline {table}{\numberline {3.1}{\ignorespaces Instrumen dan cara pengukuran variabel}}{25}{}%
+\contentsline {table}{\numberline {3.2}{\ignorespaces Parameter model AS-IS dan TO-BE}}{27}{}%
+\contentsline {table}{\numberline {3.3}{\ignorespaces Pemetaan rumusan masalah, hipotesis, metode analisis, dan keluaran}}{33}{}%
+\contentsline {table}{\numberline {4.1}{\ignorespaces Kebutuhan suku cadang kandidat dan stok AS-IS}}{36}{}%
+\contentsline {table}{\numberline {4.2}{\ignorespaces Harga acuan suku cadang kandidat}}{37}{}%
+\contentsline {table}{\numberline {4.3}{\ignorespaces Konfigurasi stok AS-IS dan TO-BE}}{41}{}%
+\contentsline {table}{\numberline {4.4}{\ignorespaces Pengaturan skenario simulasi}}{42}{}%
+\contentsline {table}{\numberline {4.5}{\ignorespaces Varian parameter pada skenario sensitivitas (distribusi segitiga, menit)}}{42}{}%
+\contentsline {table}{\numberline {4.6}{\ignorespaces Statistika deskriptif \textit {waiting time} (Y, menit) per skenario}}{43}{}%
+\contentsline {table}{\numberline {4.7}{\ignorespaces Komponen Y per skenario, rata-rata (simpangan baku)}}{43}{}%
+\contentsline {table}{\numberline {4.8}{\ignorespaces Hasil uji H1 dan H2.1 (menit, selang kepercayaan 95\% dalam kurung)}}{44}{}%
+\contentsline {table}{\numberline {4.9}{\ignorespaces Pengurangan \textit {waiting time} menurut \textit {procurement lead time} (hari biasa, $n$ = 30)}}{46}{}%
+\contentsline {table}{\numberline {4.10}{\ignorespaces Hasil analisis sensitivitas (hari biasa, $n$ = 30, menit)}}{47}{}%
+\contentsline {table}{\numberline {5.1}{\ignorespaces Keputusan selama pelaksanaan dan akibatnya terhadap hasil}}{53}{}%

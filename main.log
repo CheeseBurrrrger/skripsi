@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.12.3)  9 DEC 2026 08:22
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.12.3)  11 DEC 2026 06:04
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -656,8 +656,9 @@ Package csquotes Warning: No style for language 'indonesian'.
 (csquotes)                Using fallback style on input line 51.
 
 Package csquotes Info: Redefining alias 'default' -> 'fallback'.
-(main.aux (babs/1-pendahuluan.aux) (babs/2-landasan-pustaka.aux)
-(babs/3-metodologi.aux))
+(main.aux (prakata.aux) (babs/1-pendahuluan.aux) (babs/2-landasan-pustaka.aux)
+(babs/3-metodologi.aux) (babs/4-hasil.aux) (babs/5-pembahasan.aux)
+(babs/6-penutup.aux))
 \openout1 = `main.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 51.
@@ -777,29 +778,49 @@ LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
 Package babel Info: Main language set to 'indonesian'.
 File: logo-ub.png Graphic file (type bmp)
 <logo-ub.png>
-(main.toc [0
+[0
 
-])
-\tf@toc=\write4
-\openout4 = `main.toc'.
+]
+\openout2 = `prakata.aux'.
 
- [1] (main.lot
-Overfull \hbox (4.98567pt too wide) in paragraph at lines 7--7
- [][] []\TU/CALIBRI(0)/m/n/12 Pemetaan Rumusan Masalah, Hipotesis, Metode Anali
-sis, dan 
+ (prakata.tex
+Overfull \hbox (3.53186pt too wide) in paragraph at lines 12--17
+\TU/CALIBRI(0)/m/n/12 penulis kepada berbagai pihak yang telah membantu penyele
+saian skripsi ini. Nama-
+ []
+
+) [1
+
+] (main.toc [2
+
+
+]
+Overfull \hbox (9.57352pt too wide) in paragraph at lines 66--66
+ [][] []\TU/CALIBRI(0)/m/n/12 Penyebab Kontribusi Informasi Lebih Besar daripad
+a Kon- 
+ []
+
+
+Overfull \hbox (3.79422pt too wide) in paragraph at lines 69--69
+ [][] []\TU/CALIBRI(0)/m/n/12 Penyebab Pengurangan Membesar Seiring \TU/CALIBRI
+(0)/m/it/12 Procurement 
  []
 
 )
+\tf@toc=\write4
+\openout4 = `main.toc'.
+
+ [3] [4] (main.lot)
 \tf@lot=\write5
 \openout5 = `main.lot'.
 
- [2
+ [5
 
 ] (main.lof)
 \tf@lof=\write6
 \openout6 = `main.lof'.
 
- [3
+ [6
 
 ]
 \openout2 = `babs/1-pendahuluan.aux'.
@@ -808,22 +829,22 @@ sis, dan
 File: babs/images/fishbone.png Graphic file (type bmp)
 <babs/images/fishbone.png>
 
-Underfull \hbox (badness 6001) in paragraph at lines 51--51
+Underfull \hbox (badness 6001) in paragraph at lines 50--50
 []|\TU/CALIBRI(0)/m/n/12 Mengapa suku cadang tidak
  []
 
 
-Underfull \hbox (badness 1248) in paragraph at lines 51--51
+Underfull \hbox (badness 1248) in paragraph at lines 50--50
 []|\TU/CALIBRI(0)/m/n/12 Mengapa tidak ada pencatat-
  []
 
 
-Underfull \hbox (badness 1571) in paragraph at lines 72--72
+Underfull \hbox (badness 1571) in paragraph at lines 71--71
 []|\TU/CALIBRI(0)/m/n/12 Mengapa pekerjaan mengala-
  []
 
 
-Overfull \hbox (4.13992pt too wide) in paragraph at lines 75--76
+Overfull \hbox (4.13992pt too wide) in paragraph at lines 74--75
 \TU/CALIBRI(0)/m/n/12 menunjukkan bahwa kedua pola kasus berakar pada tidak ada
 nya pencatatan keluar-
  []
@@ -841,49 +862,14 @@ nya pencatatan keluar-
 
 ] [7] [8] [9] [10] [11]
 [12]
-Overfull \hbox (2.58824pt too wide) in paragraph at lines 71--72
+Overfull \hbox (2.58824pt too wide) in paragraph at lines 76--77
 \TU/CALIBRI(0)/m/n/12 berskala kecil yang mempertimbangkan ERP karenanya belum 
 memiliki ukuran man-
  []
 
 [13]
-Underfull \hbox (badness 10000) in paragraph at lines 89--89
-[]|\TU/CALIBRI(0)/b/n/10 Peneliti &
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 89--89
-[]|\TU/CALIBRI(0)/b/n/10 Variabel /
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 89--89
-[]|\TU/CALIBRI(0)/b/n/10 Metode
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 89--89
-[]|\TU/CALIBRI(0)/b/n/10 Jenis
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 89--89
-\TU/CALIBRI(0)/b/it/10 Rese-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 89--89
-\TU/CALIBRI(0)/b/it/10 arch
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 89--90
-[]|\TU/CALIBRI(0)/b/n/10 Celah yang Dite-
- []
-
-
 Underfull \hbox (badness 10000) in paragraph at lines 94--94
-[]|\TU/CALIBRI(0)/b/n/10 Peneliti &
+[]|\TU/CALIBRI(0)/b/n/10 Penulis &
  []
 
 
@@ -903,12 +889,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 94--94
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 94--94
-\TU/CALIBRI(0)/b/it/10 Rese-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 94--94
-\TU/CALIBRI(0)/b/it/10 arch
+\TU/CALIBRI(0)/b/it/10 Resear-
  []
 
 
@@ -917,1120 +898,1115 @@ Underfull \hbox (badness 10000) in paragraph at lines 94--95
  []
 
 
-Underfull \hbox (badness 1270) in paragraph at lines 97--97
+Underfull \hbox (badness 10000) in paragraph at lines 99--99
+[]|\TU/CALIBRI(0)/b/n/10 Penulis &
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 99--99
+[]|\TU/CALIBRI(0)/b/n/10 Variabel /
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 99--99
+[]|\TU/CALIBRI(0)/b/n/10 Metode
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 99--99
+[]|\TU/CALIBRI(0)/b/n/10 Jenis
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 99--99
+\TU/CALIBRI(0)/b/it/10 Resear-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 99--100
+[]|\TU/CALIBRI(0)/b/n/10 Celah yang Dite-
+ []
+
+
+Underfull \hbox (badness 1270) in paragraph at lines 102--102
 []|\TU/CALIBRI(0)/m/n/10 Irawan and
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 97--97
+Underfull \hbox (badness 10000) in paragraph at lines 102--102
 \TU/CALIBRI(0)/m/n/10 Budiarto
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 97--97
+Underfull \hbox (badness 10000) in paragraph at lines 102--102
 \TU/CALIBRI(0)/m/n/10 sistem dan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 97--97
+Underfull \hbox (badness 10000) in paragraph at lines 102--102
 \TU/CALIBRI(0)/m/n/10 dengan ob-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 97--97
+Underfull \hbox (badness 10000) in paragraph at lines 102--102
 \TU/CALIBRI(0)/m/n/10 jek bengkel
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 97--97
+Underfull \hbox (badness 10000) in paragraph at lines 102--102
 \TU/CALIBRI(0)/m/n/10 mobil di
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 97--97
+Underfull \hbox (badness 10000) in paragraph at lines 102--102
 []|\TU/CALIBRI(0)/m/n/10 Simulasi
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 97--97
+Underfull \hbox (badness 10000) in paragraph at lines 102--102
 \TU/CALIBRI(0)/m/n/10 kejadian
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 97--97
+Underfull \hbox (badness 10000) in paragraph at lines 102--102
 \TU/CALIBRI(0)/m/n/10 diskret,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 97--97
+Underfull \hbox (badness 10000) in paragraph at lines 102--102
 []|\TU/CALIBRI(0)/m/n/10 Penambahan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 97--97
-\TU/CALIBRI(0)/m/it/10 stall \TU/CALIBRI(0)/m/n/10 menu-
+Underfull \hbox (badness 4108) in paragraph at lines 102--102
+\TU/CALIBRI(0)/m/it/10 stall \TU/CALIBRI(0)/m/n/10 menurunk-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 97--97
-\TU/CALIBRI(0)/m/n/10 runkan waktu
+Underfull \hbox (badness 7151) in paragraph at lines 102--102
+\TU/CALIBRI(0)/m/n/10 an waktu total
  []
 
 
-Underfull \hbox (badness 1924) in paragraph at lines 97--97
-\TU/CALIBRI(0)/m/n/10 total dalam sis-
+Underfull \hbox (badness 10000) in paragraph at lines 102--102
+\TU/CALIBRI(0)/m/n/10 dalam sistem
  []
 
 
-Underfull \hbox (badness 5105) in paragraph at lines 97--97
-\TU/CALIBRI(0)/m/n/10 tem dari 84,16
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 97--97
-\TU/CALIBRI(0)/m/n/10 menjadi 55,42
- []
-
-
-Overfull \hbox (1.13512pt too wide) in paragraph at lines 97--97
+Overfull \hbox (1.13512pt too wide) in paragraph at lines 102--102
 []|\TU/CALIBRI(0)/m/n/10 Variabel| 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 97--98
+Underfull \hbox (badness 10000) in paragraph at lines 102--103
 []|\TU/CALIBRI(0)/m/n/10 Tidak memodelkan
  []
 
 
-Underfull \hbox (badness 4013) in paragraph at lines 97--98
+Underfull \hbox (badness 4013) in paragraph at lines 102--103
 \TU/CALIBRI(0)/m/n/10 litian ini mengukur
  []
 
 
-Underfull \hbox (badness 1442) in paragraph at lines 97--98
+Underfull \hbox (badness 1442) in paragraph at lines 102--103
 \TU/CALIBRI(0)/m/it/10 waiting time \TU/CALIBRI(0)/m/n/10 akibat
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 97--98
+Underfull \hbox (badness 10000) in paragraph at lines 102--103
 \TU/CALIBRI(0)/m/n/10 ketidaktersediaan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 99--99
+Underfull \hbox (badness 10000) in paragraph at lines 104--104
 []|\TU/CALIBRI(0)/m/n/10 Qodzbari
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 99--99
+Underfull \hbox (badness 10000) in paragraph at lines 104--104
 \TU/CALIBRI(0)/m/n/10 ta (2023);
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 99--99
+Underfull \hbox (badness 10000) in paragraph at lines 104--104
 \TU/CALIBRI(0)/m/n/10 Yaqin and
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 99--99
+Underfull \hbox (badness 10000) in paragraph at lines 104--104
 \TU/CALIBRI(0)/m/n/10 Andesta
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 99--99
+Underfull \hbox (badness 10000) in paragraph at lines 104--104
 []|\TU/CALIBRI(0)/m/n/10 Antrean dan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 99--99
+Underfull \hbox (badness 10000) in paragraph at lines 104--104
 \TU/CALIBRI(0)/m/n/10 pelayanan
  []
 
 
-Underfull \hbox (badness 1783) in paragraph at lines 99--99
+Underfull \hbox (badness 1783) in paragraph at lines 104--104
 \TU/CALIBRI(0)/m/n/10 objek peneli-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 99--99
+Underfull \hbox (badness 10000) in paragraph at lines 104--104
 \TU/CALIBRI(0)/m/n/10 tian bengkel
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 99--99
+Underfull \hbox (badness 10000) in paragraph at lines 104--104
 []|\TU/CALIBRI(0)/m/n/10 Simulasi
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 99--99
+Underfull \hbox (badness 10000) in paragraph at lines 104--104
 \TU/CALIBRI(0)/m/n/10 kejadian
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 99--99
+Underfull \hbox (badness 10000) in paragraph at lines 104--104
 \TU/CALIBRI(0)/m/n/10 diskret,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 99--99
+Underfull \hbox (badness 10000) in paragraph at lines 104--104
 []|\TU/CALIBRI(0)/m/n/10 Penambahan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 99--99
+Underfull \hbox (badness 10000) in paragraph at lines 104--104
 \TU/CALIBRI(0)/m/n/10 satu mekanik
  []
 
 
-Underfull \hbox (badness 3930) in paragraph at lines 99--99
+Underfull \hbox (badness 3930) in paragraph at lines 104--104
 \TU/CALIBRI(0)/m/n/10 mengurangi an-
  []
 
 
-Underfull \hbox (badness 3417) in paragraph at lines 99--99
+Underfull \hbox (badness 3417) in paragraph at lines 104--104
 \TU/CALIBRI(0)/m/n/10 trean (Qodzbari
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 99--99
+Underfull \hbox (badness 10000) in paragraph at lines 104--104
 \TU/CALIBRI(0)/m/n/10 and Andesta,
  []
 
 
-Underfull \hbox (badness 5161) in paragraph at lines 99--99
+Underfull \hbox (badness 5161) in paragraph at lines 104--104
 \TU/CALIBRI(0)/m/n/10 2023) dan ske-
  []
 
 
-Underfull \hbox (badness 4048) in paragraph at lines 99--99
+Underfull \hbox (badness 4048) in paragraph at lines 104--104
 \TU/CALIBRI(0)/m/n/10 nario perbaikan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 99--99
+Underfull \hbox (badness 10000) in paragraph at lines 104--104
 \TU/CALIBRI(0)/m/n/10 tidak berbeda
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 99--99
+Underfull \hbox (badness 10000) in paragraph at lines 104--104
 \TU/CALIBRI(0)/m/n/10 and Andesta,
  []
 
 
-Overfull \hbox (1.13512pt too wide) in paragraph at lines 99--99
+Overfull \hbox (1.13512pt too wide) in paragraph at lines 104--104
 []|\TU/CALIBRI(0)/m/n/10 Variabel| 
  []
 
 
-Underfull \hbox (badness 1173) in paragraph at lines 99--100
+Underfull \hbox (badness 1173) in paragraph at lines 104--105
 []|\TU/CALIBRI(0)/m/n/10 Antrean disebabkan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 99--100
+Underfull \hbox (badness 10000) in paragraph at lines 104--105
 \TU/CALIBRI(0)/m/n/10 kapasitas mekanik,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 99--100
+Underfull \hbox (badness 10000) in paragraph at lines 104--105
 \TU/CALIBRI(0)/m/n/10 delkan pengecekan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 101--101
+Underfull \hbox (badness 10000) in paragraph at lines 106--106
 []|\TU/CALIBRI(0)/m/n/10 Ketersediaan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 101--101
+Underfull \hbox (badness 10000) in paragraph at lines 106--106
 \TU/CALIBRI(0)/m/n/10 tian bengkel
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 101--101
+Underfull \hbox (badness 10000) in paragraph at lines 106--106
 \TU/CALIBRI(0)/m/n/10 mobil di
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 101--101
+Underfull \hbox (badness 10000) in paragraph at lines 106--106
 []|\TU/CALIBRI(0)/m/n/10 Studi kasus
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 101--101
+Underfull \hbox (badness 10000) in paragraph at lines 106--106
 \TU/CALIBRI(0)/m/n/10 kualitatif,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 101--101
+Underfull \hbox (badness 10000) in paragraph at lines 106--106
 []|\TU/CALIBRI(0)/m/n/10 Sebagian jenis
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 101--101
+Underfull \hbox (badness 10000) in paragraph at lines 106--106
 \TU/CALIBRI(0)/m/n/10 suku cadang
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 101--101
+Underfull \hbox (badness 10000) in paragraph at lines 106--106
 \TU/CALIBRI(0)/m/n/10 tidak tersedia
  []
 
 
-Underfull \hbox (badness 1348) in paragraph at lines 101--101
+Underfull \hbox (badness 1348) in paragraph at lines 106--106
 \TU/CALIBRI(0)/m/n/10 dan staf kurang
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 101--101
+Underfull \hbox (badness 10000) in paragraph at lines 106--106
 \TU/CALIBRI(0)/m/n/10 teliti dalam
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 103--103
+Underfull \hbox (badness 10000) in paragraph at lines 108--108
 []|\TU/CALIBRI(0)/m/n/10 Putra and
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 103--103
+Underfull \hbox (badness 10000) in paragraph at lines 108--108
 \TU/CALIBRI(0)/m/n/10 Wahyu
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 103--103
+Underfull \hbox (badness 10000) in paragraph at lines 108--108
 []|\TU/CALIBRI(0)/m/n/10 Penerapan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 103--103
+Underfull \hbox (badness 10000) in paragraph at lines 108--108
 \TU/CALIBRI(0)/m/n/10 tian bengkel
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 103--103
+Underfull \hbox (badness 10000) in paragraph at lines 108--108
 \TU/CALIBRI(0)/m/n/10 mobil UD.
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 103--103
-\TU/CALIBRI(0)/m/n/10 Sumber
+Underfull \hbox (badness 10000) in paragraph at lines 108--108
+\TU/CALIBRI(0)/m/n/10 Sumber Mo-
  []
 
 
-Overfull \hbox (10.86053pt too wide) in paragraph at lines 103--103
+Overfull \hbox (10.86053pt too wide) in paragraph at lines 108--108
 []|\TU/CALIBRI(0)/m/n/10 Pengembangan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 103--103
+Underfull \hbox (badness 10000) in paragraph at lines 108--108
 \TU/CALIBRI(0)/m/n/10 sistem
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 103--103
+Underfull \hbox (badness 10000) in paragraph at lines 108--108
 \TU/CALIBRI(0)/m/it/10 box testing\TU/CALIBRI(0)/m/n/10 ,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 103--103
+Underfull \hbox (badness 10000) in paragraph at lines 108--108
 []|\TU/CALIBRI(0)/m/n/10 Sistem berjalan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 103--103
+Underfull \hbox (badness 10000) in paragraph at lines 108--108
 \TU/CALIBRI(0)/m/n/10 sesuai harapan
  []
 
 
-Overfull \hbox (1.13512pt too wide) in paragraph at lines 103--103
+Overfull \hbox (1.13512pt too wide) in paragraph at lines 108--108
 []|\TU/CALIBRI(0)/m/n/10 Variabel| 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 103--104
+Underfull \hbox (badness 10000) in paragraph at lines 108--109
 []|\TU/CALIBRI(0)/m/n/10 Dampak ERP ter-
  []
 
 
-Underfull \hbox (badness 5288) in paragraph at lines 103--104
+Underfull \hbox (badness 5288) in paragraph at lines 108--109
 \TU/CALIBRI(0)/m/n/10 hadap waktu pela-
  []
 
 
-Underfull \hbox (badness 3000) in paragraph at lines 103--104
+Underfull \hbox (badness 3000) in paragraph at lines 108--109
 \TU/CALIBRI(0)/m/n/10 yanan tidak diukur.
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 103--104
+Underfull \hbox (badness 10000) in paragraph at lines 108--109
 \TU/CALIBRI(0)/m/n/10 ukur pengurangan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 103--104
+Underfull \hbox (badness 10000) in paragraph at lines 108--109
 \TU/CALIBRI(0)/m/it/10 waiting time \TU/CALIBRI(0)/m/n/10 dari
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 105--105
+Underfull \hbox (badness 10000) in paragraph at lines 110--110
 []|\TU/CALIBRI(0)/m/n/10 Firnanda
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 105--105
+Underfull \hbox (badness 10000) in paragraph at lines 110--110
 \TU/CALIBRI(0)/m/n/10 and Palupi
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 105--105
+Underfull \hbox (badness 10000) in paragraph at lines 110--110
 \TU/CALIBRI(0)/m/n/10 pengadaan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 105--105
+Underfull \hbox (badness 10000) in paragraph at lines 110--110
 \TU/CALIBRI(0)/m/n/10 Objek pe-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 105--105
+Underfull \hbox (badness 10000) in paragraph at lines 110--110
 \TU/CALIBRI(0)/m/n/10 nelitian CV
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 105--105
+Underfull \hbox (badness 10000) in paragraph at lines 110--110
 \TU/CALIBRI(0)/m/n/10 Jaya Mitra
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 105--105
+Underfull \hbox (badness 10000) in paragraph at lines 110--110
 []|\TU/CALIBRI(0)/m/n/10 Simulasi
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 105--105
-\TU/CALIBRI(0)/m/n/10 proses bis-
+Underfull \hbox (badness 10000) in paragraph at lines 110--110
+\TU/CALIBRI(0)/m/n/10 AS-IS dan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 105--105
-\TU/CALIBRI(0)/m/n/10 nis AS-IS
+Underfull \hbox (badness 1990) in paragraph at lines 110--110
+\TU/CALIBRI(0)/m/n/10 TO-BE, Biza-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 105--105
-\TU/CALIBRI(0)/m/n/10 dan TO-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 105--105
-\TU/CALIBRI(0)/m/n/10 BE, Bizagi
- []
-
-
-Underfull \hbox (badness 4291) in paragraph at lines 105--105
+Underfull \hbox (badness 4291) in paragraph at lines 110--110
 []|\TU/CALIBRI(0)/m/n/10 Waktu rata-rata
  []
 
 
-Underfull \hbox (badness 3009) in paragraph at lines 105--106
+Underfull \hbox (badness 3009) in paragraph at lines 110--111
 []|\TU/CALIBRI(0)/m/n/10 Bukan bengkel dan
  []
 
 
-Underfull \hbox (badness 1735) in paragraph at lines 105--106
+Underfull \hbox (badness 1735) in paragraph at lines 110--111
 \TU/CALIBRI(0)/m/n/10 kontribusi faktor ti-
  []
 
 
-Underfull \hbox (badness 1748) in paragraph at lines 105--106
+Underfull \hbox (badness 1748) in paragraph at lines 110--111
 \TU/CALIBRI(0)/m/n/10 memisahkan kontri-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 107--107
+Underfull \hbox (badness 10000) in paragraph at lines 112--112
 []|\TU/CALIBRI(0)/m/n/10 Lozano Gil
  []
 
 
-Underfull \hbox (badness 7907) in paragraph at lines 107--107
+Underfull \hbox (badness 7907) in paragraph at lines 112--112
 []|\TU/CALIBRI(0)/m/n/10 Waktu siklus
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 107--107
+Underfull \hbox (badness 10000) in paragraph at lines 112--112
 \TU/CALIBRI(0)/m/n/10 Objek pe-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 107--107
+Underfull \hbox (badness 10000) in paragraph at lines 112--112
 \TU/CALIBRI(0)/m/n/10 nelitian
  []
 
 
-Underfull \hbox (badness 3029) in paragraph at lines 107--107
+Underfull \hbox (badness 3029) in paragraph at lines 112--112
 \TU/CALIBRI(0)/m/n/10 eksportir bu-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 107--107
+Underfull \hbox (badness 10000) in paragraph at lines 112--112
 \TU/CALIBRI(0)/m/n/10 nga mawar,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 107--107
+Underfull \hbox (badness 10000) in paragraph at lines 112--112
 []|\TU/CALIBRI(0)/m/n/10 Simulasi
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 107--107
+Underfull \hbox (badness 10000) in paragraph at lines 112--112
 \TU/CALIBRI(0)/m/n/10 proses bis-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 107--107
+Underfull \hbox (badness 10000) in paragraph at lines 112--112
 \TU/CALIBRI(0)/m/n/10 nis, Bizagi
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 107--107
+Underfull \hbox (badness 10000) in paragraph at lines 112--112
 \TU/CALIBRI(0)/m/n/10 Modeler,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 107--107
+Underfull \hbox (badness 10000) in paragraph at lines 112--112
 \TU/CALIBRI(0)/m/n/10 masukan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 107--107
+Underfull \hbox (badness 10000) in paragraph at lines 112--112
 []|\TU/CALIBRI(0)/m/n/10 Waktu siklus
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 107--107
+Underfull \hbox (badness 10000) in paragraph at lines 112--112
 \TU/CALIBRI(0)/m/n/10 9.684 menit;
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 107--107
+Underfull \hbox (badness 10000) in paragraph at lines 112--112
 \TU/CALIBRI(0)/m/n/10 sekitar 44%
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 107--107
+Underfull \hbox (badness 10000) in paragraph at lines 112--112
 \TU/CALIBRI(0)/m/n/10 aktivitas dapat
  []
 
 
-Underfull \hbox (badness 1014) in paragraph at lines 107--108
+Underfull \hbox (badness 1014) in paragraph at lines 112--113
 \TU/CALIBRI(0)/m/n/10 Penelitian ini mem-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 107--108
+Underfull \hbox (badness 10000) in paragraph at lines 112--113
 \TU/CALIBRI(0)/m/n/10 bandingkan AS-IS
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 109--109
+Underfull \hbox (badness 10000) in paragraph at lines 114--114
 \TU/CALIBRI(0)/m/n/10 Objek pene-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 109--109
+Underfull \hbox (badness 10000) in paragraph at lines 114--114
 \TU/CALIBRI(0)/m/n/10 litian BUMD
  []
 
 
-Underfull \hbox (badness 4699) in paragraph at lines 109--109
+Underfull \hbox (badness 4699) in paragraph at lines 114--114
 \TU/CALIBRI(0)/m/n/10 penjual ikan,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 109--109
+Underfull \hbox (badness 10000) in paragraph at lines 114--114
 []|\TU/CALIBRI(0)/m/n/10 BPMN dan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 109--109
-\TU/CALIBRI(0)/m/n/10 simula-
+Underfull \hbox (badness 10000) in paragraph at lines 114--114
+\TU/CALIBRI(0)/m/n/10 simulasi
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 109--109
-\TU/CALIBRI(0)/m/n/10 si Bizagi
+Underfull \hbox (badness 10000) in paragraph at lines 114--114
+\TU/CALIBRI(0)/m/n/10 Bizagi Mo-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 109--109
+Underfull \hbox (badness 10000) in paragraph at lines 114--114
 []|\TU/CALIBRI(0)/m/n/10 Waktu TO-BE
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 109--109
+Underfull \hbox (badness 10000) in paragraph at lines 114--114
 \TU/CALIBRI(0)/m/n/10 lama daripada
  []
 
 
-Underfull \hbox (badness 2529) in paragraph at lines 109--110
+Underfull \hbox (badness 2529) in paragraph at lines 114--115
 \TU/CALIBRI(0)/m/n/10 silnya menunjukkan
  []
 
 
-Underfull \hbox (badness 1577) in paragraph at lines 109--110
+Underfull \hbox (badness 1577) in paragraph at lines 114--115
 \TU/CALIBRI(0)/m/n/10 TO-BE perlu diukur,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 109--110
+Underfull \hbox (badness 10000) in paragraph at lines 114--115
 \TU/CALIBRI(0)/m/n/10 bukan diasumsikan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 111--111
+Underfull \hbox (badness 10000) in paragraph at lines 116--116
 []|\TU/CALIBRI(0)/m/n/10 Bashir and
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 111--111
+Underfull \hbox (badness 10000) in paragraph at lines 116--116
 \TU/CALIBRI(0)/m/n/10 Nuryana
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 111--111
+Underfull \hbox (badness 10000) in paragraph at lines 116--116
 []|\TU/CALIBRI(0)/m/n/10 Waktu pem-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 111--111
+Underfull \hbox (badness 10000) in paragraph at lines 116--116
 \TU/CALIBRI(0)/m/n/10 rosesan
  []
 
 
-Underfull \hbox (badness 2409) in paragraph at lines 111--111
+Underfull \hbox (badness 2409) in paragraph at lines 116--116
 \TU/CALIBRI(0)/m/n/10 tian konveksi
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 111--111
+Underfull \hbox (badness 10000) in paragraph at lines 116--116
 []|\TU/CALIBRI(0)/m/it/10 Redesign
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 111--111
+Underfull \hbox (badness 10000) in paragraph at lines 116--116
 []|\TU/CALIBRI(0)/m/it/10 Redesign \TU/CALIBRI(0)/m/n/10 de-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 111--111
+Underfull \hbox (badness 10000) in paragraph at lines 116--116
 \TU/CALIBRI(0)/m/n/10 ngan otomasi
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 111--111
+Underfull \hbox (badness 10000) in paragraph at lines 116--116
 \TU/CALIBRI(0)/m/n/10 dan integrasi
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 111--111
+Underfull \hbox (badness 10000) in paragraph at lines 116--116
 \TU/CALIBRI(0)/m/n/10 ERP memberi
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 111--111
+Underfull \hbox (badness 10000) in paragraph at lines 116--116
 \TU/CALIBRI(0)/m/n/10 aktivitas tidak
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 111--112
+Underfull \hbox (badness 10000) in paragraph at lines 116--117
 []|\TU/CALIBRI(0)/m/n/10 Bukan proses
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 111--112
+Underfull \hbox (badness 10000) in paragraph at lines 116--117
 \TU/CALIBRI(0)/m/n/10 persediaan suku
  []
 
 
-Underfull \hbox (badness 1742) in paragraph at lines 111--112
+Underfull \hbox (badness 1742) in paragraph at lines 116--117
 \TU/CALIBRI(0)/m/n/10 cadang. Penelitian
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 111--112
+Underfull \hbox (badness 10000) in paragraph at lines 116--117
 \TU/CALIBRI(0)/m/n/10 ruh \TU/CALIBRI(0)/m/it/10 redesign \TU/CALIBRI(0)/m/n/10
  pada
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 111--112
+Underfull \hbox (badness 10000) in paragraph at lines 116--117
 \TU/CALIBRI(0)/m/n/10 pengadaan suku
  []
 
 
-Underfull \hbox (badness 7907) in paragraph at lines 113--113
+Underfull \hbox (badness 7907) in paragraph at lines 118--118
 []|\TU/CALIBRI(0)/m/n/10 Waktu siklus
  []
 
 
-Underfull \hbox (badness 2005) in paragraph at lines 113--113
+Underfull \hbox (badness 2005) in paragraph at lines 118--118
 \TU/CALIBRI(0)/m/n/10 dan pelangg-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 113--113
+Underfull \hbox (badness 10000) in paragraph at lines 118--118
 \TU/CALIBRI(0)/m/n/10 Objek pene-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 113--113
+Underfull \hbox (badness 10000) in paragraph at lines 118--118
 \TU/CALIBRI(0)/m/n/10 litian usaha
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 113--113
+Underfull \hbox (badness 10000) in paragraph at lines 118--118
 \TU/CALIBRI(0)/m/n/10 perbaikan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 113--113
+Underfull \hbox (badness 10000) in paragraph at lines 118--118
 \TU/CALIBRI(0)/m/n/10 peralatan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 113--113
+Underfull \hbox (badness 10000) in paragraph at lines 118--118
 \TU/CALIBRI(0)/m/n/10 rumah tang-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 113--113
+Underfull \hbox (badness 10000) in paragraph at lines 118--118
 \TU/CALIBRI(0)/m/n/10 ga dengan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 113--113
+Underfull \hbox (badness 10000) in paragraph at lines 118--118
 []|\TU/CALIBRI(0)/m/n/10 Simulasi
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 113--113
+Underfull \hbox (badness 10000) in paragraph at lines 118--118
 \TU/CALIBRI(0)/m/n/10 kejadian
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 113--113
+Underfull \hbox (badness 10000) in paragraph at lines 118--118
 \TU/CALIBRI(0)/m/n/10 diskret,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 113--113
+Underfull \hbox (badness 10000) in paragraph at lines 118--118
 []|\TU/CALIBRI(0)/m/n/10 Diagnosis jarak
  []
 
 
-Underfull \hbox (badness 1997) in paragraph at lines 113--113
+Underfull \hbox (badness 1997) in paragraph at lines 118--118
 \TU/CALIBRI(0)/m/n/10 jauh menurunk-
  []
 
 
-Underfull \hbox (badness 1874) in paragraph at lines 113--113
+Underfull \hbox (badness 1874) in paragraph at lines 118--118
 \TU/CALIBRI(0)/m/n/10 an waktu siklus
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 113--113
+Underfull \hbox (badness 10000) in paragraph at lines 118--118
 \TU/CALIBRI(0)/m/n/10 rata-rata dan
  []
 
 
-Overfull \hbox (1.13512pt too wide) in paragraph at lines 113--113
+Overfull \hbox (1.13512pt too wide) in paragraph at lines 118--118
 []|\TU/CALIBRI(0)/m/n/10 Variabel
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 113--114
+Underfull \hbox (badness 10000) in paragraph at lines 118--119
 []|\TU/CALIBRI(0)/m/n/10 Intervensi berupa
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 113--114
+Underfull \hbox (badness 10000) in paragraph at lines 118--119
 \TU/CALIBRI(0)/m/n/10 dengan parameter
  []
 
 
-Underfull \hbox (badness 4096) in paragraph at lines 113--114
+Underfull \hbox (badness 4096) in paragraph at lines 118--119
 \TU/CALIBRI(0)/m/n/10 an. Penelitian ini
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 113--114
+Underfull \hbox (badness 10000) in paragraph at lines 118--119
 \TU/CALIBRI(0)/m/n/10 menguji \TU/CALIBRI(0)/m/it/10 redesign
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 113--114
+Underfull \hbox (badness 10000) in paragraph at lines 118--119
 \TU/CALIBRI(0)/m/n/10 persediaan dengan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 113--114
+Underfull \hbox (badness 10000) in paragraph at lines 118--119
 \TU/CALIBRI(0)/m/n/10 parameter dari
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 115--115
+Underfull \hbox (badness 10000) in paragraph at lines 120--120
 []|\TU/CALIBRI(0)/m/n/10 Bugrimov
  []
 
 
-Underfull \hbox (badness 5359) in paragraph at lines 115--115
+Underfull \hbox (badness 5359) in paragraph at lines 120--120
 \TU/CALIBRI(0)/m/n/10 and Sarba-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 115--115
+Underfull \hbox (badness 10000) in paragraph at lines 120--120
 []|\TU/CALIBRI(0)/m/n/10 Batas stok
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 115--115
+Underfull \hbox (badness 10000) in paragraph at lines 120--120
 \TU/CALIBRI(0)/m/n/10 minimum
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 115--115
+Underfull \hbox (badness 10000) in paragraph at lines 120--120
 \TU/CALIBRI(0)/m/n/10 dan maksi-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 115--115
+Underfull \hbox (badness 10000) in paragraph at lines 120--120
 \TU/CALIBRI(0)/m/n/10 Objek pene-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 115--115
+Underfull \hbox (badness 10000) in paragraph at lines 120--120
 \TU/CALIBRI(0)/m/n/10 litian pusat
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 115--115
+Underfull \hbox (badness 10000) in paragraph at lines 120--120
 \TU/CALIBRI(0)/m/n/10 servis diler
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 115--115
+Underfull \hbox (badness 10000) in paragraph at lines 120--120
 \TU/CALIBRI(0)/m/n/10 aproksimasi
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 115--115
+Underfull \hbox (badness 10000) in paragraph at lines 120--120
 \TU/CALIBRI(0)/m/n/10 2,2 juta rubel
  []
 
 
-Overfull \hbox (1.13512pt too wide) in paragraph at lines 115--115
+Overfull \hbox (1.13512pt too wide) in paragraph at lines 120--120
 []|\TU/CALIBRI(0)/m/n/10 Variabel| 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 117--117
+Underfull \hbox (badness 10000) in paragraph at lines 122--122
 []|\TU/CALIBRI(0)/m/n/10 Harboe-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 117--117
+Underfull \hbox (badness 10000) in paragraph at lines 122--122
 \TU/CALIBRI(0)/m/n/10 Chaman
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 117--117
+Underfull \hbox (badness 10000) in paragraph at lines 122--122
 \TU/CALIBRI(0)/m/n/10 dan waktu
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 117--117
+Underfull \hbox (badness 10000) in paragraph at lines 122--122
 \TU/CALIBRI(0)/m/n/10 Objek pe-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 117--117
+Underfull \hbox (badness 10000) in paragraph at lines 122--122
 \TU/CALIBRI(0)/m/n/10 nelitian
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 117--117
+Underfull \hbox (badness 10000) in paragraph at lines 122--122
 \TU/CALIBRI(0)/m/n/10 perusahaan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 117--117
+Underfull \hbox (badness 10000) in paragraph at lines 122--122
 \TU/CALIBRI(0)/m/n/10 perawatan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 117--117
+Underfull \hbox (badness 10000) in paragraph at lines 122--122
 \TU/CALIBRI(0)/m/n/10 otomotif,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 117--117
+Underfull \hbox (badness 10000) in paragraph at lines 122--122
 []|\TU/CALIBRI(0)/m/n/10 Penerapan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 117--117
+Underfull \hbox (badness 10000) in paragraph at lines 122--122
 \TU/CALIBRI(0)/m/n/10 5S, MRP,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 117--117
-\TU/CALIBRI(0)/m/n/10 dan \TU/CALIBRI(0)/m/it/10 stan-
+Underfull \hbox (badness 3240) in paragraph at lines 122--122
+\TU/CALIBRI(0)/m/n/10 dan \TU/CALIBRI(0)/m/it/10 standa-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 117--117
-\TU/CALIBRI(0)/m/it/10 dardized
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 117--117
+Underfull \hbox (badness 10000) in paragraph at lines 122--122
 \TU/CALIBRI(0)/m/n/10 menjadi 3,58%;
  []
 
 
-Underfull \hbox (badness 1019) in paragraph at lines 117--117
+Underfull \hbox (badness 1019) in paragraph at lines 122--122
 \TU/CALIBRI(0)/m/n/10 195 menjadi 96
  []
 
 
-Underfull \hbox (badness 8056) in paragraph at lines 117--118
+Underfull \hbox (badness 8056) in paragraph at lines 122--123
 []|\TU/CALIBRI(0)/m/n/10 Perbaikan diterapk-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 117--118
+Underfull \hbox (badness 10000) in paragraph at lines 122--123
 \TU/CALIBRI(0)/m/n/10 data perusahaan.
  []
 
 
-Underfull \hbox (badness 1314) in paragraph at lines 117--118
+Underfull \hbox (badness 1314) in paragraph at lines 122--123
 \TU/CALIBRI(0)/m/n/10 Penelitian ini meni-
  []
 
 
-Underfull \hbox (badness 1264) in paragraph at lines 117--118
+Underfull \hbox (badness 1264) in paragraph at lines 122--123
 \TU/CALIBRI(0)/m/n/10 lai \TU/CALIBRI(0)/m/it/10 redesign \TU/CALIBRI(0)/m/n/10
  melalui
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 117--118
+Underfull \hbox (badness 10000) in paragraph at lines 122--123
 \TU/CALIBRI(0)/m/n/10 simulasi sebelum
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 119--119
+Underfull \hbox (badness 10000) in paragraph at lines 124--124
 []|\TU/CALIBRI(0)/m/n/10 Bhaskar
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 119--119
-\TU/CALIBRI(0)/m/n/10 and De-
+Underfull \hbox (badness 10000) in paragraph at lines 124--124
+\TU/CALIBRI(0)/m/n/10 and Deva-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 119--119
-\TU/CALIBRI(0)/m/n/10 varaju
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 119--119
+Underfull \hbox (badness 10000) in paragraph at lines 124--124
 []|\TU/CALIBRI(0)/m/n/10 Waktu pem-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 119--119
+Underfull \hbox (badness 10000) in paragraph at lines 124--124
 \TU/CALIBRI(0)/m/n/10 rosesan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 119--119
+Underfull \hbox (badness 10000) in paragraph at lines 124--124
 \TU/CALIBRI(0)/m/n/10 Objek pene-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 119--119
+Underfull \hbox (badness 10000) in paragraph at lines 124--124
 \TU/CALIBRI(0)/m/n/10 litian UKM
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 119--119
+Underfull \hbox (badness 10000) in paragraph at lines 124--124
 \TU/CALIBRI(0)/m/n/10 manufaktur
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 119--119
+Underfull \hbox (badness 10000) in paragraph at lines 124--124
 \TU/CALIBRI(0)/m/n/10 cetakan,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 119--119
+Underfull \hbox (badness 10000) in paragraph at lines 124--124
 \TU/CALIBRI(0)/m/n/10 diterapkan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 119--119
+Underfull \hbox (badness 10000) in paragraph at lines 124--124
 \TU/CALIBRI(0)/m/n/10 bersamaan,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 119--119
+Underfull \hbox (badness 10000) in paragraph at lines 124--124
 \TU/CALIBRI(0)/m/n/10 perban-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 119--119
+Underfull \hbox (badness 10000) in paragraph at lines 124--124
 \TU/CALIBRI(0)/m/n/10 dingan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 119--119
+Underfull \hbox (badness 10000) in paragraph at lines 124--124
 \TU/CALIBRI(0)/m/n/10 sebelum-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 119--119
+Underfull \hbox (badness 10000) in paragraph at lines 124--124
 []|\TU/CALIBRI(0)/m/n/10 Waktu pemro-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 119--119
+Underfull \hbox (badness 10000) in paragraph at lines 124--124
 \TU/CALIBRI(0)/m/n/10 turun dari 5,8
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 119--120
+Underfull \hbox (badness 10000) in paragraph at lines 124--125
 []|\TU/CALIBRI(0)/m/n/10 Pengaruh ERP ter-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 119--120
+Underfull \hbox (badness 10000) in paragraph at lines 124--125
 \TU/CALIBRI(0)/m/n/10 campur dengan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 119--120
+Underfull \hbox (badness 10000) in paragraph at lines 124--125
 \TU/CALIBRI(0)/m/n/10 ruh setiap faktor
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 121--121
+Underfull \hbox (badness 10000) in paragraph at lines 126--126
 []|\TU/CALIBRI(0)/m/n/10 You et al.
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 121--121
+Underfull \hbox (badness 10000) in paragraph at lines 126--126
 []|\TU/CALIBRI(0)/m/n/10 Biaya dan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 121--121
+Underfull \hbox (badness 10000) in paragraph at lines 126--126
 \TU/CALIBRI(0)/m/it/10 service level
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 121--121
+Underfull \hbox (badness 10000) in paragraph at lines 126--126
 \TU/CALIBRI(0)/m/n/10 kebijakan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 121--121
+Underfull \hbox (badness 10000) in paragraph at lines 126--126
 \TU/CALIBRI(0)/m/n/10 Objek pe-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 121--121
+Underfull \hbox (badness 10000) in paragraph at lines 126--126
 \TU/CALIBRI(0)/m/n/10 nelitian
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 121--121
+Underfull \hbox (badness 10000) in paragraph at lines 126--126
 \TU/CALIBRI(0)/m/n/10 perusahaan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 121--121
+Underfull \hbox (badness 10000) in paragraph at lines 126--126
 []|\TU/CALIBRI(0)/m/n/10 Simulasi-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 121--121
+Underfull \hbox (badness 10000) in paragraph at lines 126--126
 \TU/CALIBRI(0)/m/n/10 optimasi
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 121--121
-\TU/CALIBRI(0)/m/n/10 dengan
+Underfull \hbox (badness 10000) in paragraph at lines 126--126
+\TU/CALIBRI(0)/m/n/10 dengan de-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 121--121
-\TU/CALIBRI(0)/m/n/10 desain
- []
-
-
-Underfull \hbox (badness 5985) in paragraph at lines 121--121
+Underfull \hbox (badness 5985) in paragraph at lines 126--126
 []|\TU/CALIBRI(0)/m/n/10 Variabilitas per-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 121--121
+Underfull \hbox (badness 10000) in paragraph at lines 126--126
 \TU/CALIBRI(0)/m/n/10 mintaan berpe-
  []
 
 
-Overfull \hbox (1.13512pt too wide) in paragraph at lines 121--121
+Overfull \hbox (1.13512pt too wide) in paragraph at lines 126--126
 []|\TU/CALIBRI(0)/m/n/10 Variabel| 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 121--122
+Underfull \hbox (badness 10000) in paragraph at lines 126--127
 []|\TU/CALIBRI(0)/m/n/10 Tidak melibatk-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 121--122
+Underfull \hbox (badness 10000) in paragraph at lines 126--127
 \TU/CALIBRI(0)/m/n/10 an visibilitas stok
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 121--122
+Underfull \hbox (badness 10000) in paragraph at lines 126--127
 \TU/CALIBRI(0)/m/n/10 dan \TU/CALIBRI(0)/m/it/10 waiting ti-
  []
 
 
-Underfull \hbox (badness 2343) in paragraph at lines 121--122
+Underfull \hbox (badness 2343) in paragraph at lines 126--127
 \TU/CALIBRI(0)/m/it/10 me\TU/CALIBRI(0)/m/n/10 . Penelitian ini
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 121--122
+Underfull \hbox (badness 10000) in paragraph at lines 126--127
 \TU/CALIBRI(0)/m/n/10 membandingkan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 121--122
+Underfull \hbox (badness 10000) in paragraph at lines 126--127
 \TU/CALIBRI(0)/m/n/10 kontribusi \TU/CALIBRI(0)/m/it/10 stockout
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 121--122
+Underfull \hbox (badness 10000) in paragraph at lines 126--127
 \TU/CALIBRI(0)/m/it/10 rate\TU/CALIBRI(0)/m/n/10 , \TU/CALIBRI(0)/m/it/10 procu
 rement
  []
 
 [14] [15] [16] [17]
-Overfull \hbox (3.41336pt too wide) in paragraph at lines 133--134
+Overfull \hbox (3.41336pt too wide) in paragraph at lines 138--139
 \TU/CALIBRI(0)/m/n/12 yanan perbaikan (Arlinghaus and Knizkov, 2020; Harboe-Cha
 man et al., 2025; Chávez
  []
@@ -2047,248 +2023,495 @@ File: babs/images/diagram-alir.png Graphic file (type bmp)
 
 
 ] [20] [21]
-Overfull \hbox (1.97586pt too wide) in paragraph at lines 50--51
-[]\TU/CALIBRI(0)/m/n/12 Hubungan antarvariabel digambarkan sebagai model hipote
-sis pada Gambar 3.2[]. 
- []
-
 File: babs/images/ModelHipotesisPenelitianLatest.png Graphic file (type bmp)
 <babs/images/ModelHipotesisPenelitianLatest.png>
-[22]
-Overfull \hbox (4.35608pt too wide) in paragraph at lines 61--63
-\TU/CALIBRI(0)/m/n/12 potesis dari penelitian lain. Variabelnya diambil dari ak
-ar masalah pada Subbab 3.2.1[]
- []
-
-
-Overfull \hbox (3.55286pt too wide) in paragraph at lines 74--75
+ [22] [23]
+Overfull \hbox (3.55286pt too wide) in paragraph at lines 76--77
 \TU/CALIBRI(0)/m/n/12 bahan \TU/CALIBRI(0)/m/it/12 stock visibility time \TU/CA
 LIBRI(0)/m/n/12 terhadap pengurangan \TU/CALIBRI(0)/m/it/12 waiting time \TU/CA
 LIBRI(0)/m/n/12 ($\OML/cmm/m/it/12 ^^V[] \OT1/cmr/m/n/12 = \OML/cmm/m/it/12 ^^V
 []$\TU/CALIBRI(0)/m/n/12 ). 
  []
 
-[23]
-Underfull \hbox (badness 10000) in paragraph at lines 108--108
+
+Underfull \hbox (badness 10000) in paragraph at lines 110--110
 []|\TU/CALIBRI(0)/m/n/10.95 X: desain sistem
  []
 
 
-Underfull \hbox (badness 3240) in paragraph at lines 108--108
+Underfull \hbox (badness 3240) in paragraph at lines 110--110
 \TU/CALIBRI(0)/m/it/10.95 inventory manage-
  []
 
 
-Underfull \hbox (badness 1789) in paragraph at lines 108--108
+Underfull \hbox (badness 1789) in paragraph at lines 110--110
 []|\TU/CALIBRI(0)/m/n/10.95 Dimanipulasi melalui diagram (de-
  []
 
 
-Underfull \hbox (badness 1184) in paragraph at lines 108--108
+Underfull \hbox (badness 1184) in paragraph at lines 110--110
 \TU/CALIBRI(0)/m/n/10.95 sain informasi stok) dan persenta-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 108--108
+Underfull \hbox (badness 10000) in paragraph at lines 110--110
 []|\TU/CALIBRI(0)/m/n/10.95 Hasil \TU/CALIBRI(0)/m/it/10.95 What-if analysis
  []
 
 
-Underfull \hbox (badness 6236) in paragraph at lines 108--108
+Underfull \hbox (badness 6236) in paragraph at lines 110--110
 \TU/CALIBRI(0)/m/n/10.95 tingkat analisis sumber
  []
 
 
-Underfull \hbox (badness 2173) in paragraph at lines 108--108
+Underfull \hbox (badness 2173) in paragraph at lines 110--110
 \TU/CALIBRI(0)/m/n/10.95 cekan, menanyakan ke toko lang-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 108--108
+Underfull \hbox (badness 10000) in paragraph at lines 110--110
 []|\TU/CALIBRI(0)/m/n/10.95 Jumlah \TU/CALIBRI(0)/m/it/10.95 instance \TU/CALIB
 RI(0)/m/n/10.95 kedua aktivitas
  []
 
 
-Underfull \hbox (badness 3930) in paragraph at lines 108--108
+Underfull \hbox (badness 3930) in paragraph at lines 110--110
 \TU/CALIBRI(0)/m/n/10.95 pembelian dibagi jumlah \TU/CALIBRI(0)/m/it/10.95 inst
 ance
  []
 
 
-Underfull \hbox (badness 1163) in paragraph at lines 108--108
+Underfull \hbox (badness 1163) in paragraph at lines 110--110
 []|$\OML/cmm/m/it/10.95 P[]$\TU/CALIBRI(0)/m/n/10.95 : \TU/CALIBRI(0)/m/it/10.9
 5 stock visibility
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 108--108
+Underfull \hbox (badness 10000) in paragraph at lines 110--110
 []|\TU/CALIBRI(0)/m/n/10.95 Parameter masuk-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 108--108
+Underfull \hbox (badness 10000) in paragraph at lines 110--110
 []|\TU/CALIBRI(0)/m/n/10.95 Pedoman wawancara
  []
 
 
-Underfull \hbox (badness 1210) in paragraph at lines 108--108
+Underfull \hbox (badness 1210) in paragraph at lines 110--110
 []|\TU/CALIBRI(0)/m/n/10.95 Nilai minimum, paling sering, dan
  []
 
-[24] [25]
-Overfull \hbox (1.66138pt too wide) in paragraph at lines 129--129
+[24] [25] [26]
+Overfull \hbox (1.66138pt too wide) in paragraph at lines 133--133
 []|\TU/CALIBRI(0)/b/n/10.95 Pelaksana| 
  []
 
 
-Overfull \hbox (1.66138pt too wide) in paragraph at lines 134--134
+Overfull \hbox (1.66138pt too wide) in paragraph at lines 138--138
 []|\TU/CALIBRI(0)/b/n/10.95 Pelaksana| 
  []
 
 
-Underfull \hbox (badness 1248) in paragraph at lines 137--138
+Underfull \hbox (badness 1248) in paragraph at lines 141--142
 []|\TU/CALIBRI(0)/m/n/10.95 420 menit kerja per
  []
 
 
-Underfull \hbox (badness 7613) in paragraph at lines 145--145
+Underfull \hbox (badness 7613) in paragraph at lines 149--149
 []|\TU/CALIBRI(0)/m/n/10.95 Jenis pekerjaan: ri-
  []
 
 
-Underfull \hbox (badness 1521) in paragraph at lines 145--145
+Underfull \hbox (badness 1521) in paragraph at lines 149--149
 \TU/CALIBRI(0)/m/n/10.95 ngan, sedang, ringan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 147--147
+Underfull \hbox (badness 10000) in paragraph at lines 151--151
 []|\TU/CALIBRI(0)/m/n/10.95 Pembongkaran dan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 147--147
+Underfull \hbox (badness 10000) in paragraph at lines 151--151
 \TU/CALIBRI(0)/m/n/10.95 perbaikan lanjutan
  []
 
 
-Underfull \hbox (badness 3679) in paragraph at lines 147--147
+Underfull \hbox (badness 3679) in paragraph at lines 151--151
 []|\TU/CALIBRI(0)/m/n/10.95 Ringan Distribusi Segitiga
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 147--147
+Underfull \hbox (badness 10000) in paragraph at lines 151--151
 \TU/CALIBRI(0)/m/n/10.95 45); sedang Distribusi
  []
 
 
-Underfull \hbox (badness 3492) in paragraph at lines 147--147
+Underfull \hbox (badness 3492) in paragraph at lines 151--151
 \TU/CALIBRI(0)/m/n/10.95 Segitiga (min 35, modus
  []
 
 
-Underfull \hbox (badness 2035) in paragraph at lines 147--147
+Underfull \hbox (badness 2035) in paragraph at lines 151--151
 \TU/CALIBRI(0)/m/n/10.95 sedang Distribusi Segitiga
  []
 
 
-Underfull \hbox (badness 2951) in paragraph at lines 153--153
+Underfull \hbox (badness 2951) in paragraph at lines 157--157
 []|\TU/CALIBRI(0)/m/n/10.95 Menanyakan ke toko
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 157--157
+Underfull \hbox (badness 10000) in paragraph at lines 161--161
 []|\TU/CALIBRI(0)/m/n/10.95 Permintaan kepada
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 159--159
+Underfull \hbox (badness 10000) in paragraph at lines 163--163
 []|\TU/CALIBRI(0)/m/n/10.95 Pembelian di toko
  []
 
 
-Underfull \hbox (badness 5681) in paragraph at lines 159--159
+Underfull \hbox (badness 5681) in paragraph at lines 163--163
 \TU/CALIBRI(0)/m/n/10.95 langganan atau toko
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 159--160
+Underfull \hbox (badness 10000) in paragraph at lines 163--164
 \TU/CALIBRI(0)/m/n/10.95 mekanik (pulang-
  []
 
 
-Underfull \hbox (badness 4048) in paragraph at lines 165--165
+Underfull \hbox (badness 4048) in paragraph at lines 169--169
 []|\TU/CALIBRI(0)/m/n/10.95 Pengecekan pada la-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 167--167
+Underfull \hbox (badness 10000) in paragraph at lines 171--171
 []|\TU/CALIBRI(0)/m/n/10.95 Pencatatan pengam-
  []
 
-[26] [27] [28] [29] [30] [31]
-Underfull \hbox (badness 10000) in paragraph at lines 257--257
+[27] [28] [29] [30] [31] [32]
+Underfull \hbox (badness 10000) in paragraph at lines 263--263
 []|\TU/CALIBRI(0)/b/n/10.95 Rumusan
  []
 
 
-Overfull \hbox (6.11172pt too wide) in paragraph at lines 257--257
+Overfull \hbox (6.11172pt too wide) in paragraph at lines 263--263
 []|\TU/CALIBRI(0)/b/n/10.95 Hipotesis| 
  []
 
 
-Underfull \hbox (badness 1226) in paragraph at lines 257--257
+Underfull \hbox (badness 1226) in paragraph at lines 263--263
 []|\TU/CALIBRI(0)/m/n/10.95 Pengurangan \TU/CALIBRI(0)/m/it/10.95 waiting ti-
  []
 
 
-Underfull \hbox (badness 1308) in paragraph at lines 257--257
+Underfull \hbox (badness 1308) in paragraph at lines 263--263
 []|\TU/CALIBRI(0)/m/n/10.95 Kontribusi \TU/CALIBRI(0)/m/it/10.95 stockout rate
  []
 
 
-Underfull \hbox (badness 1253) in paragraph at lines 257--257
+Underfull \hbox (badness 1253) in paragraph at lines 263--263
 \TU/CALIBRI(0)/m/n/10.95 dan \TU/CALIBRI(0)/m/it/10.95 stock visibility time
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 257--257
+Underfull \hbox (badness 10000) in paragraph at lines 263--263
 \TU/CALIBRI(0)/m/it/10.95 waiting time \TU/CALIBRI(0)/m/n/10.95 terhadap
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 257--257
+Underfull \hbox (badness 10000) in paragraph at lines 263--263
 []|\TU/CALIBRI(0)/m/n/10.95 Pendukung
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 257--257
+Underfull \hbox (badness 10000) in paragraph at lines 263--263
 \TU/CALIBRI(0)/m/n/10.95 RM1 dan
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 257--257
+Underfull \hbox (badness 10000) in paragraph at lines 263--263
 []|\TU/CALIBRI(0)/m/n/10.95 Konfigurasi stok TO-BE
  []
 
-) [32] [33] (main.bbl [34
+) [33]
+\openout2 = `babs/4-hasil.aux'.
+
+ (babs/4-hasil.tex [34
 
 
 
-] [35] [36]) [37] (main.aux (babs/1-pendahuluan.aux)
-(babs/2-landasan-pustaka.aux) (babs/3-metodologi.aux))
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 45--45
+[]|\TU/CALIBRI(0)/m/n/10.95 Suku ca-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 45--45
+[]|\TU/CALIBRI(0)/m/n/10.95 Proporsi
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 45--45
+\TU/CALIBRI(0)/m/n/10.95 pesanan
+ []
+
+
+Underfull \hbox (badness 2582) in paragraph at lines 45--46
+[]|\TU/CALIBRI(0)/m/n/10.95 Nilai yang dipa-
+ []
+
+
+Underfull \hbox (badness 6348) in paragraph at lines 47--47
+[]|\TU/CALIBRI(0)/m/n/10.95 3 sampai 4 buah
+ []
+
+
+Underfull \hbox (badness 2735) in paragraph at lines 48--48
+[]|\TU/CALIBRI(0)/m/n/10.95 3,5 sampai 5 liter
+ []
+
+
+Underfull \hbox (badness 1845) in paragraph at lines 48--49
+[]|$\OML/cmm/m/it/10.95 ^^Y$ \TU/CALIBRI(0)/m/n/10.95 = 0,8; 5,5 li-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 50--50
+[]|\TU/CALIBRI(0)/m/n/10.95 Kampas
+ []
+
+
+Underfull \hbox (badness 4954) in paragraph at lines 51--51
+\TU/CALIBRI(0)/m/n/10.95 dan lampu
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 51--51
+[]|\TU/CALIBRI(0)/m/n/10.95 sekitar 2
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 51--51
+[]|\TU/CALIBRI(0)/m/n/10.95 2 sampai 3
+ []
+
+[35]
+Underfull \hbox (badness 10000) in paragraph at lines 72--73
+[]|\TU/CALIBRI(0)/m/n/10.95 Harga per unit
+ []
+
+
+Underfull \hbox (badness 2932) in paragraph at lines 74--74
+[]|\TU/CALIBRI(0)/m/n/10.95 DCPR Rp120.000 sampai Rp180.000, KR6A-
+ []
+
+
+Underfull \hbox (badness 1609) in paragraph at lines 74--74
+\TU/CALIBRI(0)/m/n/10.95 10 Rp120.000 sampai Rp220.000, BKR6E-11
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 76--77
+[]|\TU/CALIBRI(0)/m/n/10.95 Rp135.000 per
+ []
+
+
+Overfull \hbox (9.51598pt too wide) in paragraph at lines 92--93
+[]\TU/CALIBRI(0)/m/n/12 Model AS-IS disusun pada Bizagi Modeler 4.0.0.112 denga
+n alur pada Subbab 3.2.6[]
+ []
+
+File: babs/images/ModelAsIs.png Graphic file (type bmp)
+<babs/images/ModelAsIs.png>
+[36] [37] [38]
+File: babs/images/modelToBe.png Graphic file (type bmp)
+<babs/images/modelToBe.png>
+ [39] [40]
+Underfull \hbox (badness 10000) in paragraph at lines 194--194
+[]|\TU/CALIBRI(0)/m/n/10.95 Replikasi
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 194--194
+\TU/CALIBRI(0)/m/n/10.95 per ske-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 194--195
+[]|\TU/CALIBRI(0)/m/n/10.95 Jumlah
+ []
+
+
+Underfull \hbox (badness 2073) in paragraph at lines 196--196
+[]|\TU/CALIBRI(0)/m/n/10.95 1000 kedatangan, antar-
+ []
+
+
+Underfull \hbox (badness 3229) in paragraph at lines 196--196
+\TU/CALIBRI(0)/m/n/10.95 kedatangan eksponensial
+ []
+
+
+Underfull \hbox (badness 6284) in paragraph at lines 198--198
+\TU/CALIBRI(0)/m/n/10.95 dua aktivitas pembelian
+ []
+
+
+Underfull \hbox (badness 1648) in paragraph at lines 199--199
+\TU/CALIBRI(0)/m/n/10.95 masing enam kon-
+ []
+
+
+Overfull \hbox (2.65155pt too wide) in paragraph at lines 192--204
+ [][] 
+ []
+
+[41] [42] [43]
+File: babs/images/boxplot-y-s1-s4.jpeg Graphic file (type bmp)
+<babs/images/boxplot-y-s1-s4.jpeg>
+ [44]
+File: babs/images/boxplot-kontribusi.jpeg Graphic file (type bmp)
+<babs/images/boxplot-kontribusi.jpeg>
+ [45]
+File: babs/images/boxplot-r-p2.jpeg Graphic file (type bmp)
+<babs/images/boxplot-r-p2.jpeg>
+ [46]) [47] [48]
+\openout2 = `babs/5-pembahasan.aux'.
+
+ (babs/5-pembahasan.tex [49
+
+
+
+
+] [50]
+[51]
+Underfull \hbox (badness 10000) in paragraph at lines 77--77
+[]|\TU/CALIBRI(0)/m/n/12 P1 TO-BE ditam-
+ []
+
+
+Underfull \hbox (badness 2119) in paragraph at lines 77--77
+\TU/CALIBRI(0)/m/n/12 batkan pada 30%
+ []
+
+
+Underfull \hbox (badness 1033) in paragraph at lines 77--77
+\TU/CALIBRI(0)/m/n/12 dan dibagi menu-
+ []
+
+
+Underfull \hbox (badness 5817) in paragraph at lines 77--77
+[]|\TU/CALIBRI(0)/m/n/12 Dua puluh kandidat terbaik
+ []
+
+
+Underfull \hbox (badness 1062) in paragraph at lines 77--77
+\TU/CALIBRI(0)/m/n/12 pada lembar kerja dipilih lang-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 77--77
+[]|\TU/CALIBRI(0)/m/n/12 Pemesanan awal
+ []
+
+
+Underfull \hbox (badness 5802) in paragraph at lines 77--77
+[]|\TU/CALIBRI(0)/m/n/12 Rumus stok mengasumsikan
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 77--77
+[]|\TU/CALIBRI(0)/m/n/12 Tanpa pemesanan awal, P1
+ []
+
+
+Underfull \hbox (badness 1430) in paragraph at lines 77--77
+\TU/CALIBRI(0)/m/n/12 konfigurasi yang sama menjadi
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 77--77
+[]|\TU/CALIBRI(0)/m/n/12 Uji berpasangan
+ []
+
+
+Underfull \hbox (badness 1845) in paragraph at lines 77--77
+\TU/CALIBRI(0)/m/n/12 tetap dipakai wa-
+ []
+
+
+Underfull \hbox (badness 1755) in paragraph at lines 77--77
+\TU/CALIBRI(0)/m/n/12 laupun CRN tidak
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 77--77
+\TU/CALIBRI(0)/m/n/12 berlaku antardia-
+ []
+
+
+Underfull \hbox (badness 2547) in paragraph at lines 77--77
+[]|\TU/CALIBRI(0)/m/n/12 Tidak ada penyempitan selang
+ []
+
+
+Underfull \hbox (badness 3746) in paragraph at lines 77--77
+\TU/CALIBRI(0)/m/n/12 dari pemasangan, tetapi sete-
+ []
+
+
+Underfull \hbox (badness 1430) in paragraph at lines 77--77
+\TU/CALIBRI(0)/m/n/12 kanik dilepas dari
+ []
+
+
+Underfull \hbox (badness 4144) in paragraph at lines 77--77
+\TU/CALIBRI(0)/m/n/12 aktivitas pembeli-
+ []
+
+
+Underfull \hbox (badness 1342) in paragraph at lines 77--77
+[]|\TU/CALIBRI(0)/m/n/12 Koreksi pemilik dan mekanik
+ []
+
+[52] [53] [54] [55]
+Overfull \hbox (5.09695pt too wide) in paragraph at lines 117--118
+[]\TU/CALIBRI(0)/m/n/12 Arah penurunan \TU/CALIBRI(0)/m/it/12 stockout rate \TU
+/CALIBRI(0)/m/n/12 pada penelitian ini sejalan dengan Harboe-Chaman
+ []
+
+[56] [57]) [58]
+\openout2 = `babs/6-penutup.aux'.
+
+ (babs/6-penutup.tex [59
+
+
+
+
+] [60]) [61] (main.bbl [62
+
+
+
+] [63]
+[64]) [65] (main.aux (prakata.aux) (babs/1-pendahuluan.aux)
+(babs/2-landasan-pustaka.aux) (babs/3-metodologi.aux) (babs/4-hasil.aux)
+(babs/5-pembahasan.aux) (babs/6-penutup.aux))
  ***********
 LaTeX2e <2026-11-01>
 L3 programming layer <2026-09-09>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 13166 strings out of 402429
- 269418 string characters out of 5439156
- 919764 words of memory out of 5000000
- 42207 multiletter control sequences out of 15000+600000
+ 13358 strings out of 402429
+ 274426 string characters out of 5439156
+ 924175 words of memory out of 5000000
+ 42365 multiletter control sequences out of 15000+600000
  633829 words of font info for 100 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 88i,14n,107p,1818b,472s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 88i,14n,107p,1867b,469s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main.pdf (41 pages).
+Output written on main.pdf (72 pages).

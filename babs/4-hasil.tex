@@ -1,7 +1,7 @@
 \newpage
 \chapter{HASIL}
 
-Bab ini melaporkan hasil pelaksanaan metode pada Bab 3 dengan urutan yang mengikuti prosedur pengumpulan data dan tahap analisis data. Seluruh parameter masukan model bersumber dari estimasi pemilik dan mekanik, sehingga setiap angka pada bab ini merupakan keluaran model simulasi dan bukan data operasional bengkel. Penafsiran hasil beserta penjelasan penyebabnya disajikan pada Bab 5.
+Bab ini melaporkan hasil pelaksanaan metode pada Bab 3 dengan urutan yang mengikuti prosedur pengumpulan data dan tahap analisis data. Seluruh parameter masukan model bersumber dari estimasi pemilik dan mekanik, sehingga setiap angka pada bab ini merupakan keluaran model simulasi dan bukan catatan kinerja bengkel. Penafsiran hasil beserta penjelasan penyebabnya disajikan pada Bab 5.
 
 \section{Hasil Pengumpulan Data}
 \label{sec:hasil-data}
@@ -9,29 +9,31 @@ Bab ini melaporkan hasil pelaksanaan metode pada Bab 3 dengan urutan yang mengik
 \subsection{Wawancara Terstruktur dan Wawancara Lanjutan}
 \label{sec:hasil-wawancara}
 
-Wawancara terstruktur dengan pemilik dan mekanik dilaksanakan secara terpisah dan tatap muka pada 24 Oktober 2026 di kediaman masing-masing. Setiap pertanyaan tentang waktu dan jumlah dijawab dalam bentuk nilai minimum, nilai paling sering, dan nilai maksimum dengan acuan kondisi November 2025 sampai Januari 2026. Jawaban kedua responden yang sama digabung menjadi satu nilai, dan hasilnya menjadi parameter model AS-IS pada Tabel 3.2. Beberapa jawaban pokok dari wawancara tersebut adalah sebagai berikut.
+Wawancara terstruktur dengan pemilik dan mekanik diawali pada 24 Oktober 2026 dan dilengkapi melalui wawancara lanjutan sesuai Subbab~\ref{sec:pengumpulan-data}. Setiap pertanyaan tentang waktu dan jumlah dijawab dalam bentuk nilai minimum, nilai paling sering, dan nilai maksimum dengan acuan kondisi November 2025 sampai Januari 2026, lalu dicatat sebagai satu nilai gabungan yang menjadi parameter model pada Tabel~\ref{tab:parameter}. Jawaban pokok dari wawancara tersebut adalah sebagai berikut.
 \begin{enumerate}
   \item Bengkel melayani 3 sampai 5 kendaraan non-berat per hari, dan pada hari paling ramai sekitar 15 kendaraan non-berat. Rata-rata 3,2 kendaraan per hari dipakai untuk menghitung waktu antarkedatangan hari biasa.
   \item Proporsi kelas pekerjaan non-berat adalah ringan 13\%, sedang 13\%, serta ringan dan sedang 74\%. Pekerjaan berat yang menginap beberapa hari tidak dimodelkan.
   \item Pengecekan ketersediaan secara manual memerlukan 5 sampai 20 menit dengan nilai paling sering 12 menit, karena pemilik mencari suku cadang di rak sambil membawa komponen lama.
   \item Sekitar 30\% pesanan harus membeli suku cadang ke luar bengkel. Pemilik terlebih dahulu menanyakan ke toko langganan selama 3 sampai 8 menit, dan toko langganan memiliki suku cadang tersebut pada sekitar 60\% pertanyaan.
   \item Pembelian ke toko lokal memerlukan 20 sampai 60 menit dengan nilai paling sering sekitar 40 menit, termasuk perjalanan pulang-pergi dan antrean di toko.
-  \item Suku cadang yang paling sering habis adalah busi, oli mesin, filter solar, lampu kota, dan lampu rem, ditambah kampas rem. Daftar ini berasal dari ingatan responden, bukan dari hitungan frekuensi.
+  \item Suku cadang yang paling sering habis adalah busi, oli mesin, filter solar, lampu kota, lampu rem, dan kampas rem. Daftar ini berasal dari ingatan responden, bukan dari hitungan frekuensi.
 \end{enumerate}
 
 Wawancara lanjutan dilakukan pada 1 sampai 2 November, 4 sampai 5 November, dan 9 sampai 10 November 2026 untuk melengkapi parameter yang belum tercakup pada wawancara pertama, terutama parameter yang diperlukan lembar kerja konfigurasi stok. Validasi tatap muka pada 4 November 2026 juga menghasilkan beberapa keterangan baru tentang proses, yaitu sebagai berikut.
 \begin{enumerate}
   \item Setiap pesanan yang disetujui pelanggan memerlukan suku cadang, dan sekitar 30\% di antaranya harus membeli ke luar bengkel karena suku cadang tidak tersedia.
-  \item Pembelian dilakukan oleh mekanik mana pun yang sedang luang. Apabila kedua mekanik sibuk, mekanik dengan pekerjaan paling ringan menghentikan pekerjaannya lalu berangkat membeli.
+  \item Pembelian dilakukan oleh mekanik yang menangani kendaraan tersebut.
   \item Oli mesin dan sebagian busi diisi ulang dari luar kota dengan waktu 1 sampai 3 hari, sedangkan filter solar, lampu kota, lampu rem, dan kampas rem diisi ulang dari toko lokal. Pada kondisi AS-IS, stok berfungsi sebagai penyangga sampai kiriman dari luar kota tiba, dan pengisian ulang dari toko lokal pada hari yang sama hanya dilakukan sesekali.
   \item Kendaraan yang belum selesai dalam jam kerja menginap dan dilanjutkan pada hari berikutnya.
   \item Waktu pembelian 20 sampai 60 menit dengan nilai paling sering 40 menit dibenarkan kembali, dengan keterangan bahwa satu kali pembelian ke satu toko biasanya memerlukan 40 sampai 60 menit.
 \end{enumerate}
 
+Rekapitulasi jawaban kemudian dikonfirmasi ulang kepada pemilik dan mekanik secara terpisah melalui sesi terekam pada 10 Desember 2026, termasuk rekap identifikasi masalah, diagram \emph{fishbone}, dan alur AS-IS. Pemilik membenarkan seluruh butir, sedangkan mekanik membenarkan seluruh butir yang ikut ia jawab, dan tidak ada koreksi dari keduanya. Butir stok busi pada lembar pemilik tertulis per tipe, tetapi dibacakan dan dibenarkan sebagai 60 buah secara total, sehingga lembar kerja memakai 60 buah. Lembar konfirmasi dan catatan atas butir tersebut dimuat pada Lampiran B.
+
 \subsection{Kebutuhan Suku Cadang dan Stok AS-IS}
 \label{sec:hasil-kebutuhan}
 
-Tabel \ref{tab:kebutuhan-stok} merangkum hasil wawancara lanjutan tentang kebutuhan dan stok kelima suku cadang kandidat. Proporsi pesanan $\pi_j$ menyatakan berapa pesanan dari setiap 10 pesanan yang memerlukan suku cadang $j$. Nilai yang tidak diberikan langsung oleh responden ditandai sebagai asumsi peneliti.
+Tabel \ref{tab:kebutuhan-stok} merangkum hasil wawancara lanjutan tentang kebutuhan dan stok kelima suku cadang kandidat. Proporsi pesanan $\pi_j$ menyatakan berapa pesanan dari setiap 10 pesanan yang memerlukan suku cadang $j$. Nilai yang tidak diberikan langsung oleh responden ditandai sebagai asumsi penelitian.
 
 \begin{table}[htbp]
   \centering
@@ -42,15 +44,15 @@ Tabel \ref{tab:kebutuhan-stok} merangkum hasil wawancara lanjutan tentang kebutu
     \hline
     Suku cadang & Proporsi pesanan ($\pi_j$) & Unit per pesanan & Stok AS-IS & Nilai yang dipakai pada lembar kerja \\
     \hline
-    Busi & 7 dari 10 & 3 sampai 4 buah (mesin 3 atau 4 silinder) & 60 buah untuk setiap tipe, 6 tipe & $\pi$ = 0,7; 3,5 buah; stok 60* \\
+    Busi & 7 dari 10 & 3 sampai 4 buah (mesin 3 atau 4 silinder) & 60 buah & $\pi$ = 0,7; 3,5 buah; stok 60 \\
     Oli mesin & 8 dari 10 & 3,5 sampai 5 liter (bensin), 6 sampai 8 liter (diesel) & 84 sampai 96 liter & $\pi$ = 0,8; 5,5 liter*; stok 90 \\
     Filter solar & 3 sampai 6 dari 10 & 1 buah & 3 sampai 5 buah & $\pi$ = 0,45; 1 buah; stok 4 \\
-    Kampas rem & 2 sampai 3 dari 10 & 3 set per pengisian ulang & 2 sampai 4 set & $\pi$ = 0,25; 1 set*; stok 3 \\
+    Kampas rem & 2 sampai 3 dari 10 & 1 set & 2 sampai 4 set & $\pi$ = 0,25; 1 set; stok 3 \\
     Lampu kota dan lampu rem & sekitar 2 dari 10 & tidak tentu & 2 sampai 3 pak isi 20 & $\pi$ = 0,2; 1,5 buah*; stok 50 \\
     \hline
   \end{tabular}
   \par\vspace{2pt}
-  {\footnotesize Catatan: tanda * menandai asumsi peneliti. Oli 5,5 liter mengasumsikan porsi mesin diesel sekitar 45\%, mengikuti proporsi pesanan yang memerlukan filter solar. Kampas rem 1 set per pesanan karena 3 set yang disebut responden adalah jumlah per pengisian ulang. Lampu 1,5 buah dipakai karena responden menyebut kebutuhan lampu tidak tentu. Stok busi dihitung 60 buah, yaitu jumlah per tipe yang disebut responden.\par}
+  {\footnotesize Catatan: tanda * menandai asumsi penelitian. Oli 5,5 liter mengasumsikan porsi mesin diesel sekitar 45\%, mengikuti proporsi pesanan yang memerlukan filter solar. Lampu 1,5 buah dipakai karena responden menyebut kebutuhan lampu tidak tentu.\par}
 \end{table}
 
 Responden juga ditanya tentang proporsi kebutuhan setiap suku cadang yang tipenya disimpan di bengkel ($c_j$). Jawabannya adalah oli mesin 8 dari 10, filter solar 7 dari 10, lampu 8 dari 10, kampas rem 3 sampai 4 dari 10, dan busi 8 sampai 9 dari 10. Responden juga menyebut sekitar 4 dari 10 pesanan memerlukan suku cadang di luar kelima kandidat, misalnya komponen suspensi. Kedua jawaban ini tidak dipakai langsung pada perhitungan P1, dan alasannya disajikan pada Subbab \ref{sec:hasil-stok}.
@@ -58,7 +60,7 @@ Responden juga ditanya tentang proporsi kebutuhan setiap suku cadang yang tipeny
 \subsection{Harga Acuan dan Batas Modal Stok}
 \label{sec:hasil-harga}
 
-Pemilik tidak memberikan harga suku cadang, sehingga harga acuan ditelusuri peneliti pada \textit{e-commerce} Tokopedia dari beberapa toko. Harga tersebut hanya dipakai untuk menghitung nilai stok terhadap batas modal. Tabel \ref{tab:harga-acuan} menyajikan harga acuan per unit, sedangkan tautan produk dan tanggal aksesnya dicantumkan pada Lampiran D.
+Pemilik tidak memberikan harga suku cadang, sehingga harga acuan ditelusuri pada \textit{e-commerce} Tokopedia dari beberapa toko sekitar 25 Oktober 2026. Harga tersebut hanya dipakai untuk menghitung nilai stok terhadap batas modal. Tabel \ref{tab:harga-acuan} menyajikan harga acuan per unit, sedangkan hasil penelusuran ulang pada 3 sampai 4 Desember 2026 beserta tautan produknya dimuat pada Lampiran D sebagai pembanding.
 
 \begin{table}[htbp]
   \centering
@@ -80,14 +82,14 @@ Pemilik tidak memberikan harga suku cadang, sehingga harga acuan ditelusuri pene
   {\footnotesize Catatan: harga busi per buah adalah rata-rata nilai tengah ketiga tipe dibagi 4. Tipe LZKAR6AP-11 (Rp200.000 sampai Rp350.000 per set) dan FXE20HE11 (Rp600.000 sampai Rp1.120.000 per set) juga ditemukan, tetapi tidak dimasukkan ke rata-rata. Harga lampu per buah adalah nilai tengah harga per pak dibagi 20.\par}
 \end{table}
 
-Dengan harga tersebut, nilai stok AS-IS sebesar Rp19,41 juta. Pada wawancara 10 November 2026, pemilik menyatakan bahwa batas modal stok sebesar Rp20.000.000. Nilai ini menggantikan batas Rp15.000.000 pada Bab 3, yang berada di bawah nilai stok AS-IS.
+Dengan harga tersebut, nilai stok AS-IS sebesar Rp19,41 juta. Pada wawancara 10 November 2026, pemilik menyatakan bahwa batas modal stok sebesar Rp20.000.000, sedikit di atas nilai stok AS-IS.
 
 \section{Model AS-IS dan Pemeriksaan Validitas}
 \label{sec:hasil-asis}
 
 \subsection{Model BPMN AS-IS}
 
-Model AS-IS disusun pada Bizagi Modeler 4.0.0.112 dengan alur yang dijelaskan pada Bab 3 dan parameter pada Tabel 3.2 (Gambar \ref{fig:bpmn-asis}).
+Model AS-IS disusun pada Bizagi Modeler 4.0.0.112 dengan alur pada Subbab~\ref{sec:pemodelan-asis} dan parameter pada Tabel~\ref{tab:parameter}. Diagram hasilnya ditunjukkan pada Gambar~\ref{fig:bpmn-asis}.
 
 % TODO: ganti nama berkas gambar
 \begin{figure}[htbp]
@@ -99,7 +101,7 @@ Model AS-IS disusun pada Bizagi Modeler 4.0.0.112 dengan alur yang dijelaskan pa
 
 \subsection{Pemeriksaan Validitas}
 
-Pemeriksaan validitas mengikuti lima langkah pemeriksaan instrumen pada Bab 3. Pada tingkat validasi, seluruh token mencapai akhir proses dan jumlah token pada setiap jalur gateway sesuai dengan persentase yang dimasukkan.
+Pemeriksaan validitas mengikuti lima langkah pada Subbab~\ref{sec:pemodelan-asis}. Pada tingkat validasi, seluruh token mencapai akhir proses dan jumlah token pada setiap jalur gateway sesuai dengan persentase yang dimasukkan.
 
 Run uji pada tingkat analisis sumber daya menunjukkan bahwa kolom rata-rata dan total waktu pada keluaran Bizagi sudah memuat waktu menunggu sumber daya. Pada replikasi pertama skenario S1 hari biasa, aktivitas pengecekan ketersediaan berjalan 802 kali dengan total waktu 11.600,98 menit, dan 1.615,03 menit di antaranya merupakan waktu menunggu pemilik. Setelah waktu menunggu dikurangkan, rata-rata waktu pengecekan menjadi 12,45 menit per pesanan. Rata-rata atas 30 replikasi sebesar 12,34 menit, hampir sama dengan rata-rata distribusi segitiga (5, 12, 20) yaitu 12,33 menit. Karena itu Y dihitung dari total waktu aktivitas tanpa menambahkan kolom waktu menunggu, sedangkan $W_C$ diambil dari kolom waktu menunggu pada aktivitas pengecekan.
 
@@ -111,14 +113,14 @@ Validasi tatap muka dilaksanakan pada 4 November 2026. Pemilik dan mekanik membe
 
 \subsection{Penyesuaian dari Validasi Tatap Muka}
 
-Menurut pemilik dan mekanik, pembelian dilakukan oleh mekanik mana pun yang sedang luang, dan apabila kedua mekanik sibuk, mekanik dengan pekerjaan paling ringan menghentikan pekerjaannya lalu berangkat membeli (Subbab \ref{sec:hasil-wawancara}). Pada model sebelum koreksi, kedua aktivitas pembelian memakai sumber daya mekanik, sehingga antrean menurut urutan kedatangan pada Bizagi menghasilkan waktu menunggu mekanik ($W_B$) 20,70 menit pada hari biasa dan 102,77 menit pada hari ramai, sebagaimana kemungkinan yang sudah disebut pada Bab 3. Sesuai koreksi tersebut, sumber daya mekanik dilepas dari kedua aktivitas pembelian sehingga $W_B$ bernilai 0. Bizagi tetap menjalankan aktivitas tanpa sumber daya pada tingkat analisis sumber daya dengan waktu menunggu 0. Model hasil koreksi inilah yang dipakai sebagai S1, dan hasil pemeriksaan pada subbab sebelumnya berasal dari model tersebut. Akibatnya, utilisasi mekanik pada model tidak memuat waktu pembelian. Apabila waktu pembelian dimasukkan, utilisasi mekanik S1 hari biasa menjadi 50,6\%.
+Menurut pemilik dan mekanik, pembelian dilakukan oleh mekanik yang menangani kendaraan tersebut (Subbab \ref{sec:hasil-wawancara}), sehingga pesanan tidak menunggu mekanik lain sebelum pembelian dimulai. Pada model sebelum koreksi, kedua aktivitas pembelian memakai sumber daya mekanik, sehingga antrean menurut urutan kedatangan pada Bizagi menghasilkan waktu menunggu mekanik ($W_B$) 20,70 menit pada hari biasa dan 102,77 menit pada hari ramai, sebagaimana kemungkinan yang sudah disebut pada Subbab~\ref{sec:pemodelan-asis}. Sesuai koreksi tersebut, sumber daya mekanik dilepas dari kedua aktivitas pembelian sehingga $W_B$ bernilai 0. Bizagi tetap menjalankan aktivitas tanpa sumber daya pada tingkat analisis sumber daya dengan waktu menunggu 0. Model hasil koreksi inilah yang dipakai sebagai S1, dan hasil pemeriksaan pada subbab sebelumnya berasal dari model tersebut. Akibatnya, utilisasi mekanik pada model tidak memuat waktu pembelian. Apabila waktu pembelian dimasukkan, utilisasi mekanik S1 hari biasa menjadi 50,6\%.
 
 \section{Model TO-BE}
 \label{sec:hasil-tobe}
 
 \subsection{Perubahan Proses}
 
-Model TO-BE (Gambar \ref{fig:bpmn-tobe}) disusun dari salinan model AS-IS hasil koreksi dengan tiga perubahan sesuai Bab 3. Aktivitas pengecekan tetap bernama ``Mengecek ketersediaan suku cadang'', tetapi waktunya mengikuti pengecekan pada layar ERP, yaitu distribusi segitiga (0,5; 3; 5) menit. Setelah jalur ``tersedia'', sebuah \textit{parallel gateway} membuka dua cabang: satu cabang melanjutkan perbaikan, sedangkan cabang lain menjalankan aktivitas ``Mencatat pengambilan suku cadang'' oleh pemilik dengan distribusi seragam (5, 10) menit dan berakhir pada \textit{end event} ``Pengambilan tercatat''. Susunan yang sama dipasang setelah penggabungan jalur pembelian, dengan aktivitas ``Mencatat penerimaan suku cadang'' yang berakhir pada ``Penerimaan tercatat''. Kedua aktivitas pembelian pada model TO-BE juga tidak memakai sumber daya.
+Model TO-BE (Gambar \ref{fig:bpmn-tobe}) disusun dari salinan model AS-IS hasil koreksi dengan perubahan sesuai Subbab~\ref{sec:perancangan-tobe}. Aktivitas pengecekan tetap bernama ``Mengecek ketersediaan suku cadang'', tetapi waktunya mengikuti pengecekan pada layar ERP, yaitu distribusi segitiga (0,5; 3; 5) menit. Setelah jalur ``tersedia'', sebuah \textit{parallel gateway} membuka dua cabang: satu cabang melanjutkan perbaikan, sedangkan cabang lain menjalankan aktivitas ``Mencatat pengambilan suku cadang'' oleh pemilik dengan distribusi seragam (5, 10) menit dan berakhir pada \textit{end event} ``Pengambilan tercatat''. Susunan yang sama dipasang setelah penggabungan jalur pembelian, dengan aktivitas ``Mencatat penerimaan suku cadang'' yang berakhir pada ``Penerimaan tercatat''. Kedua aktivitas pembelian pada model TO-BE juga tidak memakai sumber daya.
 
 % TODO: ganti nama berkas gambar
 \begin{figure}[htbp]
@@ -137,14 +139,14 @@ Pada tingkat validasi, pencatatan pengambilan berjalan 581 kali dan pencatatan p
 
 \subsection{Perhitungan \textit{Stockout Rate}}
 
-Rumus P1 pada Bab 3 memerlukan $c_j$. Jawaban pemilik dan mekanik tentang $c_j$ pada Subbab \ref{sec:hasil-kebutuhan} menghasilkan P1 paling rendah 47,7\% walaupun stok tidak terbatas, jauh di atas P1 AS-IS sekitar 30\% yang sudah tervalidasi pada Subbab \ref{sec:hasil-asis}. Karena itu P1 TO-BE ditambatkan pada nilai 30\% tersebut dan dibagi menurut komposisi 13 kasus keterlambatan pada Bab 1, yaitu 6 kasus suku cadang tidak pernah disimpan, 6 kasus suku cadang habis, dan 1 kasus suku cadang ada tetapi sulit ditemukan. Hanya bagian kasus habis yang berubah menurut konfigurasi stok, seperti pada Persamaan (\ref{eq:p1-tobe}).
+Rumus P1 pada Lampiran D memerlukan $c_j$. Jawaban pemilik dan mekanik tentang $c_j$ pada Subbab \ref{sec:hasil-kebutuhan} menghasilkan P1 paling rendah 47,7\% walaupun stok tidak terbatas, jauh di atas P1 AS-IS sekitar 30\% yang sudah tervalidasi pada Subbab \ref{sec:hasil-asis}. Karena itu P1 TO-BE ditambatkan pada nilai 30\% tersebut dan dibagi menurut komposisi 13 kasus keterlambatan pada Bab 1, yaitu 6 kasus suku cadang tidak pernah disimpan, 6 kasus suku cadang habis, dan 1 kasus suku cadang ada tetapi sulit ditemukan. Hanya bagian kasus habis yang berubah menurut konfigurasi stok, seperti pada Persamaan (\ref{eq:p1-tobe}).
 
 \begin{equation}
   \mathrm{P1}_{\mathrm{TO\text{-}BE}} = 30\% \times \frac{7}{13} + 30\% \times \frac{6}{13} \times \frac{\mathrm{P1}_{\mathrm{model}}(\mathrm{konfigurasi})}{\mathrm{P1}_{\mathrm{model}}(\mathrm{AS\text{-}IS})}
   \label{eq:p1-tobe}
 \end{equation}
 
-$\mathrm{P1}_{\mathrm{model}}$ dihitung dengan rumus pada Bab 3 dengan $c_j = 1$ dan tanpa $p_0$, sehingga hanya mengukur peluang kehabisan stok. Proporsi pesanan di luar kandidat juga tidak dipakai karena P1 sudah ditambatkan pada nilai 30\%. $\mathrm{P1}_{\mathrm{model}}(\mathrm{AS\text{-}IS})$ sebesar 30,9\%. Dengan stok tidak terbatas, $\mathrm{P1}_{\mathrm{TO\text{-}BE}}$ paling rendah $30\% \times 7/13 \approx 16{,}2\%$.
+$\mathrm{P1}_{\mathrm{model}}$ dihitung dengan rumus pada Lampiran D dengan $c_j = 1$ dan tanpa $p_0$, sehingga hanya mengukur peluang kehabisan stok. Proporsi pesanan di luar kandidat juga tidak dipakai karena P1 sudah ditambatkan pada nilai 30\%. $\mathrm{P1}_{\mathrm{model}}(\mathrm{AS\text{-}IS})$ sebesar 30,9\%. Dengan stok tidak terbatas, $\mathrm{P1}_{\mathrm{TO\text{-}BE}}$ paling rendah $30\% \times 7/13 \approx 16{,}2\%$.
 
 Laju permintaan suku cadang $j$ adalah $\lambda_j$ = 2,56 pesanan per hari (420/131 kedatangan per hari dikali 80\% pelanggan setuju) dikali $\pi_j$ dan jumlah unit per pesanan pada Tabel \ref{tab:kebutuhan-stok}. Permintaan dalam satu siklus $R$ = 7 hari sebesar 44 buah busi, 79 liter oli mesin, 8,1 buah filter solar, 4,5 set kampas rem, dan 5,4 buah lampu.
 
@@ -175,7 +177,7 @@ Konfigurasi terpilih disajikan pada Tabel \ref{tab:konfigurasi-stok}. S3 dan S4 
 
 Konfigurasi TO-BE memindahkan modal dari oli mesin (90 menjadi 78 liter) ke filter solar (4 menjadi 14 buah) dan kampas rem (3 menjadi 6 set), yaitu dua suku cadang yang stok AS-IS-nya lebih kecil daripada permintaan satu siklus (8,1 buah dan 4,5 set). Proporsi permintaan yang tidak terpenuhi dari stok turun dari 51\% menjadi 0,4\% pada filter solar dan dari 39\% menjadi 7\% pada kampas rem, sedangkan pada oli mesin naik dari 0,6\% menjadi 5\% dan pada busi dari 0,1\% menjadi 0,3\%. Lampu tetap 0\%.
 
-Rumus pada Bab 3 mengasumsikan stok kembali ke $S_j$ pada awal setiap siklus. Menurut pemilik, oli mesin dan sebagian busi diisi ulang dari luar kota dengan waktu 1 sampai 3 hari (Subbab \ref{sec:hasil-wawancara}). Desain TO-BE karenanya menetapkan pemesanan oli mesin dan busi sekitar 3 hari sebelum pengisian ulang mingguan berdasarkan catatan stok ERP, agar keduanya tiba pada awal siklus. Hasil apabila pemesanan awal ini tidak dilakukan dibahas pada Bab 5.
+Perhitungan konfigurasi mengasumsikan stok kembali ke $S_j$ pada awal setiap siklus. Menurut pemilik, oli mesin dan sebagian busi diisi ulang dari luar kota dengan waktu 1 sampai 3 hari (Subbab \ref{sec:hasil-wawancara}), sehingga sesuai rancangan TO-BE pada Subbab~\ref{sec:konfigurasi-stok}, oli mesin dan busi dipesan sekitar 3 hari sebelum pengisian ulang mingguan berdasarkan catatan stok ERP agar keduanya tiba pada awal siklus. Hasil apabila pemesanan awal ini tidak dilakukan dibahas pada Bab 5.
 
 \section{Pengaturan Skenario Simulasi}
 \label{sec:hasil-skenario}
@@ -224,7 +226,7 @@ Pada skenario sensitivitas, nilai paling sering satu parameter waktu digeser ke 
 \section{Statistika Deskriptif}
 \label{sec:hasil-deskriptif}
 
-Tabel \ref{tab:deskriptif-y} menyajikan statistika deskriptif Y per skenario, sedangkan Tabel \ref{tab:komponen-y} menyajikan komponen Y dan utilisasi sumber daya.
+Keluaran \textit{What-if analysis} setiap skenario diekspor ke \textit{spreadsheet}, lalu Y, P1, P2, P3, $W_C$, $T_L$, $W_B$, dan utilisasi sumber daya dihitung per replikasi sesuai Tabel~\ref{tab:instrumen}, sehingga diperoleh 1060 baris data replikasi. Setiap baris diperiksa terhadap Persamaan~(\ref{eq:y}), dan replikasi tanpa pembelian ditangani seperti diuraikan pada akhir subbab ini. Tabel \ref{tab:deskriptif-y} menyajikan statistika deskriptif Y per skenario, sedangkan Tabel \ref{tab:komponen-y} menyajikan komponen Y dan utilisasi sumber daya.
 
 \begin{table}[htbp]
   \centering
@@ -278,14 +280,14 @@ Pada komponen Y hari biasa, P3 bernilai 12,34 menit pada S1 dan S3 serta 2,84 me
 
 Pada hari ramai, utilisasi pemilik S1 mencapai 63,20\%, dengan $W_C$ 5,77 menit dan $T_L$ 16,00 menit. Sebagian replikasi hari ramai tidak memiliki pembelian sama sekali, yaitu 2 replikasi pada S1, 4 pada S2, 14 pada S3, dan 18 pada S4 dari 100 replikasi. Pada replikasi tersebut P1 bernilai 0 dan Y tetap dipakai, sedangkan P2 dan $T_L$ tidak terdefinisi sehingga tidak masuk ke dalam rata-rata.
 
-Pada setiap replikasi seluruh skenario, Y sama persis dengan $\mathrm{P3} + W_C + \mathrm{P1} \times (T_L + \mathrm{P2} + W_B)$. Untuk rata-rata S1 hari biasa, $12{,}34 + 2{,}06 + 0{,}2975 \times (10{,}39 + 40{,}08 + 0) = 29{,}42$ menit.
+Pada setiap replikasi seluruh skenario, Y sama persis dengan $\mathrm{P3} + W_C + \mathrm{P1} \times (T_L + \mathrm{P2} + W_B)$ sesuai Persamaan~(\ref{eq:y}). Untuk rata-rata S1 hari biasa, $12{,}34 + 2{,}06 + 0{,}2975 \times (10{,}39 + 40{,}08 + 0) = 29{,}42$ menit.
 
 \section{Hasil Pengujian Hipotesis}
 \label{sec:hasil-uji}
 
 \subsection{Pemasangan Replikasi}
 
-Seluruh uji memakai pasangan replikasi dengan nomor yang sama sesuai analisis data pada Bab 3. Seed 123 menghasilkan keluaran yang dapat diulang, tetapi tidak menyelaraskan bilangan acak antardiagram yang berbeda. Jumlah pengecekan pada S1 dan S2 sama hanya pada 2 dari 30 replikasi hari biasa dan 21 dari 100 replikasi hari ramai, dan korelasi Y antara S1 dan S2 sebesar $-0{,}11$ pada hari biasa dan 0,19 pada hari ramai. Pada skenario \textit{what-if} yang berada dalam satu berkas model, bilangan acak untuk elemen yang tidak diubah tetap sama antarvarian. Hasil uji H1 dan H2.1 disajikan pada Tabel \ref{tab:uji-h1-h21}.
+Seluruh uji memakai pasangan replikasi dengan nomor yang sama sesuai analisis data pada Subbab~\ref{sec:analisis-data}. Seed 123 menghasilkan keluaran yang dapat diulang, tetapi tidak menyelaraskan bilangan acak antardiagram yang berbeda. Jumlah pengecekan pada S1 dan S2 sama hanya pada 2 dari 30 replikasi hari biasa dan 21 dari 100 replikasi hari ramai, dan korelasi Y antara S1 dan S2 sebesar $-0{,}11$ pada hari biasa dan 0,19 pada hari ramai. Pada skenario \textit{what-if} yang berada dalam satu berkas model, bilangan acak untuk elemen yang tidak diubah tetap sama antarvarian. Hasil uji H1 dan H2.1 disajikan pada Tabel \ref{tab:uji-h1-h21}.
 
 \begin{table}[htbp]
   \centering
@@ -314,7 +316,7 @@ Seluruh uji memakai pasangan replikasi dengan nomor yang sama sesuai analisis da
 
 \subsection{Hipotesis H1}
 
-Pada hari biasa, rata-rata $D$ sebesar 15,79 menit atau 53,7\% dari Y S1, dengan batas bawah selang kepercayaan satu arah 95\% sebesar 15,44 menit. Pada hari ramai, rata-rata $D$ sebesar 18,10 menit atau 51,1\% dari Y S1, dengan batas bawah 16,01 menit. Uji Shapiro-Wilk tidak menolak kenormalan $D$ pada kedua kondisi, dan uji peringkat bertanda Wilcoxon juga memberikan $p$ < 0,001. Batas bawah kedua selang kepercayaan berada di atas nol, sehingga $\mathrm{H1}_0$ ditolak. Gambar \ref{fig:boxplot-y} memperlihatkan sebaran Y S1 dan S4 pada kedua kondisi.
+Pada hari biasa, rata-rata $D$ sebesar 15,79 menit atau 53,7\% dari Y S1, dengan batas bawah selang kepercayaan satu arah 95\% sebesar 15,44 menit. Pada hari ramai, rata-rata $D$ sebesar 18,10 menit atau 51,1\% dari Y S1, dengan batas bawah 16,01 menit. Uji Shapiro-Wilk tidak menolak kenormalan $D$ pada kedua kondisi, dan uji peringkat bertanda Wilcoxon juga memberikan $p$ < 0,001. Batas bawah kedua selang kepercayaan berada di atas nol, sehingga $\mathrm{H1}_0$ ditolak. Gambar \ref{fig:boxplot-y} memperlihatkan sebaran Y S1 dan S4 pada kedua kondisi sebagai perbandingan kedua kelompok yang diuji untuk rumusan masalah pertama.
 
 % TODO: ganti nama berkas gambar
 \begin{figure}[htbp]
@@ -324,11 +326,11 @@ Pada hari biasa, rata-rata $D$ sebesar 15,79 menit atau 53,7\% dari Y S1, dengan
   \label{fig:boxplot-y}
 \end{figure}
 
-Setengah lebar selang kepercayaan 95\% untuk $D$ sebesar 0,43 menit pada hari biasa dan 2,49 menit pada hari ramai. Keduanya tidak melebihi 2,5 menit, sehingga sesuai aturan kecukupan replikasi pada Bab 3 jumlah replikasi tidak perlu ditambah.
+Setengah lebar selang kepercayaan 95\% untuk $D$ sebesar 0,43 menit pada hari biasa dan 2,49 menit pada hari ramai. Keduanya tidak melebihi 2,5 menit, sehingga sesuai aturan kecukupan replikasi pada Subbab~\ref{sec:analisis-data} jumlah replikasi tidak perlu ditambah.
 
 \subsection{Hipotesis H2.1}
 
-Pada hari biasa, $C_{\mathrm{info}}$ sebesar 10,46 menit dan $C_{\mathrm{stok}}$ sebesar 5,56 menit, dengan selisih $C_{\mathrm{stok}} - C_{\mathrm{info}}$ sebesar $-4{,}90$ menit. Pada hari ramai, $C_{\mathrm{info}}$ sebesar 11,90 menit dan $C_{\mathrm{stok}}$ sebesar 6,00 menit, dengan selisih $-5{,}90$ menit. Selang kepercayaan selisih pada kedua kondisi tidak memuat nol, sehingga $\mathrm{H2.1}_0$ ditolak, dan kontribusi desain informasi stok lebih besar daripada kontribusi konfigurasi stok. Gambar \ref{fig:boxplot-kontribusi} memperlihatkan sebaran kedua kontribusi.
+Pada hari biasa, $C_{\mathrm{info}}$ sebesar 10,46 menit dan $C_{\mathrm{stok}}$ sebesar 5,56 menit, dengan selisih $C_{\mathrm{stok}} - C_{\mathrm{info}}$ sebesar $-4{,}90$ menit. Pada hari ramai, $C_{\mathrm{info}}$ sebesar 11,90 menit dan $C_{\mathrm{stok}}$ sebesar 6,00 menit, dengan selisih $-5{,}90$ menit. Selang kepercayaan selisih pada kedua kondisi tidak memuat nol, sehingga $\mathrm{H2.1}_0$ ditolak, dan kontribusi desain informasi stok lebih besar daripada kontribusi konfigurasi stok. Gambar \ref{fig:boxplot-kontribusi} memperlihatkan sebaran kedua kontribusi yang dibandingkan untuk rumusan masalah kedua.
 
 \begin{figure}[htbp]
   \centering
@@ -341,7 +343,7 @@ Interaksi $I$ adalah selisih antara jumlah pengurangan dari perbaikan desain inf
 
 \subsection{Hipotesis H2.2}
 
-Tabel \ref{tab:uji-h22} menyajikan hasil skenario \textit{what-if} dengan waktu pembelian tetap 20, 40, dan 60 menit pada hari biasa.
+Hipotesis H2.2 menjawab peran \textit{procurement lead time} pada rumusan masalah kedua. Tabel \ref{tab:uji-h22} menyajikan hasil skenario \textit{what-if} dengan waktu pembelian tetap 20, 40, dan 60 menit pada hari biasa.
 
 \begin{table}[htbp]
   \centering
@@ -374,7 +376,7 @@ Selisih $R(60) - R(20)$ sebesar 4,12 menit dengan selang kepercayaan 97,5\% anta
 
 Pengulangan Tahap 3 dan Tahap 4 pada hari ramai sudah disajikan pada Subbab \ref{sec:hasil-uji}, dan hasilnya sama dengan hari biasa: $\mathrm{H1}_0$ dan $\mathrm{H2.1}_0$ ditolak. Analisis sensitivitas parameter menjalankan S1 dan S4 pada hari biasa dengan varian parameter pada Tabel \ref{tab:varian-sensitivitas}.
 
-Karena analisis sensitivitas hanya menjalankan S1 dan S4, bagian informasi dan bagian stok dari $D$ dihitung dengan identitas Y. Bagian informasi sama dengan $\Delta\mathrm{P3} + \Delta W_C + \mathrm{P1}(\mathrm{S4}) \times \Delta T_L$, bagian stok sama dengan $\Delta\mathrm{P1} \times (T_L + \mathrm{P2})$ pada S1, dan sisanya, $\mathrm{P1}(\mathrm{S4}) \times \Delta\mathrm{P2}$, kurang dari 0,01 menit. Pada kondisi dasar, cara ini menghasilkan 10,28 dan 5,52 menit, dekat dengan $C_{\mathrm{info}}$ 10,46 dan $C_{\mathrm{stok}}$ 5,56 menit dari simulasi S2 dan S3. Hasilnya disajikan pada Tabel \ref{tab:sensitivitas}.
+Karena analisis sensitivitas hanya menjalankan S1 dan S4, bagian informasi dan bagian stok dari $D$ dihitung dengan menguraikan Persamaan~(\ref{eq:y}), sesuai Tahap 5 analisis data. Bagian informasi sama dengan $\Delta\mathrm{P3} + \Delta W_C + \mathrm{P1}(\mathrm{S4}) \times \Delta T_L$, bagian stok sama dengan $\Delta\mathrm{P1} \times (T_L + \mathrm{P2})$ pada S1, dan sisanya, $\mathrm{P1}(\mathrm{S4}) \times \Delta\mathrm{P2}$, kurang dari 0,01 menit. Pada kondisi dasar, cara ini menghasilkan 10,28 dan 5,52 menit, dekat dengan $C_{\mathrm{info}}$ 10,46 dan $C_{\mathrm{stok}}$ 5,56 menit dari simulasi S2 dan S3. Hasilnya disajikan pada Tabel \ref{tab:sensitivitas}.
 
 \begin{table}[htbp]
   \centering

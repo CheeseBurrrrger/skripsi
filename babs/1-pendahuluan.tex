@@ -6,33 +6,32 @@
 \chapter{PENDAHULUAN}
 \setlength{\parindent}{15pt}
 
-% Sumber: KLB pada RDMC versi 2 Nov 2026.
-% Sitasi: biblatex style=apa (\citep = (Penulis, Tahun); \citet = Penulis (Tahun)).
-% Kunci sitasi sesuai references.bib versi APA 7.
+% Versi 10 Des 2026: audit Bab 1-3. Urgensi dari dalam ruang lingkup (CLB03-04/05),
+% teori dan penelitian terdahulu dipindah ke Bab 2, kalimat meta manfaat dihapus.
+% Sitasi: natbib (\citep = (Penulis, Tahun); \citet = Penulis (Tahun)).
 
 \section{Latar Belakang}
 \label{sec:latar-belakang}
 
 % LB01 Pengantar
-Usaha kecil dan menengah (UKM) berperan penting dalam pembangunan ekonomi, dan penggunaan sistem \emph{enterprise resource planning} (ERP) dilaporkan meningkatkan kinerja finansial maupun nonfinansial UKM \citep{AlMuhayfith2020}. Berdasarkan analisis kisah sukses 96 UKM di Spanyol, keterbatasan utama UKM dalam mengelola proses secara efisien adalah kurangnya sentralisasi dan integrasi serta inkonsistensi data, dan penggunaan ERP meningkatkan kualitas pengambilan keputusan UKM \citep{Gessa2023}. Pada studi kasus manufaktur, ERP dirancang untuk mengurangi persediaan dan pekerjaan dalam proses, serta memperpendek waktu siklus produk melalui pengurangan waktu \emph{set-up} dan penundaan \citep{Madanhire2016}. Pada layanan perbaikan otomotif, waktu tunggu termasuk pemborosan yang dinilai dalam studi penerapan \emph{lean} pada tujuh penyedia jasa perbaikan otomotif \citep{Arlinghaus2020}. Penelitian ini berfokus pada bengkel otomotif skala kecil dan menengah yang mengelola suku cadang tanpa sistem informasi persediaan, sehingga ketidaktersediaan suku cadang berakibat menahan pekerjaan servis.
+Usaha kecil dan menengah (UKM) berperan penting dalam pembangunan ekonomi, dan penggunaan sistem \emph{enterprise resource planning} (ERP) dilaporkan memperbaiki kinerja finansial maupun nonfinansial UKM \citep{AlMuhayfith2020}. Analisis kisah sukses 96 UKM di Spanyol menemukan bahwa keterbatasan utama UKM dalam mengelola proses secara efisien adalah kurangnya sentralisasi dan integrasi serta inkonsistensi data, sedangkan penggunaan ERP memperbaiki kualitas pengambilan keputusan UKM \citep{Gessa2023}. Pada studi kasus manufaktur, ERP dirancang untuk mengurangi persediaan dan pekerjaan dalam proses serta memperpendek waktu siklus produk melalui pengurangan waktu \emph{set-up} dan penundaan \citep{Madanhire2016}. Pada layanan perbaikan otomotif, waktu tunggu termasuk pemborosan yang dinilai dalam studi penerapan \emph{lean} pada tujuh penyedia jasa perbaikan otomotif \citep{Arlinghaus2020}. Penelitian ini berfokus pada bengkel otomotif skala kecil dan menengah yang mengelola suku cadang tanpa sistem informasi persediaan, sehingga ketidaktersediaan suku cadang berakibat menahan pekerjaan servis.
 
 % LB02 Ruang Lingkup
 Penelitian ini membatasi cakupan kajian pada bengkel otomotif SME ED Motor yang berlokasi di Kota Malang, Jawa Timur, dengan karakteristik bengkel umum (\emph{non-authorized}) yang melayani berbagai jenis servis kendaraan mulai dari servis ringan (penggantian oli, \emph{tune-up}) hingga servis berat (\emph{rebuilt} mesin dan transmisi). Ruang lingkup operasional dibatasi pada bengkel dengan dua mekanik dan pemilik yang merangkap beberapa peran operasional. Berdasarkan estimasi pemilik dan mekanik, ditemukan fenomena bahwa sekitar 30\% dari total pesanan servis mengalami penundaan akibat ketidaktersediaan suku cadang (\emph{sparepart}) pada saat dibutuhkan, dengan waktu pengadaan berkisar antara 20 sampai 60 menit untuk suku cadang lokal dan 1 sampai 3 hari untuk suku cadang dari luar kota.
 
 % LB03 Masalah Penelitian
-Permasalahan penelitian ini berawal dari tingginya waktu tunggu (\emph{waiting time}) pekerjaan servis akibat ketidaktersediaan suku cadang saat dibutuhkan. Berdasarkan estimasi pemilik dan mekanik, sekitar 30\% pesanan servis tidak dapat diselesaikan tepat waktu karena suku cadang tidak tersedia. Dari 13 kasus keterlambatan yang diingat selama November 2025 hingga Januari 2026, enam kasus disebabkan oleh suku cadang yang tidak pernah disimpan sebagai stok, enam kasus terjadi karena stok habis (\emph{stockout}), dan satu kasus berkaitan dengan suku cadang yang sulit ditemukan. Sebelas dari 13 kasus tersebut bergantung pada hasil diagnosis sebelum suku cadang dibeli, seluruh pembelian dilakukan oleh mekanik, dan keterlambatan yang diingat berkisar 20 sampai 60 menit.
+Permasalahan penelitian ini berawal dari tingginya waktu tunggu (\emph{waiting time}) pekerjaan servis akibat ketidaktersediaan suku cadang saat dibutuhkan. Penundaan pada sekitar 30\% pesanan servis tersebut tampak pada 13 kasus keterlambatan yang diingat pemilik selama November 2025 hingga Januari 2026: enam kasus disebabkan oleh suku cadang yang tidak pernah disimpan sebagai stok, enam kasus terjadi karena stok habis (\emph{stockout}), dan satu kasus berkaitan dengan suku cadang yang sulit ditemukan. Sebelas dari 13 kasus tersebut bergantung pada hasil diagnosis sebelum suku cadang dibeli, seluruh pembelian dilakukan oleh mekanik, dan keterlambatan yang diingat berkisar 20 sampai 60 menit.
 
 \begin{figure}[htbp]
   \centering
-  % Ganti nama berkas sesuai gambar fishbone di folder proyek
   \includegraphics[width=\textwidth]{babs/images/fishbone.png}
-  \caption{Diagram \emph{Fishbone} Keterlambatan Pekerjaan Servis}
+  \caption{Diagram \emph{fishbone} keterlambatan pekerjaan servis}
   \label{fig:fishbone}
 \end{figure}
 
 \begin{table}[htbp]
   \centering
-  \caption{\emph{5 Whys} Suku Cadang Tidak Pernah Distok}
+  \caption{\emph{5 Whys} suku cadang tidak pernah distok}
   \label{tab:5whys-tidak-distok}
   \begin{tabularx}{\textwidth}{|p{0.38\textwidth}|X|}
     \hline
@@ -53,7 +52,7 @@ Permasalahan penelitian ini berawal dari tingginya waktu tunggu (\emph{waiting t
 
 \begin{table}[htbp]
   \centering
-  \caption{\emph{5 Whys} \emph{Stockout} Suku Cadang}
+  \caption{\emph{5 Whys} \emph{stockout} suku cadang}
   \label{tab:5whys-stockout}
   \begin{tabularx}{\textwidth}{|p{0.38\textwidth}|X|}
     \hline
@@ -72,17 +71,18 @@ Permasalahan penelitian ini berawal dari tingginya waktu tunggu (\emph{waiting t
   \end{tabularx}
 \end{table}
 
-Hasil analisis dengan \emph{fishbone} (Gambar~\ref{fig:fishbone}) dan \emph{5 Whys} (Tabel~\ref{tab:5whys-tidak-distok} dan Tabel~\ref{tab:5whys-stockout}) menunjukkan bahwa kedua pola kasus berakar pada tidak adanya pencatatan keluar-masuk suku cadang. Akibatnya, keputusan stok dan \emph{restock} bergantung pada ingatan dan penilaian satu orang. Dalam pendekatan \emph{lean}, waktu tunggu merupakan salah satu dari tujuh jenis pemborosan \citep{Ohno2019} dan juga dibahas dalam konteks layanan otomotif \citep{Arlinghaus2020}. Dalam manajemen persediaan, \emph{service level} didefinisikan sebagai probabilitas tidak terjadinya \emph{stockout} \citep{Radasanu2016}, sedangkan variabilitas permintaan selama \emph{lead time} memengaruhi kebutuhan \emph{safety stock} \citep{Landeta2016}. Catatan stok yang tidak akurat umum terjadi, yaitu 65\% dari hampir 370.000 catatan pada 37 toko milik satu perusahaan ritel \citep{DeHoratius2008}. Kehilangan stok yang tidak terdeteksi sistem informasi menimbulkan ketidakakuratan yang mengganggu proses \emph{restock} dan menyebabkan kondisi kehabisan stok yang parah \citep{Kang2005}, sedangkan penghapusan ketidakakuratan tersebut menurunkan tingkat kehabisan stok pada simulasi rantai pasok ritel \citep{Fleisch2005}.
+Hasil analisis dengan \emph{fishbone} (Gambar~\ref{fig:fishbone}) dan \emph{5 Whys} (Tabel~\ref{tab:5whys-tidak-distok} dan Tabel~\ref{tab:5whys-stockout}) menunjukkan bahwa kedua pola kasus berakar pada tidak adanya pencatatan keluar-masuk suku cadang. Akibatnya, keputusan stok dan \emph{restock} bergantung pada ingatan dan penilaian satu orang. Dalam pendekatan \emph{lean}, waktu tunggu merupakan salah satu dari tujuh jenis pemborosan \citep{Ohno2019}, sedangkan catatan persediaan yang tidak sesuai dengan stok fisik mengganggu \emph{restock} dan menaikkan tingkat kehabisan stok \citep{Kang2005,Fleisch2005}; kondisi ED Motor lebih jauh lagi karena catatan stok tidak ada sama sekali.
 
-Kondisi pada ED Motor lebih ekstrem karena tidak terdapat catatan stok sama sekali, sehingga ketersediaan suku cadang hanya diketahui dari ingatan pemilik atau pengecekan fisik yang menurut estimasi pemilik dan mekanik memerlukan 5 sampai 20 menit. Waktu yang dibutuhkan untuk mengetahui ketersediaan suku cadang tersebut didefinisikan dalam penelitian ini sebagai \emph{stock visibility time}. Visibilitas rantai pasok masih merupakan konsep yang belum terdefinisi dengan baik, meskipun visibilitas terhadap permintaan dan tingkat persediaan diasumsikan dapat meningkatkan kinerja organisasi \citep{Barratt2007}. Dalam \emph{redesign} proses bisnis, dampak setiap perubahan proses dievaluasi pada dimensi waktu, biaya, kualitas, dan fleksibilitas \citep{Reijers2005}. Berdasarkan teori tersebut, penelitian ini menetapkan \emph{waiting time}, \emph{stockout rate}, \emph{procurement lead time}, dan \emph{stock visibility time} sebagai variabel analisis.
+Ketersediaan suku cadang karenanya hanya diketahui dari ingatan pemilik atau pengecekan fisik yang menurut estimasi pemilik dan mekanik memerlukan 5 sampai 20 menit. Waktu untuk mengetahui ketersediaan suku cadang tersebut didefinisikan dalam penelitian ini sebagai \emph{stock visibility time}. Dengan demikian, \emph{waiting time} pada ED Motor dibentuk oleh seberapa sering suku cadang tidak tersedia (\emph{stockout rate}), lamanya pembelian ke toko (\emph{procurement lead time}), dan lamanya mengetahui ketersediaan suku cadang (\emph{stock visibility time}), sehingga keempatnya ditetapkan sebagai variabel analisis. Penelitian terdahulu telah membahas penerapan \emph{lean} pada tujuh penyedia jasa otomotif \citep{Arlinghaus2020}, alat bantu perencanaan jaringan layanan otomotif berbasis simulasi dan optimasi \citep{Makarova2020}, serta optimasi \emph{reorder point} suku cadang maskapai penerbangan menggunakan simulasi \citep{Hess2021}, tetapi belum mengukur besarnya pengurangan waktu tunggu dari perbaikan proses persediaan pada bengkel kecil tanpa catatan persediaan.
 
-Penelitian terdahulu telah membahas penerapan \emph{lean} pada tujuh penyedia jasa otomotif \citep{Arlinghaus2020}, perancangan alat bantu perencanaan jaringan layanan otomotif berbasis simulasi dan optimasi \citep{Makarova2020}, serta optimasi \emph{reorder point} suku cadang maskapai penerbangan menggunakan simulasi \citep{Hess2021}. Namun, penelitian terdahulu belum menjawab besarnya pengurangan waktu tunggu yang dapat dicapai melalui perbaikan proses persediaan pada bengkel kecil tanpa catatan persediaan. Sebanyak 12 dari 13 kasus berkaitan dengan keputusan stok, yaitu suku cadang yang tidak pernah distok atau habis, sementara keputusan tersebut diambil tanpa catatan pemakaian. Tanpa catatan tersebut, pemilik tidak dapat memperkirakan besarnya pengurangan waktu tunggu apabila proses persediaan diubah maupun perubahan proses yang paling berpengaruh, padahal penambahan stok menjadi pertimbangan modal bagi pemilik (Tabel~\ref{tab:5whys-tidak-distok}). Oleh karena itu, estimasi tersebut diperlukan sebagai dasar bagi pemilik bengkel umum berskala kecil dengan pola pengelolaan suku cadang serupa dalam memutuskan perubahan proses persediaan. Sebagai gambaran, menurut Bambang Soesatyo sebagaimana dilaporkan \citet{Laraspati2023}, sekitar 95\% dari sedikitnya 400.000 unit usaha bengkel di Indonesia merupakan usaha mikro, kecil, dan menengah (UMKM).
+% LB03 Urgensi (dari dalam ruang lingkup LB02)
+Sebanyak 12 dari 13 kasus berkaitan dengan keputusan stok, yaitu suku cadang yang tidak pernah distok atau habis, padahal keputusan tersebut diambil tanpa catatan pemakaian. Tanpa catatan tersebut, pemilik tidak dapat memperkirakan besarnya pengurangan waktu tunggu apabila proses persediaan diubah maupun perubahan proses yang paling berpengaruh, sementara penambahan stok menjadi pertimbangan modal bagi pemilik (Tabel~\ref{tab:5whys-tidak-distok}). Estimasi tersebut karenanya diperlukan sebagai dasar bagi pemilik dalam memutuskan perubahan proses persediaan.
 
 \section{Rumusan Masalah}
 \label{sec:rumusan-masalah}
 
 % RM1 dan RM2 dibekukan: jangan ubah kata-katanya.
-Berdasarkan latar belakang yang telah diuraikan, rumusan masalah penelitian ini adalah sebagai berikut.
+Rumusan masalah diturunkan dari masalah penelitian pada Subbab~\ref{sec:latar-belakang} dan dijawab melalui analisis data hasil simulasi. Rumusan masalah penelitian ini adalah sebagai berikut.
 \begin{enumerate}
   \item Seberapa besar potensi pengurangan \emph{waiting time} yang dapat dicapai melalui \emph{redesign} proses \emph{inventory management} dari sistem manual (AS-IS) menuju sistem terintegrasi ERP (TO-BE) berdasarkan \emph{business process simulation} di bengkel otomotif SME?
   \item Faktor-faktor proses manakah (\emph{stockout rate}, \emph{procurement lead time}, \emph{stock visibility time}) yang paling berkontribusi terhadap pengurangan \emph{waiting time} dalam \emph{redesign} proses \emph{inventory management} berbasis simulasi?
@@ -91,12 +91,12 @@ Berdasarkan latar belakang yang telah diuraikan, rumusan masalah penelitian ini 
 \section{Tujuan}
 \label{sec:tujuan}
 
-Tujuan yang ingin dicapai dalam penelitian ini adalah sebagai berikut.
+Setiap rumusan masalah memiliki tujuan yang terdiri atas pengukuran variabel dan analisis hubungan antarvariabelnya. Tujuan penelitian ini adalah sebagai berikut.
 \begin{enumerate}
   \item Tujuan untuk menjawab rumusan masalah pertama:
   \begin{enumerate}
     \item Mengukur \emph{waiting time} pada sistem manual (AS-IS) dan sistem terintegrasi ERP (TO-BE).
-    \item Membandingkan hasil pengukuran \emph{waiting time} antara sistem manual (AS-IS) dan sistem terintegrasi ERP (TO-BE) dengan menghitung selisih dalam \emph{absolute time} (menit/jam) dan persentase pengurangan.
+    \item Membandingkan hasil pengukuran \emph{waiting time} antara sistem manual (AS-IS) dan sistem terintegrasi ERP (TO-BE) dengan menghitung selisih dalam \emph{absolute time} (menit/jam) dan persentase pengurangan, serta menguji perbedaan tersebut secara statistik.
   \end{enumerate}
   \item Tujuan untuk menjawab rumusan masalah kedua:
   \begin{enumerate}
@@ -113,4 +113,4 @@ Tujuan yang ingin dicapai dalam penelitian ini adalah sebagai berikut.
 
 Penelitian ini memberikan manfaat praktis bagi pemilik bengkel otomotif skala kecil dan menengah (SME) dalam pengambilan keputusan operasional dan investasi teknologi. Melalui pemodelan dan simulasi proses bisnis, penelitian ini menyediakan dasar evaluasi kelayakan investasi sistem \emph{inventory} terintegrasi ERP dengan mengestimasi dampaknya terhadap pengurangan \emph{waiting time} layanan servis. Dengan demikian, pemilik bengkel dapat menilai potensi manfaat perubahan sistem dari pengelolaan stok tanpa catatan ke sistem terintegrasi secara rasional tanpa melakukan implementasi langsung yang berisiko terhadap operasional bengkel.
 
-Selain itu, penelitian ini memberikan manfaat dalam penyusunan strategi perbaikan proses \emph{inventory management} secara bertahap. Hasil analisis kontribusi faktor-faktor proses terhadap \emph{waiting time} dapat dimanfaatkan oleh pemilik bengkel untuk menentukan prioritas perbaikan yang paling berdampak, dengan mempertimbangkan keterbatasan anggaran dan kapasitas operasional. Manfaat tersebut berfungsi sebagai dasar pengambilan keputusan manajerial, bukan sebagai produk, rekomendasi teknis, maupun sekadar pengetahuan tambahan.
+Hasil analisis kontribusi faktor-faktor proses terhadap \emph{waiting time} juga menjadi dasar penyusunan strategi perbaikan proses \emph{inventory management} secara bertahap. Pemilik bengkel dapat memakainya untuk menentukan prioritas perbaikan yang paling berdampak, dengan mempertimbangkan keterbatasan anggaran dan kapasitas operasional.

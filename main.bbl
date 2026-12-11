@@ -170,7 +170,7 @@ Izzaty, N., Lufika, R.~D., and Amalia, F. (2024).
 \newblock {Optimalisasi proses bisnis Badan Usaha Milik Desa (BUMD) menggunakan
   Business Process Management: Studi kasus pada penjualan ikan di Banda Aceh}.
 \newblock {\em Jurnal PASTI (Penelitian dan Aplikasi Sistem dan Teknik
-  Industri)}, 18(1):1.
+  Industri)}, 18(1):1--10.
 
 \bibitem[Kang and Gershwin, 2005]{Kang2005}
 Kang, Y. and Gershwin, S.~B. (2005).
@@ -196,9 +196,9 @@ Law, A.~M. (2023).
 \newblock Lean Lexicon.
 \newblock Diakses 22 Oktober 2026.
 
-\bibitem[{Lozano Gil} et~al., 2022]{LozanoGil2022}
+\bibitem[{Lozano Gil} et~al., 2023]{LozanoGil2022}
 {Lozano Gil}, R.~A., {Rodr{\'i}guez-R{\'i}os}, C.~Y., and
-  {Sep{\'u}lveda-Rojas}, J.~P. (2022).
+  {Sep{\'u}lveda-Rojas}, J.~P. (2023).
 \newblock {Simulaci{\'o}n del proceso de inventarios en una poscosecha de rosas
   de exportaci{\'o}n bajo un enfoque de Business Process Management}.
 \newblock {\em Ciencia y Tecnolog{\'i}a Agropecuaria}, 24(1).
@@ -225,7 +225,7 @@ Ohno, T. (2019).
 Putra, N.~S. and Wahyu, S. (2022).
 \newblock {Implementasi konsep Enterprise Resource Planning pada bengkel mobil
   dengan menggunakan Odoo (studi kasus: UD. Sumber Motor)}.
-\newblock {\em Jurnal Teknologi Informasi dan Ilmu Komputer}, 9(5):931.
+\newblock {\em Jurnal Teknologi Informasi dan Ilmu Komputer}, 9(5):931--942.
 
 \bibitem[Qodzbari and Andesta, 2023]{Qodzbari2023}
 Qodzbari, O. H.~N. and Andesta, D. (2023).
@@ -257,6 +257,11 @@ Rinott, Y. (1978).
   probability-inequalities.
 \newblock {\em Communications in Statistics - Theory and Methods},
   7(8):799--811.
+
+\bibitem[Sargent, 2013]{Sargent2013}
+Sargent, R.~G. (2013).
+\newblock Verification and validation of simulation models.
+\newblock {\em Journal of Simulation}, 7(1):12--24.
 
 \bibitem[Tsai et~al., 2023]{Tsai2023}
 Tsai, S.~C., Wang, H., and Hung, L.~H. (2023).
